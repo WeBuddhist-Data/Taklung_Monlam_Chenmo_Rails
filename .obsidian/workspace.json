@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/bo-མི་འཁྲུགས་པའི་ཆོ་ག.md",
+                "file": "3-TRANSFORMATIONS/Plans/About Plans.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "bo-མི་འཁྲུགས་པའི་ཆོ་ག"
+              "title": "About Plans"
             }
           }
         ]
@@ -198,8 +198,11 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "601365676f54f711",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Plans/Assets/taklung-monlam-cover-square.png",
+    "3-TRANSFORMATIONS/Plans/Assets",
+    "1-SOURCES/Text/bo-མི་འཁྲུགས་པའི་ཆོ་ག.md",
     "0-INBOX/temp/tail.txt",
     "0-INBOX/temp/peek.txt",
     "0-INBOX/temp/cho-ga-ids2.md",
@@ -214,7 +217,6 @@
     "0-INBOX/temp/mi-khrugs-pa-cho-ga.structural.md",
     "0-INBOX/temp/mi-khrugs-pa-cho-ga.segreport.tsv",
     "1-SOURCES/Text/49. བསྟན་འབར་མ་བཞུགས་སོ.md",
-    "1-SOURCES/Text/bo-མི་འཁྲུགས་པའི་ཆོ་ག.md",
     "1-SOURCES/Text/32. ལམ་རིམ་སྨོན་ལམ.md",
     "0-INBOX/raw-data/Bo-Taklung_Kagyu_Monlam_Chanting_Text.md",
     "1-SOURCES/Text/27. སློབ་དཔོན་ཀླུ་སྒྲུབ་ཀྱིས་མཛད་པའི་བདེ་སྨོན་བཞུགས་སོ.md",
@@ -233,8 +235,6 @@
     "1-SOURCES/Text/29. རྡུལ་བྲལ་ཞིང་སྨོན་སྭ་སྟི་ཕྱི་རོལ་བཞུགས་སོ.md",
     "1-SOURCES/Text/28. བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་ལས་བྱུང་བའི་བསྔོ་བའི་ལེའུ་བཞུགས་སོ.md",
     "1-SOURCES/Text/26. དཀོན་མཆོག་བརྩེགས་པ་ལེའུ་ཞེ་གཅིག་པ་བྱམས་པས་ཞུས་པ་ལས་བྱུང་བའི་བྱམས་པའི་སྨོན་ལམ་ནི.md",
-    "0-INBOX/raw-data/སྟག་ལུང་སྨོན་ལམ་ཞལ་འདོན།.pdf",
-    "1-SOURCES/Translations/En-Taklung_Kagyu_Monlam_Chanting_Text_Translation.md.tmp.9524.12d3beb0bf36",
-    "1-SOURCES/Translations/En-Taklung_Kagyu_Monlam_Chanting_Text_Translation.md.tmp.9524.294c8f46efcc"
+    "0-INBOX/raw-data/སྟག་ལུང་སྨོན་ལམ་ཞལ་འདོན།.pdf"
   ]
 }
