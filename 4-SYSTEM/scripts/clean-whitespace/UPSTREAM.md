@@ -11,4 +11,4 @@
 
 ## Local runs
 
-- 2026-10-30: `1-SOURCES/Text/*.md --write` — 75 no-break spaces (U+00A0) made plain in #18 (12 lines), #19 (25), #20 (5), #21 (5), #22 (28). Backups: `0-INBOX/backups/5-before-format-fixes/`.
+- 2026-10-30: `1-SOURCES/Text/*.md --write` — 75 no-break spaces (U+00A0) made plain in #18 (12 lines), #19 (25), #20 (5), #21 (5), #22 (28). Backups: `0-INBOX/backups/5-before-format-fixes/` (removed from the inbox on 2026-12-22; still in git at commit `f0c743d`).
