@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Translations/24. Confessing the Downfalls of the Bodhisattava.md",
-  "validated_at": "2026-12-22T16:19:51.077600+00:00",
+  "validated_at": "2026-12-22T17:45:34.582516+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -33,7 +33,8 @@
     "license": "public",
     "contributions": null,
     "tag_ids": [
-      "FZ5STsdU0eLvo7Nb2CpvH"
+      "FZ5STsdU0eLvo7Nb2CpvH",
+      "ZPcgMZgVJxAMQ7rpfW72a"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/26. དཀོན་མཆོག་བརྩེགས་པ་ལེའུ་ཞེ་གཅིག་པ་བྱམས་པས་ཞུས་པ་ལས་བྱུང་བའི་བྱམས་པའི་སྨོན་ལམ་ནི.md",
-  "validated_at": "2026-12-22T16:20:52.730627+00:00",
+  "validated_at": "2026-12-22T17:45:56.023531+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -30,7 +30,8 @@
     "license": "public",
     "contributions": null,
     "tag_ids": [
-      "FZ5STsdU0eLvo7Nb2CpvH"
+      "FZ5STsdU0eLvo7Nb2CpvH",
+      "ZPcgMZgVJxAMQ7rpfW72a"
     ]
   }
 }
