@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/21. This is the Guru Yoga based on the Taklungpa’s Protector Achala, called the Swift Path to Union (Guruyoga ….md",
+  "validated_at": "2026-12-22T16:19:50.330072+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/21. མི་འཁྲུགས་མགོན་པོ་སྟག་ལུང་པ་ལ་བསྟེན་པའི་བླ་མའི་རྣལ་འབྱོར་ཟུང་འཇུག་མྱུར་ལམ་ཞེས་བྱ་བ་བཞུགས་སོ.md'",
+    "source: source = 'https://webuddhist.com/'",
+    "toc: 2 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now",
+    "translator 'Khenpo Lophel with Khenpo Kunga': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Gyaltsen Dhargyal': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Eric Forgeng': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator \"Dakpa Gyatso Ācārya and Dhamchoe la (per the publisher's note)\": no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "This is the Guru Yoga based on the Taklungpa’s Protector Achala, called the Swift Path to Union (Guruyoga Relying on the Protector Akṣobhya of Taklungpa, Swift Path to Union)"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "hWzy3tu83JvjkdwS4tYrZ",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

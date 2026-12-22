@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/26. The Aspiration of Maitreya spoken by Maitreya, from the forty-first chapter of the Ratnakuta Sutra.md",
+  "validated_at": "2026-12-22T16:19:51.501278+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/26. དཀོན་མཆོག་བརྩེགས་པ་ལེའུ་ཞེ་གཅིག་པ་བྱམས་པས་ཞུས་པ་ལས་བྱུང་བའི་བྱམས་པའི་སྨོན་ལམ་ནི.md'",
+    "source: source = 'https://webuddhist.com/'",
+    "toc: 2 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now",
+    "translator 'Khenpo Lophel with Khenpo Kunga': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Gyaltsen Dhargyal': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Eric Forgeng': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator \"Dakpa Gyatso Ācārya and Dhamchoe la (per the publisher's note)\": no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "The Aspiration of Maitreya spoken by Maitreya, from the forty-first chapter of the Ratnakuta Sutra"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "SClA1JiIroXSx5MnwSsuz",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/18. Increasing the Excellency of Samsara and Nirvana Offering Clouds of the Sixteen Elders of the Buddha.md",
+  "validated_at": "2026-12-22T16:19:49.261869+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/18. ཐུབ་དབང་གནས་བརྟན་བཅུ་དྲུག་གི་མཆོད་སྤྲིན་སྲིད་ཞིའི་ཕུན་ཚོགས་རྣམ་པར་འཕེལ་བ་ཞེས་བྱ་བ་བཞུགས་སོ.md'",
+    "source: source = 'https://webuddhist.com/'",
+    "toc: 4 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now",
+    "translator 'Khenpo Lophel with Khenpo Kunga': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Gyaltsen Dhargyal': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Eric Forgeng': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator \"Dakpa Gyatso Ācārya and Dhamchoe la (per the publisher's note)\": no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "Increasing the Excellency of Samsara and Nirvana: Offering Clouds of the Sixteen Elders of the Buddha"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "gBQSwHKwGbpewvI6IcQDz",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

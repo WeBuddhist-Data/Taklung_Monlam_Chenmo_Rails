@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/17. A Supplication Prayer Recounting the Liberating Life of Sangye WönDrakpa Pal Özer Zangpo, the Emanation of ….md",
+  "validated_at": "2026-12-22T16:19:49.206845+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/17. རྗེ་བཙུན་མཆོག་གི་སྤྲུལ་པའི་སྐུ་སངས་རྒྱས་དབོན་གྲགས་པ་དཔལ་འོད་ཟེར་བཟང་པོའི་རྣམ་ཐར་གསོལ་འདེབས.md'",
+    "source: source = 'https://webuddhist.com/'",
+    "toc: 2 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now",
+    "translator 'Khenpo Lophel with Khenpo Kunga': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Gyaltsen Dhargyal': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Eric Forgeng': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator \"Dakpa Gyatso Ācārya and Dhamchoe la (per the publisher's note)\": no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "A Supplication Prayer Recounting the Liberating Life of Sangye WönDrakpa Pal Özer Zangpo, the Emanation of the Supreme Venerable Master"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "p7rnKes0T4cVMC3zcxi2p",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

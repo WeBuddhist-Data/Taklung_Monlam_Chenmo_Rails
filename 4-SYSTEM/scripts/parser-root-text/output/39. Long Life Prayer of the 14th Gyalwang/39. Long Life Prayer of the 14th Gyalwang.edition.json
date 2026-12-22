@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "type": "critical",
+    "source": "https://webuddhist.com/"
+  },
+  "content": "OM SVA STI — may all be auspicious.You are the noble Avalokiteśvara himself, the supreme one who guides beings.Protector of the Land of Snows, Tenzin Gyatso may your life remain firm and lasting.In accordance with the intention of your stainless mind,may you soon be enthroned in the Potala Palace,and may the Buddha’s teachings flourish and spread.and may the Buddha’s teachings flourish and spread. In the land surrounded by a ring of snow mountains,you are the source of every benefit and happiness.Avalokiteśvara, Tenzin Gyatso,may your lotus feet remain steadfast until the end of existence.",
+  "segmentation": {
+    "segments": [
+      {
+        "lines": [
+          {
+            "start": 0,
+            "end": 35
+          }
+        ],
+        "type": "verse",
+        "reference": "1-1"
+      },
+      {
+        "lines": [
+          {
+            "start": 35,
+            "end": 111
+          },
+          {
+            "start": 111,
+            "end": 195
+          },
+          {
+            "start": 195,
+            "end": 251
+          },
+          {
+            "start": 251,
+            "end": 298
+          },
+          {
+            "start": 298,
+            "end": 349
+          }
+        ],
+        "type": "verse",
+        "reference": "1-2"
+      },
+      {
+        "lines": [
+          {
+            "start": 349,
+            "end": 452
+          },
+          {
+            "start": 452,
+            "end": 502
+          },
+          {
+            "start": 502,
+            "end": 532
+          },
+          {
+            "start": 532,
+            "end": 596
+          }
+        ],
+        "type": "verse",
+        "reference": "1-3"
+      }
+    ]
+  }
+}

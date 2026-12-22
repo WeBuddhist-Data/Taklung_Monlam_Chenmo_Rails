@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/33. Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa.md",
+  "validated_at": "2026-12-22T16:19:53.608278+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/33. དཔལ་སྟག་ལུང་ཐང་པའི་མཛད་པའི་གསོན་གཤིན་གྱི་བསྔོ་བ་བཞུགས་སོ.md'",
+    "source: source = 'https://webuddhist.com/'",
+    "toc: 5 headers found"
+  ],
+  "warnings": [
+    "alt_titles: missing — ignored for now",
+    "translator 'Khenpo Lophel with Khenpo Kunga': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Gyaltsen Dhargyal': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator 'Eric Forgeng': no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped",
+    "translator \"Dakpa Gyatso Ācārya and Dhamchoe la (per the publisher's note)\": no BDRC or OP id provided (add [bdrc:ID] or [op:ID]) — skipped"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "0ZWQp640HrRnoFH1ZOWzv",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": [
+      "FZ5STsdU0eLvo7Nb2CpvH"
+    ]
+  }
+}

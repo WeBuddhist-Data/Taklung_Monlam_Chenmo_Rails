@@ -1,0 +1,53 @@
+{
+  "sections": [
+    {
+      "title": {
+        "en": "The Fifteen Dharma Practices of the Taklung"
+      },
+      "span": {
+        "start": 0,
+        "end": 32215
+      },
+      "subsections": [
+        {
+          "title": {
+            "en": "The Fifteen Dharma Practices of the Taklung"
+          },
+          "span": {
+            "start": 0,
+            "end": 32215
+          },
+          "subsections": [
+            {
+              "title": {
+                "en": "The King of Dharma"
+              },
+              "span": {
+                "start": 0,
+                "end": 9886
+              }
+            },
+            {
+              "title": {
+                "en": "Indivisible Sixth Buddha Family"
+              },
+              "span": {
+                "start": 9886,
+                "end": 23608
+              }
+            },
+            {
+              "title": {
+                "en": "The Prayer called “Precious Body”"
+              },
+              "span": {
+                "start": 23608,
+                "end": 32215
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

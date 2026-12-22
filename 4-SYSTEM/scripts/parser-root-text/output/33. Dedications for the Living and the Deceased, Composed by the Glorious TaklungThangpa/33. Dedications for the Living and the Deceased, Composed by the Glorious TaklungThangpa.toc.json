@@ -1,0 +1,53 @@
+{
+  "sections": [
+    {
+      "title": {
+        "en": "Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa"
+      },
+      "span": {
+        "start": 0,
+        "end": 5572
+      },
+      "subsections": [
+        {
+          "title": {
+            "en": "Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa"
+          },
+          "span": {
+            "start": 0,
+            "end": 5572
+          },
+          "subsections": [
+            {
+              "title": {
+                "en": "Dedication for the Living"
+              },
+              "span": {
+                "start": 0,
+                "end": 2110
+              }
+            },
+            {
+              "title": {
+                "en": "Dedication for the Deceased"
+              },
+              "span": {
+                "start": 2110,
+                "end": 4337
+              }
+            },
+            {
+              "title": {
+                "en": "Aspiration for the Deceased"
+              },
+              "span": {
+                "start": 4337,
+                "end": 5572
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

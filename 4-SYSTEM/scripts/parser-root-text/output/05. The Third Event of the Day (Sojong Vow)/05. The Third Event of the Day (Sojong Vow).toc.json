@@ -1,0 +1,53 @@
+{
+  "sections": [
+    {
+      "title": {
+        "en": "The Third Event of the Day (Sojong Vow)"
+      },
+      "span": {
+        "start": 0,
+        "end": 1913
+      },
+      "subsections": [
+        {
+          "title": {
+            "en": "The Third Event of the Day (Sojong Vow)"
+          },
+          "span": {
+            "start": 0,
+            "end": 1913
+          },
+          "subsections": [
+            {
+              "title": {
+                "en": "Praise and Prostration"
+              },
+              "span": {
+                "start": 383,
+                "end": 1420
+              }
+            },
+            {
+              "title": {
+                "en": "Sutra"
+              },
+              "span": {
+                "start": 1420,
+                "end": 1699
+              }
+            },
+            {
+              "title": {
+                "en": "Dedication"
+              },
+              "span": {
+                "start": 1699,
+                "end": 1913
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
