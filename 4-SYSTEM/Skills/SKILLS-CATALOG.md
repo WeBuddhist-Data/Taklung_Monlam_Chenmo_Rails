@@ -120,6 +120,46 @@ Inserts root-verse transclusion links into a commentary or a second version of t
 
 ---
 
+## 4a. Root-text segmentation and TOC workflow
+
+One skill per step, and one pipeline skill that runs the whole workflow. Shared scripts and TOC prompts: `4-SYSTEM/Skills/seg-toc-lib/`. Ported byte-identical from `Nalanda-texts-rails` on 2026-10-31 (see [`seg-toc-lib/UPSTREAM.md`](seg-toc-lib/UPSTREAM.md)). Only the root-text half was ported: the `commentary-*` skills the files mention are not installed here.
+
+**Input:** the steps expect a run-on source, with the title on the first line and the printed edition's paragraphs below it. A file of ours that already has headings and `^N-n` block IDs is first copied to `0-INBOX/root/<id>.md` with those removed; the `1-SOURCES/` file is not touched.
+
+### `root-text-pipeline` **[exists]**
+**Runs the whole root-text workflow** on one root text (treatise, praise, ritual, sādhana, prayer, letter — not a commentary): classify → segment → TOC extract (if the text announces parts) → TOC ingest → group → block IDs, with the checks between steps. Verse is laid out one pāda per line and one stanza per block. Prose is laid out as paragraphs, with its verse passages as stanzas. Front matter and colophons get frame headings, and the text's own top-level parts become headings; block IDs are stamped. The printed edition's paragraph breaks are kept.
+→ [`root-text-pipeline/SKILL.md`](root-text-pipeline/SKILL.md)
+
+### `root-text-classify` **[exists]**
+Step 1 — verse / prose / mixed, or a commentary (stop). Content first, title second. Deterministic.
+→ [`root-text-classify/SKILL.md`](root-text-classify/SKILL.md)
+
+### `root-text-segment` **[exists]**
+Step 2 — cuts the text into units (pādas, or sentences with verse lines) and keeps the raw paragraph breaks, flagging those that fall mid-sentence. Front matter `ཀླད་ཀྱི་དོན།` and colophons `མཇུག་བྱང།` are found by pattern. Writes the grouping input. Deterministic.
+→ [`root-text-segment/SKILL.md`](root-text-segment/SKILL.md)
+
+### `root-text-toc-extract` **[exists]**
+Step 3 — builds the heading tree of the text's announced parts in isolated passes: candidates (with Type D), enumerations, tree, QC, anchors, then QC against the text. No frame nodes, and no tree when the text announces nothing. Runs as Claude subagents.
+→ [`root-text-toc-extract/SKILL.md`](root-text-toc-extract/SKILL.md)
+
+### `root-text-toc-ingest` **[exists]**
+Step 4 — the tree's top-level parts as `##` headings, the author's opening verses kept with part 1; rewrites the grouping input. Deterministic.
+→ [`root-text-toc-ingest/SKILL.md`](root-text-toc-ingest/SKILL.md)
+
+### `root-text-group` **[exists]**
+Step 5 — groups verse into stanzas, by sense and with no fixed length, and prose into paragraphs and stanzas. A group never crosses a heading or a printed paragraph break; long texts are split into parallel parts. Runs as Claude subagents (`prompts/stanza-grouping.md`, `prompts/prose-grouping.md`).
+→ [`root-text-group/SKILL.md`](root-text-group/SKILL.md)
+
+### `root-text-block-ids` **[exists]**
+Step 6 — build the final file, refuse a bad grouping, stamp IDs, verify the text. Deterministic.
+→ [`root-text-block-ids/SKILL.md`](root-text-block-ids/SKILL.md)
+
+### `seg-toc-lib` **[exists]**
+A support library, not run on its own: the root-text build library, tree ingest, chunking, the two tree checkers, the TOC pass prompts and the strict text gate `verify_text.py`. It also carries the Gemini TOC pipeline (`toc_tree_extractor/`), which serves commentaries only. Its `SKILL.md` holds the model rule and each step's text check.
+→ [`seg-toc-lib/SKILL.md`](seg-toc-lib/SKILL.md)
+
+---
+
 ## 5. Metadata and frontmatter
 
 ### `frontmatter`
@@ -281,9 +321,35 @@ Grades one plan day file against the plan's declared session shape, its groundin
 
 ## 13. Publishing
 
+### `library-upload`
+Keeps the library in step with the vault, per environment (dev, prod, …): each note's state, then push what is missing, patch what changed in place, re-segment under a developer gate, delete annotations or alignments, verify — for root texts, translations and commentaries (text, edition, table of contents, yigchungs, durchens, footnotes, alignment), transliterations (an edition of the root's text, segment by block id) and audio (audio, recordings, cues). Payloads come from the vault's own linter and parser. Plans first; nothing is sent without explicit confirmation. The root goes first: its translations and commentaries need its ids. `push --no-segmentation` creates a text and its edition (metadata + content) before its segmentation is final.
+→ [`library-upload/SKILL.md`](library-upload/SKILL.md)
+
+### `segment-mapping`
+Judges how a text's old library segments map onto its new ones (renumbered or re-segmented; each old segment to at most one new one) and builds the old → new segment id map. Read-only preview; the real re-segmentation is `library-upload`'s `replace`, which uses the same logic. The nine maps already made here by `scripts/segment-migration/` stay in `0-INBOX/segment-migration/`.
+→ [`segment-mapping/SKILL.md`](segment-mapping/SKILL.md)
+
+### `segment-id-remap`
+Sends finished old → new segment id maps to the WeBuddhist studio, so its bookmarks, plans and play times follow the new ids. Dry run unless `--yes`.
+→ [`segment-id-remap/SKILL.md`](segment-id-remap/SKILL.md)
+
 ### `translation-upload`
-Uploads a finished translation to the library backend: lint, parse, then create the text, edition, alignment and table of contents. Dry-run by default; `--execute` needs explicit human confirmation every time.
+**Superseded by `library-upload` (`translation push`)**; kept because `scripts/segment-migration/` uses its code and its ledger records the first uploads.
+Uploads finished translations to the library backend (library-prod.webuddhist.com): lint, parse, then create the text, edition, alignment, table of contents and yigchungs/durchens. Only translations in the upload queue whose root is published. Dry-run by default; `--execute` needs explicit human confirmation every time.
 → [`translation-upload/SKILL.md`](translation-upload/SKILL.md)
+
+### `root-text-upload` **[exists]**
+**Superseded by `library-upload` (`text push`)**; kept because `scripts/segment-migration/` uses its code and its ledger records the first uploads.
+**Purpose:** Lint, parse and upload root texts in the upload queue to the library as new texts — edition, segmentation, TOC, yigchungs, durchens — and write the ids back into the files.
+**Inputs:** Root-text files in `1-SOURCES/Text/` (or `--queue`), the upload queue from `library-text-lookup`, and an `api_key` in the git-ignored vault-root `.env`.
+**Outputs:** Live texts on the library; `text_id` / `edition_id` / `toc_id` in each file's frontmatter; receipts in the skill's `upload_ledger.json`; a refreshed `0-INBOX/library-upload-status.md`. Dry-run by default.
+→ [`root-text-upload/SKILL.md`](root-text-upload/SKILL.md)
+
+### `library-text-lookup` **[exists]**
+**Purpose:** Read-only check of which local source texts already exist in the WeBuddhist library (Tibetan only by default), confirmed by comparing live edition content with the file; also writes the root-text upload-status report, regenerated after every upload.
+**Inputs:** A markdown file or folder (e.g. `1-SOURCES/Text`) and an `api_key` in the git-ignored vault-root `.env`.
+**Outputs:** A per-file verdict on stdout (UPLOADED / OTHER EDITION / INSIDE ANOTHER / PARTIAL MATCH / SAME TITLE ONLY / not found), and `0-INBOX/library-upload-status.md` (+ `.json`) listing every root text's text, edition, segmentation, TOC, durchen, yigchung and translations; and `0-INBOX/held-back-comparison.md`, setting each held-back root's metadata and segmentation (lines per segment, stanza or line) beside the library's.
+→ [`library-text-lookup/SKILL.md`](library-text-lookup/SKILL.md)
 
 ---
 

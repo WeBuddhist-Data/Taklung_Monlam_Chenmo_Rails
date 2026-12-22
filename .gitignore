@@ -13,3 +13,11 @@
 
 # Claude Code worktrees (local only)
 .claude/worktrees/
+
+# library-upload: ids created per environment (local; keep a backup) and its reports
+4-SYSTEM/ledgers/
+4-SYSTEM/reports/
+
+# API credentials (library-text-lookup, library-upload)
+.env
+4-SYSTEM/scripts/.env

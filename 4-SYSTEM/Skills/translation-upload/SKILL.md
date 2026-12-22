@@ -1,11 +1,12 @@
 ---
 name: translation-upload
 description: >
-  Lint, parse and upload one finished translation to the library backend as an
-  edition of its own text — aligned segment-for-segment to the published root
-  edition and carrying its own table of contents. Dry-run by default; reuses an
-  existing text id rather than creating a duplicate; never executes without
-  explicit human confirmation.
+  Lint, parse and upload finished translations to the library backend
+  (library-prod.webuddhist.com) as editions of their own texts — aligned
+  segment-for-segment to the published root edition, with their own table of
+  contents, yigchungs and durchens. Dry-run by default; only translations in the
+  upload queue whose root is published; reuses an existing text id rather than
+  creating a duplicate; never executes without explicit human confirmation.
 
   Trigger this skill when the user wants a translation published: "upload the
   translation", "push this to the library", "publish the English", "send it to the
@@ -14,7 +15,7 @@ description: >
 
 # translation-upload
 
-The translation-side counterpart of the root-text upload chain. One script, `4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py`, chains the bundled linter and parser and then talks to the library API:
+The translation-side counterpart of `root-text-upload`. One script, `4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py`, runs the vault's linter and parser (`4-SYSTEM/scripts/linter-root-text/`, `4-SYSTEM/scripts/parser-root-text/`) and talks to the library API at **`https://library-prod.webuddhist.com`**:
 
 ```
 1. POST   texts                                   <- <stem>.text.json       only when the file has no text_id
@@ -22,9 +23,11 @@ The translation-side counterpart of the root-text upload chain. One script, `4-S
 3. PUT    editions/{root_edition}/alignments/{edition_id}
                                                   <- <stem>.alignment.json  (the root is the SOURCE side)
 4. POST   editions/{edition_id}/table-of-contents <- <stem>.toc.json        -> toc_id
+5. POST   editions/{edition_id}/yigchungs         <- the list in <stem>.yigchungs.json
+6. POST   editions/{edition_id}/durchens          <- the list in <stem>.durchens.json
 ```
 
-**Why the shape matters.** A translation is its own *text* on the backend, marked as a translation of the root's text id — a link that can only be set when the text is created, never patched afterwards. It has its own *edition* (the content, plus a segmentation whose references are the block IDs), an *alignment* from the root edition's segments to its own (identity pairs, because block `^N` here renders block `^N` of the root), and a *table of contents* whose spans mirror the root's, since headings are annotation over the translated blocks rather than content of their own.
+**Why the shape matters.** A translation is its own *text* on the backend, marked as a translation of the root's text id — a link that can only be set when the text is created, never patched afterwards. It has its own *edition* (the content, plus a segmentation whose references are the block IDs), an *alignment* from the root edition's segments to its own (identity pairs, because block `^N` here renders block `^N` of the root), a *table of contents* whose spans mirror the root's, and its own *yigchungs* — the `<small>` colophons and instructions, which would otherwise be published as ordinary text.
 
 **Why deletion is dangerous.** Deleting a segmentation on the backend deletes every alignment hanging off it. A corpus has been lost this way and had to be re-cut and re-uploaded under its surviving text ids. That is the reason for Rule 3 below: reuse, never re-create.
 
@@ -34,33 +37,69 @@ The translation-side counterpart of the root-text upload chain. One script, `4-S
 
 | Input | Description | Required |
 |---|---|---|
-| **Translation file** | A `file_type: translation` file whose body is block-ID aligned to the root and whose `root_text:` resolves to it | yes |
-| **Root ids** | The root file's frontmatter must already carry `text_id` and `edition_id` — the root is published first | yes |
-| **Credentials** | The API key in the environment. Keep it in a git-ignored `4-SYSTEM/scripts/.env` and `set -a; source 4-SYSTEM/scripts/.env; set +a` before running. Never print, pass on the command line, or commit one | for `--execute` and the live checks |
+| **Translation files** | `file_type: translation` files in `1-SOURCES/Translations/` whose body is block-ID aligned to the root and whose `root_text:` resolves to it. Pass paths, or `--queue` for the whole translation upload queue (`--only 03,05` to narrow it) | yes |
+| **Upload queue** | The *Translations* section of `0-INBOX/library-upload-status.json` (written by `library-text-lookup`'s `library_status.py`). A file without `text_id` is uploaded only if its row has `upload: queue` — i.e. its root is uploaded | yes |
+| **Root ids** | The root file's frontmatter must carry `text_id` and `edition_id` — the root is published first (`root-text-upload`) | yes |
+| **Credentials** | `api_key=…` in the git-ignored vault-root `.env` (or `4-SYSTEM/scripts/.env`). `X-Application` defaults to `webuddhist` (`WEBUDDHIST_APP`); the key is refused without it. The host defaults to `https://library-prod.webuddhist.com` (`WEBUDDHIST_API_BASE`). Never print, pass on the command line, or commit the key | yes |
 
 ## What the file must look like
 
-- **Frontmatter**: `title` in the target language, `language`, `lang_tag`, `file_type: translation`, `root_text`, `category_id`, `license`, `source`, `edition_type`. Optionally `translator`, `alt_titles`, an authority id. Do **not** set the translation-of link by hand — the linter resolves it from the root's `text_id`.
-- `text_id` present when the translation text already exists on the backend, so it is reused; `edition_id` and `toc_id` stay empty until this skill fills them.
-- **Body**: the title line with its ID, then the root's headings with their `^<path>-0` IDs, then for each block a transclusion of the root block, a blank line, and the translation ending in its own matching ` ^<id>`. Every block carries an ID — the linter rejects a block without one.
-
-The machine-baseline translation skills render exactly this shape, so their output is uploadable without reshaping.
+- **Frontmatter**: `title` in the target language, `language`, `lang_tag`, `file_type: translation`, `root_text`, `category_id`, `license`, `source`; optionally `tag_ids`, `translator`, `alt_titles`. Do **not** set `translation_of` by hand — the linter resolves it from the root's `text_id` and writes it into the file.
+- `tag_ids` in a translation's frontmatter are **not sent**: a translation inherits its tags from its root, and `POST /v2/texts` with `tag_ids` on a translation fails with 404 (`Work … or Tag … not found`).
+- `text_id` present only when the translation text already exists on the backend, so it is reused; `edition_id`, `aligned_to_edition_id` and `toc_id` stay empty until this skill fills them.
+- **Body**: the title line with its ID, then the root's headings with their `^<path>-0` IDs (headings are not transcluded), then for each block a transclusion of the root block, a blank line, and the translation ending in its own matching ` ^<id>`. Every block carries an ID — the linter rejects a block without one.
 
 ## Output
 
-- The lint report and the four parser payloads, under the bundled tools' output directories.
-- On `--execute`: `edition_id`, the aligned-to edition id, and `toc_id` patched into the file's frontmatter after each successful call, plus a receipt appended to the upload ledger after every call — so an interrupted run resumes, and a step whose id is already recorded is skipped.
+- The lint report and the parser payloads, under the linter's and parser's `output/` folders.
+- On `--execute`: `text_id`, `edition_id`, `aligned_to_edition_id` and `toc_id` patched into the file's frontmatter after each successful call; one receipt per call in `4-SYSTEM/Skills/translation-upload/scripts/upload_ledger.json` — so an interrupted run resumes and a step whose id is already recorded is skipped; and a refreshed `0-INBOX/library-upload-status.md`.
+
+---
+
+## Output file format
+
+Frontmatter after a successful upload:
+
+```yaml
+file_type: translation
+category_id: LCorCb2K98p3TICt3UCDm
+tag_ids: [FZ5STsdU0eLvo7Nb2CpvH]
+license: public
+source: https://webuddhist.com/
+translation_of: <root text_id — written by the linter>
+text_id: <id from POST /v2/texts>
+edition_id: <id from POST /v2/texts/{text_id}/editions>
+aligned_to_edition_id: <the root's edition_id>
+toc_id: <id from POST /v2/editions/{edition_id}/table-of-contents>
+```
+
+Dry-run report, per file:
+
+```
+== 09. The Tea Offering Deathless Amrita.md
+  payloads: 2410 chars, 8 segments, 8 alignment pairs, 1 yigchungs, 0 durchens — checks passed
+  live root AMC8U39WVwRCJPiuPXSyH: 8 segments, references identical ✓
+  live: root has no en translation, no en text with this title ✓
+  text       POST /v2/texts                                     -> create (translation_of 2Hz1mmfJ0ujzU8lBLgGOd)
+  edition    POST /v2/texts/{text_id}/editions                  -> create
+  alignment  PUT  /v2/editions/AMC8U39WVwRCJPiuPXSyH/alignments/{edition_id} -> put 8 pairs
+  toc        POST /v2/editions/{edition_id}/table-of-contents   -> create
+  yigchungs  POST /v2/editions/{edition_id}/yigchungs           -> send 1
+  durchens   POST /v2/editions/{edition_id}/durchens            -> none to send
+```
 
 ---
 
 ## Rules
 
-1. **Dry run is the default, and is always run first.** It lints, parses, and checks — read-only — that the edition's references equal the live root's segment references one for one, that the live translation text points at the root and has no edition yet, and that the alignment is identity. Any problem aborts before a plan is printed.
-2. **Never pass `--execute` without explicit human confirmation in the conversation.** A dry-run summary is not consent. State what will be sent — host, text id, segment count, pair count, TOC sections — and wait for a clear yes.
-3. **Never re-create a text that exists.** A file carrying `text_id` reuses it. If the live text already has an edition, stop and report: the human decides whether to point the file at it or remove the stale one. Re-creating loses every alignment that referenced the old segmentation.
-4. **The root's live segmentation is the truth.** If the file's block IDs differ from the live root's references, fix the file or re-upload the root — never the payload.
-5. **Ids go back into the file.** After `--execute` the file carries its edition and TOC ids and the ledger holds the receipts. Report both.
-6. **One translation per invocation**, and verify each one afterwards.
+1. **Dry run is the default, and is always run first.** It lints, parses, and checks — read-only — that the edition's references equal the live root's segment references one for one, that the alignment is identity, that `translation_of` is the root's `text_id`, and that nothing in this language already exists for the root. A file that fails a check is skipped with its reason.
+2. **Never pass `--execute` without explicit human confirmation in the conversation.** A dry-run summary is not consent. State what will be sent — host, files, segment and pair counts, yigchungs — and wait for a clear yes. Confirmation covers that batch only.
+3. **Never re-create a text that exists.** A file carrying `text_id` reuses it. A root that already has a live translation in this language, or a live text in this language with the same title, blocks creation: stop and report — the human decides. Re-creating loses every alignment that referenced the old segmentation. When the human decides that ours is a separate translation to go up beside the library's own, record it in `0-INBOX/translation-upload-decisions.json`: file number, `allow_language`, `decided` with the date and the human's words, `why` with the evidence. That entry lifts the language check only; the same-title check still blocks.
+4. **Only the upload queue.** A file without `text_id` that is not `upload: queue` in the status report is refused. Do not edit the status report or the reasons file to get past this guard.
+5. **The root's live segmentation is the truth.** If the file's block IDs differ from the live root's references, fix the file or re-upload the root — never the payload.
+6. **Never post annotations twice.** Yigchungs and durchens are sent only to an edition that has none of that kind; the API does not check for duplicates.
+7. **Ids go back into the file.** After `--execute` the file carries its ids and the ledger holds the receipts. The run stops on the first API error; re-running the same command resumes.
+8. **Start small.** The first execute of a session uploads one translation (`--only`), then `--verify` it, before the rest.
 
 ---
 
@@ -68,48 +107,49 @@ The machine-baseline translation skills render exactly this shape, so their outp
 
 ### Step 0 — Structural check
 
-Run `translation-alignment-check` first. It must pass before anything below runs; after Step 1 run it again with `--payloads --live`.
+Run `translation-alignment-check` first. It must pass before anything below runs.
 
 ### Step 1 — Dry run
 
 ```bash
-set -a; source 4-SYSTEM/scripts/.env; set +a
-python3 4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py "<translation file>"
+python -X utf8 4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py --queue
 ```
 
-Read the linter warnings (an unresolved translator with no authority id is expected for machine output and is skipped, not an error), the parser's counts, the live-check block, and the plan. The linter normalises `language` / `lang_tag` in the file against the API's own names; that is expected.
+Read the linter warnings (a translator with no authority id is skipped, not an error), the per-file counts, the live checks and the plan, then every `SKIPPED` line and the final `ready / skipped` counts. The linter writes `translation_of` into each file; that is expected.
 
 ### Step 2 — Confirm with the human
 
-State: the host, whether the text id is reused or created, the edition size, the pair count, the TOC subsection count, and that the file's frontmatter will be patched. Wait for a clear yes.
+State: the host, the files (or `--only` numbers), segments, alignment pairs, yigchungs, and that the files' frontmatter will be patched. Wait for a clear yes.
 
 ### Step 3 — Execute
 
 ```bash
-python3 4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py "<translation file>" --execute --skip-lint
+python -X utf8 4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py --queue --only 09 --skip-lint --execute
 ```
 
-It stops on the first error. The ids assigned so far are already in the file and the ledger, so re-running the same command resumes rather than duplicating.
+It stops on the first error. The ids assigned so far are already in the files and the ledger, so re-running the same command resumes rather than duplicating.
 
 ### Step 4 — Verify
 
 ```bash
-python3 4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py "<translation file>" --verify
+python -X utf8 4-SYSTEM/Skills/translation-upload/scripts/upload_translation.py "<translation file>" --verify
 ```
 
-Fetches the text, the edition's segments, the alignment and the table of contents, and prints them. Compare against the file: same segment count, same reference order, one root TOC section whose subsections are in the target language.
+Fetches the text, the edition's segments, the alignment, the table of contents and the yigchungs. Compare against the file: same segment count, alignment identity over every segment, one TOC, the payload's yigchung count.
 
 ### Step 5 — Report and record
 
-Report per translation: text id, edition id, TOC id, segments, pairs, TOC subsections. Commit the patched files and the ledger.
+Report per translation: text id, edition id, TOC id, segments, pairs, yigchungs. The status report is refreshed by `--execute`. Commit the patched files and the ledger.
 
 ---
 
 ## Completion check
 
 - [ ] Dry run read back: lint clean, parse counts right, live checks passed, plan as expected
-- [ ] `translation-alignment-check` passed, including `--payloads --live`
+- [ ] `translation-alignment-check` passed
 - [ ] Human confirmed `--execute` in this conversation, with the host named
-- [ ] `--execute` ran to completion; ids patched into the file; receipts in the ledger
-- [ ] `--verify` read back and matches the file
-- [ ] Nothing under `1-SOURCES/` changed
+- [ ] First translation of the session uploaded alone and verified before the rest
+- [ ] `--execute` ran to completion; ids patched into the files; receipts in the ledger
+- [ ] `--verify` read back and matches the files
+- [ ] `0-INBOX/library-upload-status.md` refreshed and shows the translations as uploaded
+- [ ] Nothing under `1-SOURCES/` changed except `translation_of` and the id fields

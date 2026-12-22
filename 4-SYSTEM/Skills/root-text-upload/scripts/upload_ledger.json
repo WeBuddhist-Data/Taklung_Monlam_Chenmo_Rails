@@ -1,0 +1,1320 @@
+{
+  "01. སྐྱབས་སེམས་དང་སྤྱན་འདྲེན་ས་གཞི་བྱིན་རླབས་སོགས་བཞུགས་སོ.md": {
+    "edition_id": "iJURscCTTnYBHCX3LDURj",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "Ee5OL68wz7BUTuyEL8vtb",
+        "ts": "2026-10-30T14:41:32"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 4120,
+        "edition_id": "iJURscCTTnYBHCX3LDURj",
+        "segments": 37,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "oOTKu24BMD91SqTWDWqAA",
+        "ts": "2026-10-30T14:41:33"
+      }
+    ],
+    "text_id": "Ee5OL68wz7BUTuyEL8vtb",
+    "toc_id": "oOTKu24BMD91SqTWDWqAA"
+  },
+  "03. སྟག་ལུང་པའི་ཆོས་སྤྱོད་བཅོ་ལྔ་བཞུགས་སོ.md": {
+    "edition_id": "s8PXHaCSE4KOqGm87954n",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "dLGTNcQM0A9kPqOVCxZTD",
+        "ts": "2026-10-30T14:41:34"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 23616,
+        "edition_id": "s8PXHaCSE4KOqGm87954n",
+        "segments": 170,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:35"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "I4P1x0E1V7VgyAcQZTHHx",
+        "ts": "2026-10-30T14:41:36"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 14,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:36"
+      }
+    ],
+    "text_id": "dLGTNcQM0A9kPqOVCxZTD",
+    "toc_id": "I4P1x0E1V7VgyAcQZTHHx",
+    "yigchungs": 14
+  },
+  "05. རྒྱུན་ཆགས་གསུམ་པ.md": {
+    "edition_id": "iR07pJHLCWerxrf6rWfn9",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "dByTGcXap28C7iOS7nBxM",
+        "ts": "2026-10-30T14:41:37"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1430,
+        "edition_id": "iR07pJHLCWerxrf6rWfn9",
+        "segments": 15,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:37"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "YHWn0Qd3S6ph0RkrPiMsQ",
+        "ts": "2026-10-30T14:41:37"
+      }
+    ],
+    "text_id": "dByTGcXap28C7iOS7nBxM",
+    "toc_id": "YHWn0Qd3S6ph0RkrPiMsQ"
+  },
+  "07. ཐུབ་བསྟོད.md": {
+    "edition_id": "Kqcaxj40woPsUbKOwELgb",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "DPqfnJ1KaBxDTSkVoyyVI",
+        "ts": "2026-10-30T14:41:38"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 2402,
+        "edition_id": "Kqcaxj40woPsUbKOwELgb",
+        "segments": 20,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:39"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "CeeUbyC3HlPyj41str5Ro",
+        "ts": "2026-10-30T14:41:39"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:39"
+      }
+    ],
+    "text_id": "DPqfnJ1KaBxDTSkVoyyVI",
+    "toc_id": "CeeUbyC3HlPyj41str5Ro",
+    "yigchungs": 1
+  },
+  "08. ཐུབ་པའི་དབང་པོ་སློབ་མར་བཅས་པ་ལ་བསྔགས་པ་བཏང་སྙོམས་ཆེན་པོ་ལས་འགྲོ་བའི་དོན་དུ་སད་པར་བྱེད་པའི་རྔ་གསང་ཞེས་བྱ་བ་བཞུག ….md": {
+    "edition_id": "sIiwiwXAmZ4wUI4ZgivRW",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "b7sGy7MoC3Xp3Fj5OQNt5",
+        "ts": "2026-10-30T14:41:40"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 4307,
+        "edition_id": "sIiwiwXAmZ4wUI4ZgivRW",
+        "segments": 27,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "Zp0pmJhenir12hwjR4KWb",
+        "ts": "2026-10-30T14:41:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:41"
+      }
+    ],
+    "text_id": "b7sGy7MoC3Xp3Fj5OQNt5",
+    "toc_id": "Zp0pmJhenir12hwjR4KWb",
+    "yigchungs": 1
+  },
+  "09. ཇ་མཆོད་འཆི་མེད་བདུད་རྩི.md": {
+    "edition_id": "AMC8U39WVwRCJPiuPXSyH",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "2Hz1mmfJ0ujzU8lBLgGOd",
+        "ts": "2026-10-30T14:35:12"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1083,
+        "edition_id": "AMC8U39WVwRCJPiuPXSyH",
+        "segments": 8,
+        "step": "edition",
+        "ts": "2026-10-30T14:35:13"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "cgMdZfWpSnBDi2SqV97NX",
+        "ts": "2026-10-30T14:35:14"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:35:14"
+      }
+    ],
+    "text_id": "2Hz1mmfJ0ujzU8lBLgGOd",
+    "toc_id": "cgMdZfWpSnBDi2SqV97NX",
+    "yigchungs": 1
+  },
+  "10. བླ་བརྒྱུད་གསོལ་འདེབས.md": {
+    "edition_id": "Z9AXd2uvZDeLCWQGX3LQp",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "tJWpqs7aEFapeYdFaN6XP",
+        "ts": "2026-10-30T14:41:42"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6104,
+        "edition_id": "Z9AXd2uvZDeLCWQGX3LQp",
+        "segments": 50,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:42"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "PjSXEwLmC5sVKpEdkIcV8",
+        "ts": "2026-10-30T14:41:43"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:43"
+      }
+    ],
+    "text_id": "tJWpqs7aEFapeYdFaN6XP",
+    "toc_id": "PjSXEwLmC5sVKpEdkIcV8",
+    "yigchungs": 1
+  },
+  "11. བཀའ་བརྒྱུད་ལ་གསོལ་བ་འདེབས་པ་མ་ཎི་ཀའི་དོ་ཤལ་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "JeSYMHLcdQi1O5rohhB3Q",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "85vxyjP08AOeEbmqPqnTl",
+        "ts": "2026-10-30T14:41:44"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5621,
+        "edition_id": "JeSYMHLcdQi1O5rohhB3Q",
+        "segments": 14,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:44"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "noiSUCykmx00fPyAZnkhQ",
+        "ts": "2026-10-30T14:41:45"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:45"
+      }
+    ],
+    "text_id": "85vxyjP08AOeEbmqPqnTl",
+    "toc_id": "noiSUCykmx00fPyAZnkhQ",
+    "yigchungs": 2
+  },
+  "12. ཤེས་བྱའི་མཁའ་མཁྱེན.md": {
+    "edition_id": "4MjK3FwocD9iSgDhlNY61",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "s3sOcMVKsgPaDESutjv0y",
+        "ts": "2026-10-30T14:41:46"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5880,
+        "edition_id": "4MjK3FwocD9iSgDhlNY61",
+        "segments": 39,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:46"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "R12PJWc3bE5ha3DiPmoCn",
+        "ts": "2026-10-30T14:41:47"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:47"
+      }
+    ],
+    "text_id": "s3sOcMVKsgPaDESutjv0y",
+    "toc_id": "R12PJWc3bE5ha3DiPmoCn",
+    "yigchungs": 2
+  },
+  "13. འགྲོ་མགོན་ཕག་མོ་གྲུ་པའི་རྣམ་ཐར་གསོལ་འདེབས་བྱིན་རླབས་བདུད་རྩིའི་སྦྲང་ཆར་བཞུགས་སོ.md": {
+    "edition_id": "OL025Rbmy0mKQzwllM2wv",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "ofgaijZXzGsG2extUakpj",
+        "ts": "2026-10-30T14:41:48"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 4632,
+        "edition_id": "OL025Rbmy0mKQzwllM2wv",
+        "segments": 23,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:48"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "7Og9Yuj0IEm4A4zVDbwSp",
+        "ts": "2026-10-30T14:41:49"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:49"
+      }
+    ],
+    "text_id": "ofgaijZXzGsG2extUakpj",
+    "toc_id": "7Og9Yuj0IEm4A4zVDbwSp",
+    "yigchungs": 1
+  },
+  "14. དཔལ་སྟག་ལུང་ཐང་པ་ཆེན་པོའི་རྣམ་ཐར་བསྟོད་པ་ཟོལ་མེད་དད་པའི་རྔ་ཆེན་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "gg12pVD1KSGUKieb6GIpP",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "eYde3QOFkkp93JQAQUjqe",
+        "ts": "2026-10-30T14:41:50"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 8968,
+        "edition_id": "gg12pVD1KSGUKieb6GIpP",
+        "segments": 64,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:50"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "aaTiCZisGPGLeEKDMU90k",
+        "ts": "2026-10-30T14:41:51"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:51"
+      }
+    ],
+    "text_id": "eYde3QOFkkp93JQAQUjqe",
+    "toc_id": "aaTiCZisGPGLeEKDMU90k",
+    "yigchungs": 1
+  },
+  "15. ཐང་པའི་སྐྱེ་རབས་བསྡུས་པ.md": {
+    "edition_id": "6KKpEmA1NEJ1Fy7lWbnP6",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "r7VUV6SXBmTSsugRCKXei",
+        "ts": "2026-10-30T14:41:52"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 563,
+        "edition_id": "6KKpEmA1NEJ1Fy7lWbnP6",
+        "segments": 4,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:52"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "Q013SC04YaE60wb1w1WXT",
+        "ts": "2026-10-30T14:41:52"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:53"
+      }
+    ],
+    "text_id": "r7VUV6SXBmTSsugRCKXei",
+    "toc_id": "Q013SC04YaE60wb1w1WXT",
+    "yigchungs": 1
+  },
+  "16. སྟག་ལུང་ཐང་པ་རིན་པོ་ཆེའི་སྐྱེས་རབས་བསྟོད་པ.md": {
+    "edition_id": "jTLpqq0YLy0UMok0R7fIe",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "alBsTikMDxVc3ddJoZ3k2",
+        "ts": "2026-10-30T14:41:53"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1746,
+        "edition_id": "jTLpqq0YLy0UMok0R7fIe",
+        "segments": 12,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:54"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "r3p386uFu28sm1silKe22",
+        "ts": "2026-10-30T14:41:54"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:54"
+      }
+    ],
+    "text_id": "alBsTikMDxVc3ddJoZ3k2",
+    "toc_id": "r3p386uFu28sm1silKe22",
+    "yigchungs": 1
+  },
+  "17. རྗེ་བཙུན་མཆོག་གི་སྤྲུལ་པའི་སྐུ་སངས་རྒྱས་དབོན་གྲགས་པ་དཔལ་འོད་ཟེར་བཟང་པོའི་རྣམ་ཐར་གསོལ་འདེབས.md": {
+    "edition_id": "9xY8aumM1AFyKp8EgljdF",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "p7rnKes0T4cVMC3zcxi2p",
+        "ts": "2026-10-30T14:41:55"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6466,
+        "edition_id": "9xY8aumM1AFyKp8EgljdF",
+        "segments": 43,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:56"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "J8nEKaCfHtwKyjvJLeeg7",
+        "ts": "2026-10-30T14:41:56"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:56"
+      }
+    ],
+    "text_id": "p7rnKes0T4cVMC3zcxi2p",
+    "toc_id": "J8nEKaCfHtwKyjvJLeeg7",
+    "yigchungs": 1
+  },
+  "18. ཐུབ་དབང་གནས་བརྟན་བཅུ་དྲུག་གི་མཆོད་སྤྲིན་སྲིད་ཞིའི་ཕུན་ཚོགས་རྣམ་པར་འཕེལ་བ་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "QaFS3httAZ4GlhelYJcl8",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "gBQSwHKwGbpewvI6IcQDz",
+        "ts": "2026-10-30T14:41:57"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 52842,
+        "edition_id": "QaFS3httAZ4GlhelYJcl8",
+        "segments": 522,
+        "step": "edition",
+        "ts": "2026-10-30T14:41:58"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "xm47O8a2EFeZh0one2mmm",
+        "ts": "2026-10-30T14:41:58"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 50,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:41:59"
+      }
+    ],
+    "text_id": "gBQSwHKwGbpewvI6IcQDz",
+    "toc_id": "xm47O8a2EFeZh0one2mmm",
+    "yigchungs": 50
+  },
+  "19. རྗེ་བཙུན་མར་མི་དྭགས་གསུམ་ལ་གསོལ་བ་འདེབས་པ་ཐུགས་དམ་གནད་བསྐུལ་བཞུགས་སོ.md": {
+    "edition_id": "VYhGQY44tZQUfa0mfVHr8",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "u35JrGDUdfgq4BaW7Ph2l",
+        "ts": "2026-10-30T14:42:00"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6100,
+        "edition_id": "VYhGQY44tZQUfa0mfVHr8",
+        "segments": 43,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:00"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "plBWyYENo9tOrC6JaG3mk",
+        "ts": "2026-10-30T14:42:01"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:01"
+      }
+    ],
+    "text_id": "u35JrGDUdfgq4BaW7Ph2l",
+    "toc_id": "plBWyYENo9tOrC6JaG3mk",
+    "yigchungs": 1
+  },
+  "20. སྒྲུབ་བརྒྱུད་བསྟན་པའི་གཙོ་བོ་མར་མི་དྭགས་གསུམ་གྱི་བླ་མའི་རྣལ་འབྱོར་དངོས་གྲུབ་མྱུར་སྩོལ་བཞུགས་སོ.md": {
+    "edition_id": "gqt5HBWfUDHwRYAi2lUQJ",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "LNLoMDoybCCiirm60Ky6f",
+        "ts": "2026-10-30T14:42:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 3887,
+        "edition_id": "gqt5HBWfUDHwRYAi2lUQJ",
+        "segments": 34,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "rPuXyrmFrfs2WvEmacO2y",
+        "ts": "2026-10-30T14:42:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 10,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:03"
+      }
+    ],
+    "text_id": "LNLoMDoybCCiirm60Ky6f",
+    "toc_id": "rPuXyrmFrfs2WvEmacO2y",
+    "yigchungs": 10
+  },
+  "21. མི་འཁྲུགས་མགོན་པོ་སྟག་ལུང་པ་ལ་བསྟེན་པའི་བླ་མའི་རྣལ་འབྱོར་ཟུང་འཇུག་མྱུར་ལམ་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "JtYbMCOZJAKJPxK1hufV1",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "hWzy3tu83JvjkdwS4tYrZ",
+        "ts": "2026-10-30T14:42:04"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 7081,
+        "edition_id": "JtYbMCOZJAKJPxK1hufV1",
+        "segments": 52,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:04"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "hSxkhZ9AJMJyrDHzycU3x",
+        "ts": "2026-10-30T14:42:04"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 5,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:05"
+      }
+    ],
+    "text_id": "hWzy3tu83JvjkdwS4tYrZ",
+    "toc_id": "hSxkhZ9AJMJyrDHzycU3x",
+    "yigchungs": 5
+  },
+  "22. མི་སྐྱོད་མཐིང་ཁ་དོན་དམ་རྟག་པའི་རྡོ་རྗེའི་བླ་སྒྲུབ་རྒྱུན་གྱི་ཉམས་ལེན་སྡུག་བསྔལ་མུན་སེལ་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "MMxOiINcd8N6SDAXsOev7",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "Tl4DQwmKwJhRm6XQ9yGgF",
+        "ts": "2026-10-30T14:42:05"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 4989,
+        "edition_id": "MMxOiINcd8N6SDAXsOev7",
+        "segments": 51,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:06"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "WMVzypTIBKkR2UWxD1sZA",
+        "ts": "2026-10-30T14:42:06"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 16,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:07"
+      }
+    ],
+    "text_id": "Tl4DQwmKwJhRm6XQ9yGgF",
+    "toc_id": "WMVzypTIBKkR2UWxD1sZA",
+    "yigchungs": 16
+  },
+  "23. གཏོར་བསྔོས་དངོས་གྲུབ་ཀུན་འབྱུང་བཞུགས་སོ.md": {
+    "edition_id": "QKKCzSsBsUoo50KzTl5vt",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "D7bkKQVP1g02lYPK0IZy9",
+        "ts": "2026-10-30T14:42:07"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 8514,
+        "edition_id": "QKKCzSsBsUoo50KzTl5vt",
+        "segments": 78,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:08"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "4vak8Lk18Lsa3PKelHHis",
+        "ts": "2026-10-30T14:42:08"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 11,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:08"
+      }
+    ],
+    "text_id": "D7bkKQVP1g02lYPK0IZy9",
+    "toc_id": "4vak8Lk18Lsa3PKelHHis",
+    "yigchungs": 11
+  },
+  "27. སློབ་དཔོན་ཀླུ་སྒྲུབ་ཀྱིས་མཛད་པའི་བདེ་སྨོན་བཞུགས་སོ.md": {
+    "edition_id": "VFmEl9NLro0jPTY8Ig2z7",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "h2uHKsJ0ivvTbf6IPDt4I",
+        "ts": "2026-10-30T14:42:09"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5598,
+        "edition_id": "VFmEl9NLro0jPTY8Ig2z7",
+        "segments": 38,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:10"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "DMR4Vhkto3DrKDFvFUm1x",
+        "ts": "2026-10-30T14:42:10"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:10"
+      }
+    ],
+    "text_id": "h2uHKsJ0ivvTbf6IPDt4I",
+    "toc_id": "DMR4Vhkto3DrKDFvFUm1x",
+    "yigchungs": 2
+  },
+  "29. རྡུལ་བྲལ་ཞིང་སྨོན་སྭ་སྟི་ཕྱི་རོལ་བཞུགས་སོ.md": {
+    "edition_id": "VVIlusRgnXlyfUBmEXQEc",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "xcg6jFKlptRuSVvuWjQPT",
+        "ts": "2026-10-30T14:42:11"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5484,
+        "edition_id": "VVIlusRgnXlyfUBmEXQEc",
+        "segments": 35,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:12"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "2fW3EsXs1eydvj3wxtPj8",
+        "ts": "2026-10-30T14:42:12"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:12"
+      }
+    ],
+    "text_id": "xcg6jFKlptRuSVvuWjQPT",
+    "toc_id": "2fW3EsXs1eydvj3wxtPj8",
+    "yigchungs": 1
+  },
+  "30. མི་འཁྲུགས་པའི་སྨོན་ལམ.md": {
+    "edition_id": "JbtM4AMKSHvO3vPw0dMXp",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "ZS4GaHSobDNIsCaRCZkb0",
+        "ts": "2026-10-30T14:42:13"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 2874,
+        "edition_id": "JbtM4AMKSHvO3vPw0dMXp",
+        "segments": 19,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:13"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "b2DwWA7OhksaPMmevfkdk",
+        "ts": "2026-10-30T14:42:14"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:14"
+      }
+    ],
+    "text_id": "ZS4GaHSobDNIsCaRCZkb0",
+    "toc_id": "b2DwWA7OhksaPMmevfkdk",
+    "yigchungs": 1
+  },
+  "31. བདེ་མཆོག་སྨོན་ལམ་བཞུགས་སོ.md": {
+    "edition_id": "oh84MYB0Bel2UYLoXDcEz",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "PrO8otAZBIjOG7tJV8Mlq",
+        "ts": "2026-10-30T14:42:15"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 7885,
+        "edition_id": "oh84MYB0Bel2UYLoXDcEz",
+        "segments": 52,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:15"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "X9kak48mL418XARcInZzX",
+        "ts": "2026-10-30T14:42:16"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:16"
+      }
+    ],
+    "text_id": "PrO8otAZBIjOG7tJV8Mlq",
+    "toc_id": "X9kak48mL418XARcInZzX",
+    "yigchungs": 1
+  },
+  "32. ལམ་རིམ་སྨོན་ལམ.md": {
+    "edition_id": "27ZH6MxbOG583ZNarse2O",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "AkTP9bB5wI9MH5MD915m5",
+        "ts": "2026-10-30T19:42:01"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5943,
+        "edition_id": "27ZH6MxbOG583ZNarse2O",
+        "segments": 42,
+        "step": "edition",
+        "ts": "2026-10-30T19:42:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "A4GlEzYr32i15530qTMXb",
+        "ts": "2026-10-30T19:42:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 3,
+        "step": "yigchungs",
+        "ts": "2026-10-30T19:42:03"
+      }
+    ],
+    "text_id": "AkTP9bB5wI9MH5MD915m5",
+    "toc_id": "A4GlEzYr32i15530qTMXb",
+    "yigchungs": 3
+  },
+  "33. དཔལ་སྟག་ལུང་ཐང་པའི་མཛད་པའི་གསོན་གཤིན་གྱི་བསྔོ་བ་བཞུགས་སོ.md": {
+    "edition_id": "dvXvcsSWsj9HsU0wLX51V",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "0ZWQp640HrRnoFH1ZOWzv",
+        "ts": "2026-10-30T14:42:17"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 4008,
+        "edition_id": "dvXvcsSWsj9HsU0wLX51V",
+        "segments": 34,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:17"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "nANaBAtGgCsBxKOQ3ACkd",
+        "ts": "2026-10-30T14:42:17"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 4,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:18"
+      }
+    ],
+    "text_id": "0ZWQp640HrRnoFH1ZOWzv",
+    "toc_id": "nANaBAtGgCsBxKOQ3ACkd",
+    "yigchungs": 4
+  },
+  "34. འཇམ་དཔལ་མཚན་བརྗོད་བཞུགས་སོ.md": {
+    "edition_id": "IQd3wQsW063sRFvZfBpCw",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "WpiccRnZhe8PPGby2ktKs",
+        "ts": "2026-10-30T14:42:18"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 20064,
+        "edition_id": "IQd3wQsW063sRFvZfBpCw",
+        "segments": 179,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:19"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "KvMhLwPadqLTakBad4IYb",
+        "ts": "2026-10-30T14:42:19"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:20"
+      }
+    ],
+    "text_id": "WpiccRnZhe8PPGby2ktKs",
+    "toc_id": "KvMhLwPadqLTakBad4IYb",
+    "yigchungs": 1
+  },
+  "36. དཔལ་སྟག་ལུང་པའི་ཟབ་ཆོས་གདུགས་དཀར་འདོན་ཐབས་འགྲོ་བ་ཀུན་སྐྱོབས་བཞུགས་སོ.md": {
+    "edition_id": "Z9I6L5GUTY5v1tnlecdaD",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "xFdHjiHygfOPxMUYJyfl8",
+        "ts": "2026-10-30T14:42:20"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 4268,
+        "edition_id": "Z9I6L5GUTY5v1tnlecdaD",
+        "segments": 86,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:21"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "HAM2PLQJ7D2fhqFaTuq7h",
+        "ts": "2026-10-30T14:42:21"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 5,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:22"
+      }
+    ],
+    "text_id": "xFdHjiHygfOPxMUYJyfl8",
+    "toc_id": "HAM2PLQJ7D2fhqFaTuq7h",
+    "yigchungs": 5
+  },
+  "37. གཙུག་ཏོར་གདུགས་དཀར་བསྒོམས་བཟླས་བདེ་བ་ཅན་གྱི་ཞིང་དུ་བགྲོད་པའི་གདམས་པ་བྱ་རྒྱལ་ཁྱུང་གི་རྟ་ཕོ་བཞུགས་སོ.md": {
+    "edition_id": "s2xFt7kU7VaLoIsRYpx66",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "RJ5KMXNp55unRAVFyw8y2",
+        "ts": "2026-10-30T14:42:23"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5913,
+        "edition_id": "s2xFt7kU7VaLoIsRYpx66",
+        "segments": 115,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:23"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "u4O2mkQUJLcLi4Nhihif6",
+        "ts": "2026-10-30T14:42:23"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 7,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:24"
+      }
+    ],
+    "text_id": "RJ5KMXNp55unRAVFyw8y2",
+    "toc_id": "u4O2mkQUJLcLi4Nhihif6",
+    "yigchungs": 7
+  },
+  "38. སེང་གདོང་མ.md": {
+    "edition_id": "6cngwMebFOMz0GKltyoQf",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "RKfaS7yfe3dFFuFvNP9Bq",
+        "ts": "2026-10-30T14:42:24"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1528,
+        "edition_id": "6cngwMebFOMz0GKltyoQf",
+        "segments": 18,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:25"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "b9y4tdKUpGo3MvnBcOjq9",
+        "ts": "2026-10-30T14:42:25"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:25"
+      }
+    ],
+    "text_id": "RKfaS7yfe3dFFuFvNP9Bq",
+    "toc_id": "b9y4tdKUpGo3MvnBcOjq9",
+    "yigchungs": 2
+  },
+  "39. རྒྱལ་དབང་བཅུ་བཞི་པའི་ཞབས་བརྟན.md": {
+    "edition_id": "jwErm03zdDq8xfHELs9lj",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "Q2VOXq2BNeLAKRcjOGVMm",
+        "ts": "2026-10-30T14:42:26"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 353,
+        "edition_id": "jwErm03zdDq8xfHELs9lj",
+        "segments": 3,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:26"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "WVI50dYwA5muqDugErllG",
+        "ts": "2026-10-30T14:42:27"
+      }
+    ],
+    "text_id": "Q2VOXq2BNeLAKRcjOGVMm",
+    "toc_id": "WVI50dYwA5muqDugErllG"
+  },
+  "40. ཞབས་བརྟན་གསོལ་འདེབས་སྨོན་དོན་ལེགས་འགྲུབ་ཅེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "Z5JHzXz1zlxOl9rdT2Sbs",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "qF4DGlVwX3N6fz3fkxvRB",
+        "ts": "2026-10-30T14:42:27"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1299,
+        "edition_id": "Z5JHzXz1zlxOl9rdT2Sbs",
+        "segments": 7,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:28"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "EtSFfYulKjvnQRHTmEYUs",
+        "ts": "2026-10-30T14:42:28"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:29"
+      }
+    ],
+    "text_id": "qF4DGlVwX3N6fz3fkxvRB",
+    "toc_id": "EtSFfYulKjvnQRHTmEYUs",
+    "yigchungs": 1
+  },
+  "41. ཞབས་བརྟན་གསོལ་འདེབས་དགེ་ལེགས་ཀུན་འཕེལ་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "uPOGNLBbLAbIusv59SiU1",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "CbR2VQq5rfLCyke5o8j21",
+        "ts": "2026-10-30T14:42:29"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1168,
+        "edition_id": "uPOGNLBbLAbIusv59SiU1",
+        "segments": 7,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:30"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "BByjhUwJTNRTiLoUJXV0V",
+        "ts": "2026-10-30T14:42:30"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:30"
+      }
+    ],
+    "text_id": "CbR2VQq5rfLCyke5o8j21",
+    "toc_id": "BByjhUwJTNRTiLoUJXV0V",
+    "yigchungs": 1
+  },
+  "42. ཞབས་བརྟན་གསོལ་འདེབས་སྨྲ་བའི་ཉི་མ་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "E3se0i2oatE0F3VujZqrq",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "f2Ih1GgPz8zABiGFdPFxi",
+        "ts": "2026-10-30T14:42:31"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1180,
+        "edition_id": "E3se0i2oatE0F3VujZqrq",
+        "segments": 6,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:31"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "bRwZa3XJdYOmPcganmtQm",
+        "ts": "2026-10-30T14:42:32"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:32"
+      }
+    ],
+    "text_id": "f2Ih1GgPz8zABiGFdPFxi",
+    "toc_id": "bRwZa3XJdYOmPcganmtQm",
+    "yigchungs": 1
+  },
+  "43. ཞབས་བརྟན་འཆི་མེད་གྲུབ་པའི་དབྱངས་སྙན་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "cVK6V7TRYAxPlODfslIlN",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "LnE4hXiuFrOUKXcP9udr3",
+        "ts": "2026-10-30T14:42:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1288,
+        "edition_id": "cVK6V7TRYAxPlODfslIlN",
+        "segments": 9,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "hbOqIMBPDN82j7Sakp7Zo",
+        "ts": "2026-10-30T14:42:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:34"
+      }
+    ],
+    "text_id": "LnE4hXiuFrOUKXcP9udr3",
+    "toc_id": "hbOqIMBPDN82j7Sakp7Zo",
+    "yigchungs": 1
+  },
+  "44. ཇོ་བོ་རྗེས་མཛད་པའི་མར་མེ་སྨོན་ལམ.md": {
+    "edition_id": "rymAotiy4e2aWljWdYt06",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "rY1YSRretLn5UjM7PLQqy",
+        "ts": "2026-10-30T14:42:34"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1147,
+        "edition_id": "rymAotiy4e2aWljWdYt06",
+        "segments": 14,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:35"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "SjvDT7RbVjFjvELHUug14",
+        "ts": "2026-10-30T14:42:35"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:36"
+      }
+    ],
+    "text_id": "rY1YSRretLn5UjM7PLQqy",
+    "toc_id": "SjvDT7RbVjFjvELHUug14",
+    "yigchungs": 1
+  },
+  "45. རྒྱལ་མཚན་རྩེ་མོ་བཞུགས་སོ.md": {
+    "edition_id": "2DHsNkdQTNzqBUSKtGK5H",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "TU0GMxk1nF9cZAYPHROnF",
+        "ts": "2026-10-30T14:42:36"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1831,
+        "edition_id": "2DHsNkdQTNzqBUSKtGK5H",
+        "segments": 12,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:37"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "PKNey65Tts2w9Hg5KCAyN",
+        "ts": "2026-10-30T14:42:37"
+      }
+    ],
+    "text_id": "TU0GMxk1nF9cZAYPHROnF",
+    "toc_id": "PKNey65Tts2w9Hg5KCAyN"
+  },
+  "46. ཆེ་བའི་ཆེ་མཆོག་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "3V6QLWa2Ffnzc3koXl8zP",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "cr9wwWqjqla2fMV3Cysi2",
+        "ts": "2026-10-30T14:42:38"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 613,
+        "edition_id": "3V6QLWa2Ffnzc3koXl8zP",
+        "segments": 4,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:38"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "0JC532YzRgHgWouhtxEtI",
+        "ts": "2026-10-30T14:42:38"
+      }
+    ],
+    "text_id": "cr9wwWqjqla2fMV3Cysi2",
+    "toc_id": "0JC532YzRgHgWouhtxEtI"
+  },
+  "47. སྟོན་མཆོག་དམ་པ་ཞེས་བྱ་བ་བཞུགས་སོ.md": {
+    "edition_id": "72ssQ3BCxGw5BZeMAsu21",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "pwW1hAKDcSP3FIcsi40qM",
+        "ts": "2026-10-30T14:42:39"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1239,
+        "edition_id": "72ssQ3BCxGw5BZeMAsu21",
+        "segments": 8,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:40"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "uVMRSnVVfHuMzxWDDzgsc",
+        "ts": "2026-10-30T14:42:40"
+      }
+    ],
+    "text_id": "pwW1hAKDcSP3FIcsi40qM",
+    "toc_id": "uVMRSnVVfHuMzxWDDzgsc"
+  },
+  "48. སྒྲུབ་བརྒྱུད་དཔལ་ལྡན་སྟག་ལུང་པ་ཆེན་པོའི་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ་བཞུགས་སོ.md": {
+    "edition_id": "E5EOuxoEXJ2nwMXjOTfaR",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "mPif6yKblIgpc9768j7Ui",
+        "ts": "2026-10-30T14:42:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1804,
+        "edition_id": "E5EOuxoEXJ2nwMXjOTfaR",
+        "segments": 12,
+        "step": "edition",
+        "ts": "2026-10-30T14:42:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "7ZX7c09aVq3pn06wvLhQr",
+        "ts": "2026-10-30T14:42:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T14:42:42"
+      }
+    ],
+    "text_id": "mPif6yKblIgpc9768j7Ui",
+    "toc_id": "7ZX7c09aVq3pn06wvLhQr",
+    "yigchungs": 1
+  }
+}

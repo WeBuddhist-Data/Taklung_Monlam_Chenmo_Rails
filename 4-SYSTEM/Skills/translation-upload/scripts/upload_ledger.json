@@ -1,1 +1,1805 @@
-{}
+{
+  "01. Refuge, Bodhicitta, Invocation, Blessing the Foundation, and so on.md": {
+    "aligned_to_edition_id": "iJURscCTTnYBHCX3LDURj",
+    "edition_id": "hhyeoqZaMPjEKvx7bhZg3",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "ng00Z8zRb8vpJvi6QL4vn",
+        "ts": "2026-10-30T15:55:23"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5330,
+        "edition_id": "hhyeoqZaMPjEKvx7bhZg3",
+        "segments": 37,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:24"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 37,
+        "root_edition_id": "iJURscCTTnYBHCX3LDURj",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:24"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "I2i7cprEkzSsrSi4MOWOo",
+        "ts": "2026-10-30T15:55:25"
+      }
+    ],
+    "root_edition_id": "iJURscCTTnYBHCX3LDURj",
+    "root_text_id": "Ee5OL68wz7BUTuyEL8vtb",
+    "text_id": "ng00Z8zRb8vpJvi6QL4vn",
+    "toc_id": "I2i7cprEkzSsrSi4MOWOo"
+  },
+  "03. The Fifteen Dharma Practices of the Taklung.md": {
+    "aligned_to_edition_id": "s8PXHaCSE4KOqGm87954n",
+    "edition_id": "ZbNYRtVuj4nLXBOejcA0w",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "ZkHxd7PGGnGA3d6DiVS68",
+        "ts": "2026-10-30T15:55:27"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 32215,
+        "edition_id": "ZbNYRtVuj4nLXBOejcA0w",
+        "segments": 170,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:27"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 170,
+        "root_edition_id": "s8PXHaCSE4KOqGm87954n",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:28"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "yrocGTEwRGcQatkjZb23z",
+        "ts": "2026-10-30T15:55:28"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 14,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:29"
+      }
+    ],
+    "root_edition_id": "s8PXHaCSE4KOqGm87954n",
+    "root_text_id": "dLGTNcQM0A9kPqOVCxZTD",
+    "text_id": "ZkHxd7PGGnGA3d6DiVS68",
+    "toc_id": "yrocGTEwRGcQatkjZb23z",
+    "yigchungs": 14
+  },
+  "05. The Third Event of the Day (Sojong Vow).md": {
+    "aligned_to_edition_id": "iR07pJHLCWerxrf6rWfn9",
+    "edition_id": "RyKI5Z0AMw2h5zPtC35zg",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "JEV1qUb9DmpvnUV4eClWc",
+        "ts": "2026-10-30T15:55:30"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1913,
+        "edition_id": "RyKI5Z0AMw2h5zPtC35zg",
+        "segments": 15,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:30"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 15,
+        "root_edition_id": "iR07pJHLCWerxrf6rWfn9",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:31"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "l1SUMwHfw36lR7J5TL1oN",
+        "ts": "2026-10-30T15:55:31"
+      }
+    ],
+    "root_edition_id": "iR07pJHLCWerxrf6rWfn9",
+    "root_text_id": "dByTGcXap28C7iOS7nBxM",
+    "text_id": "JEV1qUb9DmpvnUV4eClWc",
+    "toc_id": "l1SUMwHfw36lR7J5TL1oN"
+  },
+  "07. Praise of the Sage.md": {
+    "aligned_to_edition_id": "Kqcaxj40woPsUbKOwELgb",
+    "edition_id": "ieo2xjfwOuT5eN95IhGfV",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "Ikz3MQfA0fVp4niLVp5yw",
+        "ts": "2026-10-30T15:55:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 3389,
+        "edition_id": "ieo2xjfwOuT5eN95IhGfV",
+        "segments": 20,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 20,
+        "root_edition_id": "Kqcaxj40woPsUbKOwELgb",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "elZc5aDcFCAunz5W7NHHg",
+        "ts": "2026-10-30T15:55:34"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:34"
+      }
+    ],
+    "root_edition_id": "Kqcaxj40woPsUbKOwELgb",
+    "root_text_id": "DPqfnJ1KaBxDTSkVoyyVI",
+    "text_id": "Ikz3MQfA0fVp4niLVp5yw",
+    "toc_id": "elZc5aDcFCAunz5W7NHHg",
+    "yigchungs": 1
+  },
+  "08. Praise of the King of Sages and Disciples Called The Loud Sound of Drums That Awakens All Beings Through ….md": {
+    "aligned_to_edition_id": "sIiwiwXAmZ4wUI4ZgivRW",
+    "edition_id": "vGfG6VcoEwYLHXdVjF3qE",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "RuidDyq5KArFDQYyPF9Ff",
+        "ts": "2026-10-30T15:55:35"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6071,
+        "edition_id": "vGfG6VcoEwYLHXdVjF3qE",
+        "segments": 27,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:36"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 27,
+        "root_edition_id": "sIiwiwXAmZ4wUI4ZgivRW",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:36"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "2pbXR0xEAmulynyziJXT7",
+        "ts": "2026-10-30T15:55:36"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:37"
+      }
+    ],
+    "root_edition_id": "sIiwiwXAmZ4wUI4ZgivRW",
+    "root_text_id": "b7sGy7MoC3Xp3Fj5OQNt5",
+    "text_id": "RuidDyq5KArFDQYyPF9Ff",
+    "toc_id": "2pbXR0xEAmulynyziJXT7",
+    "yigchungs": 1
+  },
+  "09. The Tea Offering Deathless Amrita.md": {
+    "aligned_to_edition_id": "AMC8U39WVwRCJPiuPXSyH",
+    "edition_id": "FftaYzjxjz7xdzzLzkTwR",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "MgKuEBORJ75gFTbfMSi1D",
+        "ts": "2026-10-30T15:48:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1446,
+        "edition_id": "FftaYzjxjz7xdzzLzkTwR",
+        "segments": 8,
+        "step": "edition",
+        "ts": "2026-10-30T15:48:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 8,
+        "root_edition_id": "AMC8U39WVwRCJPiuPXSyH",
+        "step": "alignment",
+        "ts": "2026-10-30T15:48:34"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "tImxdL9AmIu52x7MUCngr",
+        "ts": "2026-10-30T15:48:34"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:48:35"
+      }
+    ],
+    "root_edition_id": "AMC8U39WVwRCJPiuPXSyH",
+    "root_text_id": "2Hz1mmfJ0ujzU8lBLgGOd",
+    "text_id": "MgKuEBORJ75gFTbfMSi1D",
+    "toc_id": "tImxdL9AmIu52x7MUCngr",
+    "yigchungs": 1
+  },
+  "10. Prayer to the Guru and Lineage.md": {
+    "aligned_to_edition_id": "Z9AXd2uvZDeLCWQGX3LQp",
+    "edition_id": "dm9gTQYbMvKZQGjpEXFBo",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "gK0JyWcye1FrBpgAHwcgN",
+        "ts": "2026-10-30T15:55:38"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 8735,
+        "edition_id": "dm9gTQYbMvKZQGjpEXFBo",
+        "segments": 50,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:38"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 50,
+        "root_edition_id": "Z9AXd2uvZDeLCWQGX3LQp",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:39"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "R5plpKZdTXJyyQPPYg9W3",
+        "ts": "2026-10-30T15:55:39"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:39"
+      }
+    ],
+    "root_edition_id": "Z9AXd2uvZDeLCWQGX3LQp",
+    "root_text_id": "tJWpqs7aEFapeYdFaN6XP",
+    "text_id": "gK0JyWcye1FrBpgAHwcgN",
+    "toc_id": "R5plpKZdTXJyyQPPYg9W3",
+    "yigchungs": 1
+  },
+  "11. This is the Supplication of the Kagyu called the Manika Crystal.md": {
+    "aligned_to_edition_id": "JeSYMHLcdQi1O5rohhB3Q",
+    "edition_id": "qre8uMoJofEMkr8OlxI07",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "OkLKU0nESiTnEuIPTE7Vv",
+        "ts": "2026-10-30T15:55:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 7202,
+        "edition_id": "qre8uMoJofEMkr8OlxI07",
+        "segments": 14,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 14,
+        "root_edition_id": "JeSYMHLcdQi1O5rohhB3Q",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:42"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "E7O6tUztHVQHzlskk2uwl",
+        "ts": "2026-10-30T15:55:42"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:42"
+      }
+    ],
+    "root_edition_id": "JeSYMHLcdQi1O5rohhB3Q",
+    "root_text_id": "85vxyjP08AOeEbmqPqnTl",
+    "text_id": "OkLKU0nESiTnEuIPTE7Vv",
+    "toc_id": "E7O6tUztHVQHzlskk2uwl",
+    "yigchungs": 2
+  },
+  "12. Knowing the Space of Objects of Knowledge.md": {
+    "aligned_to_edition_id": "4MjK3FwocD9iSgDhlNY61",
+    "edition_id": "GYdm3K4Uixg7aAy59HzZo",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "wtvKMcQFBsdpazBYBoH0a",
+        "ts": "2026-10-30T15:55:44"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 8070,
+        "edition_id": "GYdm3K4Uixg7aAy59HzZo",
+        "segments": 39,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:44"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 39,
+        "root_edition_id": "4MjK3FwocD9iSgDhlNY61",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:44"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "Bv7DHdj2UneWtzZlYScgK",
+        "ts": "2026-10-30T15:55:45"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:45"
+      }
+    ],
+    "root_edition_id": "4MjK3FwocD9iSgDhlNY61",
+    "root_text_id": "s3sOcMVKsgPaDESutjv0y",
+    "text_id": "wtvKMcQFBsdpazBYBoH0a",
+    "toc_id": "Bv7DHdj2UneWtzZlYScgK",
+    "yigchungs": 2
+  },
+  "13. This is the Prayer Based on the Biography of the Protector of Beings Phagmo Drupa called the Pleasant Rain of ….md": {
+    "aligned_to_edition_id": "OL025Rbmy0mKQzwllM2wv",
+    "edition_id": "Vw7WUFMigdiTDoaeBVjXn",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "SyJXgMqP4kFZwGbK1TiW9",
+        "ts": "2026-10-30T15:55:46"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6494,
+        "edition_id": "Vw7WUFMigdiTDoaeBVjXn",
+        "segments": 23,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:47"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 23,
+        "root_edition_id": "OL025Rbmy0mKQzwllM2wv",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:47"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "08AeZuBaeytW1KmUI6gYb",
+        "ts": "2026-10-30T15:55:47"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:48"
+      }
+    ],
+    "root_edition_id": "OL025Rbmy0mKQzwllM2wv",
+    "root_text_id": "ofgaijZXzGsG2extUakpj",
+    "text_id": "SyJXgMqP4kFZwGbK1TiW9",
+    "toc_id": "08AeZuBaeytW1KmUI6gYb",
+    "yigchungs": 1
+  },
+  "14. This is the Praise of the Life Story of Glorious Taklung Tangpa called the Great Drum of Sincere Faith.md": {
+    "aligned_to_edition_id": "gg12pVD1KSGUKieb6GIpP",
+    "edition_id": "sEOOeoVgyvNM6gvj9YH7J",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "5ySu2Ye99WQkazlGPJHni",
+        "ts": "2026-10-30T15:55:49"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 13693,
+        "edition_id": "sEOOeoVgyvNM6gvj9YH7J",
+        "segments": 64,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:50"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 64,
+        "root_edition_id": "gg12pVD1KSGUKieb6GIpP",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:50"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "1qjtiGl4KRTm7Z6TcZ1hZ",
+        "ts": "2026-10-30T15:55:50"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:51"
+      }
+    ],
+    "root_edition_id": "gg12pVD1KSGUKieb6GIpP",
+    "root_text_id": "eYde3QOFkkp93JQAQUjqe",
+    "text_id": "5ySu2Ye99WQkazlGPJHni",
+    "toc_id": "1qjtiGl4KRTm7Z6TcZ1hZ",
+    "yigchungs": 1
+  },
+  "15. Condensed Birth Stories of Thangpa.md": {
+    "aligned_to_edition_id": "6KKpEmA1NEJ1Fy7lWbnP6",
+    "edition_id": "1Ytrw3N9POvwjr3pPOhWl",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "WDoCP4l9P7jjafWHSs6B5",
+        "ts": "2026-10-30T15:55:52"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 671,
+        "edition_id": "1Ytrw3N9POvwjr3pPOhWl",
+        "segments": 4,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:52"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 4,
+        "root_edition_id": "6KKpEmA1NEJ1Fy7lWbnP6",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:53"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "0nyf5mUs5SJu3ZmyPxOom",
+        "ts": "2026-10-30T15:55:53"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:53"
+      }
+    ],
+    "root_edition_id": "6KKpEmA1NEJ1Fy7lWbnP6",
+    "root_text_id": "r7VUV6SXBmTSsugRCKXei",
+    "text_id": "WDoCP4l9P7jjafWHSs6B5",
+    "toc_id": "0nyf5mUs5SJu3ZmyPxOom",
+    "yigchungs": 1
+  },
+  "16. Praise of the Previous Lives of TaklungThangpa Rinpoche.md": {
+    "aligned_to_edition_id": "jTLpqq0YLy0UMok0R7fIe",
+    "edition_id": "5Iw5vCckOeXx2UEpD1tFX",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "VcW7yxFEZMgOpIYxvn2tt",
+        "ts": "2026-10-30T15:55:55"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 2834,
+        "edition_id": "5Iw5vCckOeXx2UEpD1tFX",
+        "segments": 12,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:55"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 12,
+        "root_edition_id": "jTLpqq0YLy0UMok0R7fIe",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:56"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "jyCkin2YVpputoKx2B5Vu",
+        "ts": "2026-10-30T15:55:56"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:56"
+      }
+    ],
+    "root_edition_id": "jTLpqq0YLy0UMok0R7fIe",
+    "root_text_id": "alBsTikMDxVc3ddJoZ3k2",
+    "text_id": "VcW7yxFEZMgOpIYxvn2tt",
+    "toc_id": "jyCkin2YVpputoKx2B5Vu",
+    "yigchungs": 1
+  },
+  "17. A Supplication Prayer Recounting the Liberating Life of Sangye WönDrakpa Pal Özer Zangpo, the Emanation of ….md": {
+    "aligned_to_edition_id": "9xY8aumM1AFyKp8EgljdF",
+    "edition_id": "36gQYshvbdJYnh9nQ36yi",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "0F2u1w8ixOmbo2wWeqAgg",
+        "ts": "2026-10-30T15:55:57"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 11696,
+        "edition_id": "36gQYshvbdJYnh9nQ36yi",
+        "segments": 43,
+        "step": "edition",
+        "ts": "2026-10-30T15:55:58"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 43,
+        "root_edition_id": "9xY8aumM1AFyKp8EgljdF",
+        "step": "alignment",
+        "ts": "2026-10-30T15:55:58"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "5cio4fvKJRE7eiGDo6XBA",
+        "ts": "2026-10-30T15:55:59"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:55:59"
+      }
+    ],
+    "root_edition_id": "9xY8aumM1AFyKp8EgljdF",
+    "root_text_id": "p7rnKes0T4cVMC3zcxi2p",
+    "text_id": "0F2u1w8ixOmbo2wWeqAgg",
+    "toc_id": "5cio4fvKJRE7eiGDo6XBA",
+    "yigchungs": 1
+  },
+  "18. Increasing the Excellency of Samsara and Nirvana Offering Clouds of the Sixteen Elders of the Buddha.md": {
+    "aligned_to_edition_id": "QaFS3httAZ4GlhelYJcl8",
+    "edition_id": "bsaCFVrQfObrQ9sOt1z4a",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "WWzklnvAHGsNIjmvQRRHo",
+        "ts": "2026-10-30T15:56:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 72128,
+        "edition_id": "bsaCFVrQfObrQ9sOt1z4a",
+        "segments": 522,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:03"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 522,
+        "root_edition_id": "QaFS3httAZ4GlhelYJcl8",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:05"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "jrptyEb7XN2SkVl8jTVym",
+        "ts": "2026-10-30T15:56:05"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 50,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:06"
+      }
+    ],
+    "root_edition_id": "QaFS3httAZ4GlhelYJcl8",
+    "root_text_id": "gBQSwHKwGbpewvI6IcQDz",
+    "text_id": "WWzklnvAHGsNIjmvQRRHo",
+    "toc_id": "jrptyEb7XN2SkVl8jTVym",
+    "yigchungs": 50
+  },
+  "19. Supplication to Marpa, Milarepa, and DakpoLhaje Invoking their Wisdom Mind.md": {
+    "aligned_to_edition_id": "VYhGQY44tZQUfa0mfVHr8",
+    "edition_id": "2o74ie5bJyqU8WsoXqHQ3",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "SwNDWFIDYe8X75GBA1syc",
+        "ts": "2026-10-30T15:56:07"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 8621,
+        "edition_id": "2o74ie5bJyqU8WsoXqHQ3",
+        "segments": 43,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:08"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 43,
+        "root_edition_id": "VYhGQY44tZQUfa0mfVHr8",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:08"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "LNWwzvafGgUBftv6fNCd3",
+        "ts": "2026-10-30T15:56:08"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:09"
+      }
+    ],
+    "root_edition_id": "VYhGQY44tZQUfa0mfVHr8",
+    "root_text_id": "u35JrGDUdfgq4BaW7Ph2l",
+    "text_id": "SwNDWFIDYe8X75GBA1syc",
+    "toc_id": "LNWwzvafGgUBftv6fNCd3",
+    "yigchungs": 1
+  },
+  "20. Guruyoga of Marpa, Milarepa, and DhakpoLhaje, the Chiefs of the Teachings of Practice Lineage, Swift Bestowal ….md": {
+    "aligned_to_edition_id": "gqt5HBWfUDHwRYAi2lUQJ",
+    "edition_id": "QCvLSbHKUI234wK3TCctB",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "EQGVIK4UeulrZEuDtaAU9",
+        "ts": "2026-10-30T15:56:10"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6249,
+        "edition_id": "QCvLSbHKUI234wK3TCctB",
+        "segments": 34,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:10"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 34,
+        "root_edition_id": "gqt5HBWfUDHwRYAi2lUQJ",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:11"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "XQwUoqW96eQ1qE7Mv8NnE",
+        "ts": "2026-10-30T15:56:11"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 10,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:11"
+      }
+    ],
+    "root_edition_id": "gqt5HBWfUDHwRYAi2lUQJ",
+    "root_text_id": "LNLoMDoybCCiirm60Ky6f",
+    "text_id": "EQGVIK4UeulrZEuDtaAU9",
+    "toc_id": "XQwUoqW96eQ1qE7Mv8NnE",
+    "yigchungs": 10
+  },
+  "21. This is the Guru Yoga based on the Taklungpa’s Protector Achala, called the Swift Path to Union (Guruyoga ….md": {
+    "aligned_to_edition_id": "JtYbMCOZJAKJPxK1hufV1",
+    "edition_id": "1wxCcuY5msHDOf2PjTSCD",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "fqGhwElLVt2vHv9CwnLZr",
+        "ts": "2026-10-30T15:56:13"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 10733,
+        "edition_id": "1wxCcuY5msHDOf2PjTSCD",
+        "segments": 52,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:13"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 52,
+        "root_edition_id": "JtYbMCOZJAKJPxK1hufV1",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:14"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "1aB7keyrEJhy0Y5qKa9NJ",
+        "ts": "2026-10-30T15:56:14"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 5,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:14"
+      }
+    ],
+    "root_edition_id": "JtYbMCOZJAKJPxK1hufV1",
+    "root_text_id": "hWzy3tu83JvjkdwS4tYrZ",
+    "text_id": "fqGhwElLVt2vHv9CwnLZr",
+    "toc_id": "1aB7keyrEJhy0Y5qKa9NJ",
+    "yigchungs": 5
+  },
+  "22. This is the Daily Practice of the Guru Yoga of the Ultimate Permanent Vajra, the Blue Akshobhya, called ….md": {
+    "aligned_to_edition_id": "MMxOiINcd8N6SDAXsOev7",
+    "edition_id": "tETSTikTFHd3g0dv8hjTo",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "2kV8kAU0v24HGCVLFnEwP",
+        "ts": "2026-10-30T15:56:16"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6992,
+        "edition_id": "tETSTikTFHd3g0dv8hjTo",
+        "segments": 51,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:16"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 51,
+        "root_edition_id": "MMxOiINcd8N6SDAXsOev7",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:16"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "EPcvxNl4JpiC5bkyTydWx",
+        "ts": "2026-10-30T15:56:17"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 16,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:18"
+      }
+    ],
+    "root_edition_id": "MMxOiINcd8N6SDAXsOev7",
+    "root_text_id": "Tl4DQwmKwJhRm6XQ9yGgF",
+    "text_id": "2kV8kAU0v24HGCVLFnEwP",
+    "toc_id": "EPcvxNl4JpiC5bkyTydWx",
+    "yigchungs": 16
+  },
+  "23. Herein is contained The Torma Dedication, Source of All Siddhis.md": {
+    "aligned_to_edition_id": "QKKCzSsBsUoo50KzTl5vt",
+    "edition_id": "YS7Fx8fsieZaDxpqvjmhb",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "vFO1mJHHrbLyX9ECGxQZg",
+        "ts": "2026-10-30T15:56:19"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 13148,
+        "edition_id": "YS7Fx8fsieZaDxpqvjmhb",
+        "segments": 78,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:19"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 78,
+        "root_edition_id": "QKKCzSsBsUoo50KzTl5vt",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:20"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "ow5Qvyq1UyYV6D9SO43sy",
+        "ts": "2026-10-30T15:56:20"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 11,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:21"
+      }
+    ],
+    "root_edition_id": "QKKCzSsBsUoo50KzTl5vt",
+    "root_text_id": "D7bkKQVP1g02lYPK0IZy9",
+    "text_id": "vFO1mJHHrbLyX9ECGxQZg",
+    "toc_id": "ow5Qvyq1UyYV6D9SO43sy",
+    "yigchungs": 11
+  },
+  "27. The Prayer for Rebirth in Sukhāvatī, composed by Ācārya Nāgārjuna.md": {
+    "aligned_to_edition_id": "VFmEl9NLro0jPTY8Ig2z7",
+    "edition_id": "zGu6QvFwlfKTB9RHiMOWa",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "s5VRyBIeuKBj6v4lgHDsT",
+        "ts": "2026-10-30T15:56:22"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 9875,
+        "edition_id": "zGu6QvFwlfKTB9RHiMOWa",
+        "segments": 38,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:22"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 38,
+        "root_edition_id": "VFmEl9NLro0jPTY8Ig2z7",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:23"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "mZc0zgzyhMATokHlU6Nwj",
+        "ts": "2026-10-30T15:56:23"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:23"
+      }
+    ],
+    "root_edition_id": "VFmEl9NLro0jPTY8Ig2z7",
+    "root_text_id": "h2uHKsJ0ivvTbf6IPDt4I",
+    "text_id": "s5VRyBIeuKBj6v4lgHDsT",
+    "toc_id": "mZc0zgzyhMATokHlU6Nwj",
+    "yigchungs": 2
+  },
+  "29. Aspiration of Pure Realm Free from Dust (Abhirati).md": {
+    "aligned_to_edition_id": "VVIlusRgnXlyfUBmEXQEc",
+    "edition_id": "54b6MCxjMy77YSKGTJD26",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "OlzNW1q789bwTOAH75ZIM",
+        "ts": "2026-10-30T15:56:25"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 9687,
+        "edition_id": "54b6MCxjMy77YSKGTJD26",
+        "segments": 35,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:25"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 35,
+        "root_edition_id": "VVIlusRgnXlyfUBmEXQEc",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:26"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "bq1qvwQTjrKYok198gVvM",
+        "ts": "2026-10-30T15:56:26"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:26"
+      }
+    ],
+    "root_edition_id": "VVIlusRgnXlyfUBmEXQEc",
+    "root_text_id": "xcg6jFKlptRuSVvuWjQPT",
+    "text_id": "OlzNW1q789bwTOAH75ZIM",
+    "toc_id": "bq1qvwQTjrKYok198gVvM",
+    "yigchungs": 1
+  },
+  "30. Aspirations of Akshobhya.md": {
+    "aligned_to_edition_id": "JbtM4AMKSHvO3vPw0dMXp",
+    "edition_id": "4rUaFJ1PBf084tG3BeUnp",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "pS9fi79DDESZMBDuWzNjy",
+        "ts": "2026-10-30T15:56:27"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 4444,
+        "edition_id": "4rUaFJ1PBf084tG3BeUnp",
+        "segments": 19,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:28"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 19,
+        "root_edition_id": "JbtM4AMKSHvO3vPw0dMXp",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:28"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "svktfQMrkdzCUDf8epUv9",
+        "ts": "2026-10-30T15:56:29"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:29"
+      }
+    ],
+    "root_edition_id": "JbtM4AMKSHvO3vPw0dMXp",
+    "root_text_id": "ZS4GaHSobDNIsCaRCZkb0",
+    "text_id": "pS9fi79DDESZMBDuWzNjy",
+    "toc_id": "svktfQMrkdzCUDf8epUv9",
+    "yigchungs": 1
+  },
+  "31. The Aspiration Prayer of Cakrasaṃvara.md": {
+    "aligned_to_edition_id": "oh84MYB0Bel2UYLoXDcEz",
+    "edition_id": "C3gTMzgFOw7JWkf0XXffK",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "FnKqiWwsR0z10FiQMnIoh",
+        "ts": "2026-10-30T15:56:30"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 11476,
+        "edition_id": "C3gTMzgFOw7JWkf0XXffK",
+        "segments": 52,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:31"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 52,
+        "root_edition_id": "oh84MYB0Bel2UYLoXDcEz",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:31"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "455LNQGKsBHdq3Op8vkRt",
+        "ts": "2026-10-30T15:56:31"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:32"
+      }
+    ],
+    "root_edition_id": "oh84MYB0Bel2UYLoXDcEz",
+    "root_text_id": "PrO8otAZBIjOG7tJV8Mlq",
+    "text_id": "FnKqiWwsR0z10FiQMnIoh",
+    "toc_id": "455LNQGKsBHdq3Op8vkRt",
+    "yigchungs": 1
+  },
+  "32. The Lamrim Aspiration Prayer.md": {
+    "aligned_to_edition_id": "27ZH6MxbOG583ZNarse2O",
+    "edition_id": "jPoqe08BKj2IJ04SHPPy3",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "7THgD5wmzP6OqCP8fv0MO",
+        "ts": "2026-10-30T19:56:23"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 8709,
+        "edition_id": "jPoqe08BKj2IJ04SHPPy3",
+        "segments": 42,
+        "step": "edition",
+        "ts": "2026-10-30T19:56:24"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 42,
+        "root_edition_id": "27ZH6MxbOG583ZNarse2O",
+        "step": "alignment",
+        "ts": "2026-10-30T19:56:24"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "ykV5kKXF4G6kfl5L7GEdO",
+        "ts": "2026-10-30T19:56:24"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 3,
+        "step": "yigchungs",
+        "ts": "2026-10-30T19:56:25"
+      }
+    ],
+    "root_edition_id": "27ZH6MxbOG583ZNarse2O",
+    "root_text_id": "AkTP9bB5wI9MH5MD915m5",
+    "text_id": "7THgD5wmzP6OqCP8fv0MO",
+    "toc_id": "ykV5kKXF4G6kfl5L7GEdO",
+    "yigchungs": 3
+  },
+  "33. Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa.md": {
+    "aligned_to_edition_id": "dvXvcsSWsj9HsU0wLX51V",
+    "edition_id": "NlSKOQYMp0cN2cUNcYaQa",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "1L42vXKejbr58gtoAlzRw",
+        "ts": "2026-10-30T15:56:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5572,
+        "edition_id": "NlSKOQYMp0cN2cUNcYaQa",
+        "segments": 34,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:33"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 34,
+        "root_edition_id": "dvXvcsSWsj9HsU0wLX51V",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:34"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "zrMUy97ECEmM6rN4Oa8jN",
+        "ts": "2026-10-30T15:56:34"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 4,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:34"
+      }
+    ],
+    "root_edition_id": "dvXvcsSWsj9HsU0wLX51V",
+    "root_text_id": "0ZWQp640HrRnoFH1ZOWzv",
+    "text_id": "1L42vXKejbr58gtoAlzRw",
+    "toc_id": "zrMUy97ECEmM6rN4Oa8jN",
+    "yigchungs": 4
+  },
+  "34. Chanting the Names of Manjusri.md": {
+    "aligned_to_edition_id": "IQd3wQsW063sRFvZfBpCw",
+    "edition_id": "N2bd76oBVoXxal4ixYECF",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "vLWkmWLmbbOjpJpPil6zv",
+        "ts": "2026-10-30T15:56:36"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 26559,
+        "edition_id": "N2bd76oBVoXxal4ixYECF",
+        "segments": 179,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:37"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 179,
+        "root_edition_id": "IQd3wQsW063sRFvZfBpCw",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:37"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "ARhj42hHYMLzIIFuwbk83",
+        "ts": "2026-10-30T15:56:38"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:38"
+      }
+    ],
+    "root_edition_id": "IQd3wQsW063sRFvZfBpCw",
+    "root_text_id": "WpiccRnZhe8PPGby2ktKs",
+    "text_id": "vLWkmWLmbbOjpJpPil6zv",
+    "toc_id": "ARhj42hHYMLzIIFuwbk83",
+    "yigchungs": 1
+  },
+  "35. The Heart of Wisdom.md": {
+    "aligned_to_edition_id": "V7DB0V8522WjIyoxpkjuP",
+    "edition_id": "iuVuGwiELwu8QynZnVZvg",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "wSCqcyS8XKBHdFb6JYVR7",
+        "ts": "2026-10-31T15:26:14"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 5239,
+        "edition_id": "iuVuGwiELwu8QynZnVZvg",
+        "segments": 73,
+        "step": "edition",
+        "ts": "2026-10-31T15:26:15"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 73,
+        "root_edition_id": "V7DB0V8522WjIyoxpkjuP",
+        "step": "alignment",
+        "ts": "2026-10-31T15:26:15"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "vsZRWP1c1FDywcjd6R21k",
+        "ts": "2026-10-31T15:26:16"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-31T15:26:16"
+      }
+    ],
+    "root_edition_id": "V7DB0V8522WjIyoxpkjuP",
+    "root_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+    "text_id": "wSCqcyS8XKBHdFb6JYVR7",
+    "toc_id": "vsZRWP1c1FDywcjd6R21k",
+    "yigchungs": 1
+  },
+  "36. The Profound Dharma of the Glorious Taklung Tradition The White Umbrella Practice Method That Protects All ….md": {
+    "aligned_to_edition_id": "Z9I6L5GUTY5v1tnlecdaD",
+    "edition_id": "VY1EaGnsIr3cdbeGKbrSl",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "6LVJaOGS2clnhqDVjeYVY",
+        "ts": "2026-10-30T15:56:39"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 6122,
+        "edition_id": "VY1EaGnsIr3cdbeGKbrSl",
+        "segments": 86,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:40"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 86,
+        "root_edition_id": "Z9I6L5GUTY5v1tnlecdaD",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:40"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "N9r8zfwlCPfep7GEObBFG",
+        "ts": "2026-10-30T15:56:41"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 5,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:41"
+      }
+    ],
+    "root_edition_id": "Z9I6L5GUTY5v1tnlecdaD",
+    "root_text_id": "xFdHjiHygfOPxMUYJyfl8",
+    "text_id": "6LVJaOGS2clnhqDVjeYVY",
+    "toc_id": "N9r8zfwlCPfep7GEObBFG",
+    "yigchungs": 5
+  },
+  "37. The Practice and Recitation of Usnisa-Sitatapatra The King of Birds, Garuda, as a Steed for Traveling to the ….md": {
+    "aligned_to_edition_id": "s2xFt7kU7VaLoIsRYpx66",
+    "edition_id": "G3ztGPKDM2XDJAcNZglT7",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "uTSaMTOAEFDnOWp0pZfZ5",
+        "ts": "2026-10-30T15:56:44"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 10371,
+        "edition_id": "G3ztGPKDM2XDJAcNZglT7",
+        "segments": 115,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:44"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 115,
+        "root_edition_id": "s2xFt7kU7VaLoIsRYpx66",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:45"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "ulyJX7PPeSWp3sHTsjl2J",
+        "ts": "2026-10-30T15:56:45"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 7,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:45"
+      }
+    ],
+    "root_edition_id": "s2xFt7kU7VaLoIsRYpx66",
+    "root_text_id": "RJ5KMXNp55unRAVFyw8y2",
+    "text_id": "uTSaMTOAEFDnOWp0pZfZ5",
+    "toc_id": "ulyJX7PPeSWp3sHTsjl2J",
+    "yigchungs": 7
+  },
+  "38. Sengdongma — the Lion-Faced Dakini.md": {
+    "aligned_to_edition_id": "6cngwMebFOMz0GKltyoQf",
+    "edition_id": "RAHLNspNCBxqtYQs516BJ",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "HQyPG7yqWV4LTzgp8tQDp",
+        "ts": "2026-10-30T15:56:48"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 2282,
+        "edition_id": "RAHLNspNCBxqtYQs516BJ",
+        "segments": 18,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:48"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 18,
+        "root_edition_id": "6cngwMebFOMz0GKltyoQf",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:48"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "XYYxx38z8ZZnQB5Gbujmb",
+        "ts": "2026-10-30T15:56:49"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 2,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:49"
+      }
+    ],
+    "root_edition_id": "6cngwMebFOMz0GKltyoQf",
+    "root_text_id": "RKfaS7yfe3dFFuFvNP9Bq",
+    "text_id": "HQyPG7yqWV4LTzgp8tQDp",
+    "toc_id": "XYYxx38z8ZZnQB5Gbujmb",
+    "yigchungs": 2
+  },
+  "39. Long Life Prayer of the 14th Gyalwang.md": {
+    "aligned_to_edition_id": "jwErm03zdDq8xfHELs9lj",
+    "edition_id": "u02Y73QZ2Q3P6Y0YuAViS",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "1DQQ65ozpAOZoP79WUsMV",
+        "ts": "2026-10-30T15:56:50"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 596,
+        "edition_id": "u02Y73QZ2Q3P6Y0YuAViS",
+        "segments": 3,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:51"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 3,
+        "root_edition_id": "jwErm03zdDq8xfHELs9lj",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:51"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "Nfa2fhoFP0lPemn0V34ZJ",
+        "ts": "2026-10-30T15:56:51"
+      }
+    ],
+    "root_edition_id": "jwErm03zdDq8xfHELs9lj",
+    "root_text_id": "Q2VOXq2BNeLAKRcjOGVMm",
+    "text_id": "1DQQ65ozpAOZoP79WUsMV",
+    "toc_id": "Nfa2fhoFP0lPemn0V34ZJ"
+  },
+  "40. A Long-Life Prayer Entitled May the Aims of This Prayer Be Fulfilled.md": {
+    "aligned_to_edition_id": "Z5JHzXz1zlxOl9rdT2Sbs",
+    "edition_id": "uyCtA04daFhzhfEAIFHUM",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "HroJai0IxRTuTpRESE6Ze",
+        "ts": "2026-10-30T15:56:53"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1967,
+        "edition_id": "uyCtA04daFhzhfEAIFHUM",
+        "segments": 7,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:53"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 7,
+        "root_edition_id": "Z5JHzXz1zlxOl9rdT2Sbs",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:53"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "MoLECPBIo3fTKCWoN5efI",
+        "ts": "2026-10-30T15:56:54"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:54"
+      }
+    ],
+    "root_edition_id": "Z5JHzXz1zlxOl9rdT2Sbs",
+    "root_text_id": "qF4DGlVwX3N6fz3fkxvRB",
+    "text_id": "HroJai0IxRTuTpRESE6Ze",
+    "toc_id": "MoLECPBIo3fTKCWoN5efI",
+    "yigchungs": 1
+  },
+  "41. Long-Life Prayer Called May All Virtue and Goodness Increase.md": {
+    "aligned_to_edition_id": "uPOGNLBbLAbIusv59SiU1",
+    "edition_id": "gscgWSZ1oBIYRGlse9flN",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "eAsZWzIaLms4OjAxwahbx",
+        "ts": "2026-10-30T15:56:56"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1904,
+        "edition_id": "gscgWSZ1oBIYRGlse9flN",
+        "segments": 7,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:56"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 7,
+        "root_edition_id": "uPOGNLBbLAbIusv59SiU1",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:56"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "CBA81irSzvDeGCs9PcCec",
+        "ts": "2026-10-30T15:56:57"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:56:57"
+      }
+    ],
+    "root_edition_id": "uPOGNLBbLAbIusv59SiU1",
+    "root_text_id": "CbR2VQq5rfLCyke5o8j21",
+    "text_id": "eAsZWzIaLms4OjAxwahbx",
+    "toc_id": "CBA81irSzvDeGCs9PcCec",
+    "yigchungs": 1
+  },
+  "42. Long-Life Prayer Called The Sun of Speech.md": {
+    "aligned_to_edition_id": "E3se0i2oatE0F3VujZqrq",
+    "edition_id": "cLLQN2TeT6Om0EpuaTy0g",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "TzRolFRnfl0UPvSZFskRS",
+        "ts": "2026-10-30T15:56:59"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1708,
+        "edition_id": "cLLQN2TeT6Om0EpuaTy0g",
+        "segments": 6,
+        "step": "edition",
+        "ts": "2026-10-30T15:56:59"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 6,
+        "root_edition_id": "E3se0i2oatE0F3VujZqrq",
+        "step": "alignment",
+        "ts": "2026-10-30T15:56:59"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "FHgXd20orLw9maFZ0Gk91",
+        "ts": "2026-10-30T15:57:00"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:57:00"
+      }
+    ],
+    "root_edition_id": "E3se0i2oatE0F3VujZqrq",
+    "root_text_id": "f2Ih1GgPz8zABiGFdPFxi",
+    "text_id": "TzRolFRnfl0UPvSZFskRS",
+    "toc_id": "FHgXd20orLw9maFZ0Gk91",
+    "yigchungs": 1
+  },
+  "43. Long-Life Prayer Called A Melodious Song for the Attainment of Deathlessness.md": {
+    "aligned_to_edition_id": "cVK6V7TRYAxPlODfslIlN",
+    "edition_id": "NLvJS8mAnT8byoorqNC7l",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "8JP8sjzIS0QDxywxN4vrI",
+        "ts": "2026-10-30T15:57:01"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 2033,
+        "edition_id": "NLvJS8mAnT8byoorqNC7l",
+        "segments": 9,
+        "step": "edition",
+        "ts": "2026-10-30T15:57:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 9,
+        "root_edition_id": "cVK6V7TRYAxPlODfslIlN",
+        "step": "alignment",
+        "ts": "2026-10-30T15:57:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "4shEYEtQ9sFLnFW0jCkXn",
+        "ts": "2026-10-30T15:57:02"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:57:03"
+      }
+    ],
+    "root_edition_id": "cVK6V7TRYAxPlODfslIlN",
+    "root_text_id": "LnE4hXiuFrOUKXcP9udr3",
+    "text_id": "8JP8sjzIS0QDxywxN4vrI",
+    "toc_id": "4shEYEtQ9sFLnFW0jCkXn",
+    "yigchungs": 1
+  },
+  "44. Butter Lamp Prayer by the Venerable Lord (Atisha).md": {
+    "aligned_to_edition_id": "rymAotiy4e2aWljWdYt06",
+    "edition_id": "ebyJzBeRJ6GG35Uh5Ju2n",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "xEUQUrv2CbmCOsvUnWAW1",
+        "ts": "2026-10-30T15:57:04"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1387,
+        "edition_id": "ebyJzBeRJ6GG35Uh5Ju2n",
+        "segments": 14,
+        "step": "edition",
+        "ts": "2026-10-30T15:57:04"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 14,
+        "root_edition_id": "rymAotiy4e2aWljWdYt06",
+        "step": "alignment",
+        "ts": "2026-10-30T15:57:05"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "gXTIyspTvpBiwvTGsge3D",
+        "ts": "2026-10-30T15:57:05"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:57:05"
+      }
+    ],
+    "root_edition_id": "rymAotiy4e2aWljWdYt06",
+    "root_text_id": "rY1YSRretLn5UjM7PLQqy",
+    "text_id": "xEUQUrv2CbmCOsvUnWAW1",
+    "toc_id": "gXTIyspTvpBiwvTGsge3D",
+    "yigchungs": 1
+  },
+  "45. The Pinnacle of the Victory Banner.md": {
+    "aligned_to_edition_id": "2DHsNkdQTNzqBUSKtGK5H",
+    "edition_id": "WE67D0iHC3jLKaXMmH0QD",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "Z0fFAg8Ra8cKopEypyMZI",
+        "ts": "2026-10-30T15:57:07"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 3134,
+        "edition_id": "WE67D0iHC3jLKaXMmH0QD",
+        "segments": 12,
+        "step": "edition",
+        "ts": "2026-10-30T15:57:07"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 12,
+        "root_edition_id": "2DHsNkdQTNzqBUSKtGK5H",
+        "step": "alignment",
+        "ts": "2026-10-30T15:57:07"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "vedGZxB7TDtn1aVJ1JoXJ",
+        "ts": "2026-10-30T15:57:08"
+      }
+    ],
+    "root_edition_id": "2DHsNkdQTNzqBUSKtGK5H",
+    "root_text_id": "TU0GMxk1nF9cZAYPHROnF",
+    "text_id": "Z0fFAg8Ra8cKopEypyMZI",
+    "toc_id": "vedGZxB7TDtn1aVJ1JoXJ"
+  },
+  "46. The Supreme Among the Great.md": {
+    "aligned_to_edition_id": "3V6QLWa2Ffnzc3koXl8zP",
+    "edition_id": "Y2ClB7NSJy8zB1BPz2qyG",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "6dEz0a5C0si7Ans0dXiRu",
+        "ts": "2026-10-30T15:57:09"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 1154,
+        "edition_id": "Y2ClB7NSJy8zB1BPz2qyG",
+        "segments": 4,
+        "step": "edition",
+        "ts": "2026-10-30T15:57:10"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 4,
+        "root_edition_id": "3V6QLWa2Ffnzc3koXl8zP",
+        "step": "alignment",
+        "ts": "2026-10-30T15:57:10"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "bUPPGrFckLMJ3TdKNVIgv",
+        "ts": "2026-10-30T15:57:10"
+      }
+    ],
+    "root_edition_id": "3V6QLWa2Ffnzc3koXl8zP",
+    "root_text_id": "cr9wwWqjqla2fMV3Cysi2",
+    "text_id": "6dEz0a5C0si7Ans0dXiRu",
+    "toc_id": "bUPPGrFckLMJ3TdKNVIgv"
+  },
+  "47. The Supreme and Sacred Teacher.md": {
+    "aligned_to_edition_id": "72ssQ3BCxGw5BZeMAsu21",
+    "edition_id": "V3DxFsW7OVXFkfDHOJ9fK",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "31EwZGqXIQodmp8RJwGNx",
+        "ts": "2026-10-30T15:57:12"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 2076,
+        "edition_id": "V3DxFsW7OVXFkfDHOJ9fK",
+        "segments": 8,
+        "step": "edition",
+        "ts": "2026-10-30T15:57:12"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 8,
+        "root_edition_id": "72ssQ3BCxGw5BZeMAsu21",
+        "step": "alignment",
+        "ts": "2026-10-30T15:57:12"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "74OZ1QNgqzBxuhIhAwOdi",
+        "ts": "2026-10-30T15:57:13"
+      }
+    ],
+    "root_edition_id": "72ssQ3BCxGw5BZeMAsu21",
+    "root_text_id": "pwW1hAKDcSP3FIcsi40qM",
+    "text_id": "31EwZGqXIQodmp8RJwGNx",
+    "toc_id": "74OZ1QNgqzBxuhIhAwOdi"
+  },
+  "48. Prayer for the Flourishing of the Teachings of the Glorious Great Taklungpa Practice Lineage.md": {
+    "aligned_to_edition_id": "E5EOuxoEXJ2nwMXjOTfaR",
+    "edition_id": "gDzbXplH6QUMafdfxxZKN",
+    "lang": "en",
+    "log": [
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "text",
+        "text_id": "0rfp2Wf5PkjBXVd1ImhaX",
+        "ts": "2026-10-30T15:57:14"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "chars": 3460,
+        "edition_id": "gDzbXplH6QUMafdfxxZKN",
+        "segments": 12,
+        "step": "edition",
+        "ts": "2026-10-30T15:57:14"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "pairs": 12,
+        "root_edition_id": "E5EOuxoEXJ2nwMXjOTfaR",
+        "step": "alignment",
+        "ts": "2026-10-30T15:57:15"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "step": "toc",
+        "toc_id": "ES4s7lLHuHiwNVbgrRuwz",
+        "ts": "2026-10-30T15:57:15"
+      },
+      {
+        "base": "https://library-prod.webuddhist.com",
+        "count": 1,
+        "step": "yigchungs",
+        "ts": "2026-10-30T15:57:15"
+      }
+    ],
+    "root_edition_id": "E5EOuxoEXJ2nwMXjOTfaR",
+    "root_text_id": "mPif6yKblIgpc9768j7Ui",
+    "text_id": "0rfp2Wf5PkjBXVd1ImhaX",
+    "toc_id": "ES4s7lLHuHiwNVbgrRuwz",
+    "yigchungs": 1
+  }
+}
