@@ -1,0 +1,55 @@
+{
+ "bdrc": "WA0RK0529",
+ "wiki": null,
+ "date": null,
+ "title": {
+  "en": "The Heart of Wisdom",
+  "bo": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།"
+ },
+ "alt_titles": [
+  {
+   "bo": "ཤེར་སྙིང་།"
+  },
+  {
+   "bo": "འཕགས་པ་བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།"
+  },
+  {
+   "bo": "ཤེར་རབ་སྙིང་པོ།"
+  }
+ ],
+ "language": "bo",
+ "commentary_of": null,
+ "translation_of": "j0aFMqWUNkfR99ekbFf4T",
+ "category_id": "uGpinx0GZlvU1uw44RyYS",
+ "license": "public",
+ "id": "bt0xXVpb3CcXI6cYqTr8n",
+ "contributions": [
+  {
+   "type": "person",
+   "id": "uki0xlRI7xzRnbIM5M87A",
+   "bdrc_id": "P1256",
+   "role": "translator",
+   "name": {
+    "bo": "སྒྲོ་ལོ་ཙཱ་བ་རིན་ཆེན་སྡེ།"
+   }
+  }
+ ],
+ "commentaries": [
+  "JmjgpOmWu27Z8Qu0zldVO",
+  "QZGVWIFEDxv5DJy2byPDj",
+  "OZUuFf2TG8JOgD95uwSBA"
+ ],
+ "translations": [
+  "nAeaBpPotJGaMqCyZxV0j",
+  "JDKwwWvxUyLyZYHZfxT7k",
+  "jAbkANAPGQNpXFgGJodLW"
+ ],
+ "editions": [
+  "kCC9HbEhy1RLWYaNNBEr9",
+  "V7DB0V8522WjIyoxpkjuP"
+ ],
+ "tag_ids": [
+  "ZPcgMZgVJxAMQ7rpfW72a",
+  "FZ5STsdU0eLvo7Nb2CpvH"
+ ]
+}
