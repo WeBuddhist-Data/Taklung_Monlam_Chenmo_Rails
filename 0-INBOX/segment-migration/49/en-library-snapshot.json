@@ -1,0 +1,623 @@
+{
+ "text": {
+  "bdrc": null,
+  "wiki": null,
+  "date": null,
+  "title": {
+   "en": "Prayer for the Future of the Dharma"
+  },
+  "alt_titles": null,
+  "language": "en",
+  "commentary_of": null,
+  "translation_of": "JzdTksx02HFu7AJcrZoca",
+  "category_id": "LCorCb2K98p3TICt3UCDm",
+  "license": "public",
+  "id": "afgXrSYjYkDRdi0yyC7Am",
+  "contributions": [],
+  "commentaries": [],
+  "translations": [],
+  "editions": [
+   "ZgcOwjZIwWNcISe28NJkp"
+  ],
+  "tag_ids": [
+   "ZPcgMZgVJxAMQ7rpfW72a",
+   "FZ5STsdU0eLvo7Nb2CpvH"
+  ]
+ },
+ "snapshot_taken": "2026-10-30T22:58:24+05:30",
+ "host": "https://library-prod.webuddhist.com",
+ "edition": {
+  "bdrc": null,
+  "wiki": null,
+  "type": "critical",
+  "source": "https://dharmamitra.org",
+  "colophon": null,
+  "incipit_title": null,
+  "alt_incipit_titles": null,
+  "id": "ZgcOwjZIwWNcISe28NJkp",
+  "text_id": "afgXrSYjYkDRdi0yyC7Am"
+ },
+ "content": "To the Buddhas Vipaśyin, Śikhin, and Viśvabhū,Krakucchanda, Kanakamuni, and Kāśyapa,To Śākyamuni Gautama, the god of gods,To the seven heroic Buddhas, I pay homage!In the past, for the sake of sentient beings,Whatever hardships I have undergone,And by the way I have surrendered my own happiness,May the teachings blaze for a long time to come!In the past, for the sake of those who were ill,I completely gave up my own livelihood;In order to protect destitute sentient beings,May the teachings blaze for a long time to come!By giving away my sons, daughters, and wives,Wealth, elephants, and chariots,I have given away for the sake of precious enlightenment;May the teachings blaze for a long time to come!By the offerings I have made to the Buddhas, Pratyekabuddhas,Śrāvakas, my father and mother,And to the sages,May the teachings blaze for a long time to come!For many tens of millions of eons, IHave experienced various kinds of suffering,And sought out the teachings for the sake of enlightenment;May the teachings blaze for a long time to come!Through my ethical discipline and spiritual vows,And by practicing austerities for a long time,I have made offerings to the Buddhas of the ten directions;May the teachings blaze for a long time to come!Because I possessed diligence in the past,I have been ever steadfast and overcome all opposition;For the sake of liberating all sentient beings,May the teachings blaze for a long time to come!I have constantly relied upon the ascetic practice of patience,And through my patience toward the harmful actions of sentient beings,Who are driven by the dregs of their afflictions,May the teachings blaze for a long time to come!Through my cultivation of the meditative concentrations, the liberations, the formless absorptions,And samādhis as numerous as the grains of sand in the Ganges,By the power of these meditations, may myTeachings blaze for a long time to come!For the sake of primordial wisdom, in the past,I relied upon the forests of asceticism,And by thoroughly studying many treatises,May the teachings blaze for a long time to come!Out of compassion, my flesh and blood,And my very life, I completely surrendered;Through the giving of my limbs and members,May the ways of the Dharma flourish and expand!Those who were previously sinful sentient beings,I have clearly brought to maturity through loving-kindness,And by establishing them in the three vehicles,May the sacrificial offering of the Dharma flourish!When I, in the past, became skillful means and wisdom,I liberated sentient beings from wrong views,And established them in the authentic view; through this,May the Dharma increase and expand!By means of the four ways of gathering disciples,I have liberated beings from the fire of the afflictions;Since I have defeated the proliferation of negativity,May my retinue remain for a very long time!Other non-Buddhist extremists,I have rescued from the waters of wrong views,And by establishing them in the authentic view,May I and my retinue always remain devoted!May the teachings blaze for a long time to come!May the Dharma traditions of the Dharma King TsongkhapaFlourish and expand,May the signs of obstacles be pacified,And may all favorable conditions be complete!By relying upon the two accumulationsConnected with myself and others throughout the three times,May the teachings of the Victorious Lobsang DrakpaBlaze for a long time to come!May the teachings, the sole source of benefit and happiness,Endure for a long time,And may the lives of the holy beings who uphold the teachingsBe as firm as a victory banner!",
+ "segmentation": {
+  "id": "KxkANxmpHzhPH4ojlmEoe",
+  "edition_id": "ZgcOwjZIwWNcISe28NJkp",
+  "text_id": "afgXrSYjYkDRdi0yyC7Am"
+ },
+ "segments": [
+  {
+   "id": "Hxxi8OlZ2rdLR7wrVDlX4",
+   "reference": "1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 0,
+     "end": 46
+    },
+    {
+     "start": 46,
+     "end": 84
+    },
+    {
+     "start": 84,
+     "end": 122
+    },
+    {
+     "start": 122,
+     "end": 164
+    }
+   ],
+   "text": "To the Buddhas Vipaśyin, Śikhin, and Viśvabhū,\nKrakucchanda, Kanakamuni, and Kāśyapa,\nTo Śākyamuni Gautama, the god of gods,\nTo the seven heroic Buddhas, I pay homage!"
+  },
+  {
+   "id": "2P76TIfYDPRx8HPe04SqV",
+   "reference": "2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 164,
+     "end": 209
+    },
+    {
+     "start": 209,
+     "end": 245
+    },
+    {
+     "start": 245,
+     "end": 296
+    },
+    {
+     "start": 296,
+     "end": 344
+    }
+   ],
+   "text": "In the past, for the sake of sentient beings,\nWhatever hardships I have undergone,\nAnd by the way I have surrendered my own happiness,\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "7SnGt78VniGSkxX79hvCq",
+   "reference": "3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 344,
+     "end": 392
+    },
+    {
+     "start": 392,
+     "end": 431
+    },
+    {
+     "start": 431,
+     "end": 477
+    },
+    {
+     "start": 477,
+     "end": 525
+    }
+   ],
+   "text": "In the past, for the sake of those who were ill,\nI completely gave up my own livelihood;\nIn order to protect destitute sentient beings,\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "rbm9m2aoT7L7mk2eYMTwC",
+   "reference": "4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 525,
+     "end": 570
+    },
+    {
+     "start": 570,
+     "end": 602
+    },
+    {
+     "start": 602,
+     "end": 659
+    },
+    {
+     "start": 659,
+     "end": 707
+    }
+   ],
+   "text": "By giving away my sons, daughters, and wives,\nWealth, elephants, and chariots,\nI have given away for the sake of precious enlightenment;\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "YvcgVvFAO3jdbvrd5uOXE",
+   "reference": "5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 707,
+     "end": 768
+    },
+    {
+     "start": 768,
+     "end": 799
+    },
+    {
+     "start": 799,
+     "end": 816
+    },
+    {
+     "start": 816,
+     "end": 864
+    }
+   ],
+   "text": "By the offerings I have made to the Buddhas, Pratyekabuddhas,\nŚrāvakas, my father and mother,\nAnd to the sages,\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "wk8P5tXOEff2c6UlftOwv",
+   "reference": "6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 864,
+     "end": 900
+    },
+    {
+     "start": 900,
+     "end": 944
+    },
+    {
+     "start": 944,
+     "end": 1003
+    },
+    {
+     "start": 1003,
+     "end": 1051
+    }
+   ],
+   "text": "For many tens of millions of eons, I\nHave experienced various kinds of suffering,\nAnd sought out the teachings for the sake of enlightenment;\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "WtVxRJOdd41TcVRkxVphZ",
+   "reference": "7",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1051,
+     "end": 1100
+    },
+    {
+     "start": 1100,
+     "end": 1146
+    },
+    {
+     "start": 1146,
+     "end": 1205
+    },
+    {
+     "start": 1205,
+     "end": 1253
+    }
+   ],
+   "text": "Through my ethical discipline and spiritual vows,\nAnd by practicing austerities for a long time,\nI have made offerings to the Buddhas of the ten directions;\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "O3qnMpCJnNx8BaQhfbCby",
+   "reference": "8",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1253,
+     "end": 1295
+    },
+    {
+     "start": 1295,
+     "end": 1350
+    },
+    {
+     "start": 1350,
+     "end": 1397
+    },
+    {
+     "start": 1397,
+     "end": 1445
+    }
+   ],
+   "text": "Because I possessed diligence in the past,\nI have been ever steadfast and overcome all opposition;\nFor the sake of liberating all sentient beings,\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "siFEq3McqwoR5kOkiRtOE",
+   "reference": "9",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1445,
+     "end": 1508
+    },
+    {
+     "start": 1508,
+     "end": 1578
+    },
+    {
+     "start": 1578,
+     "end": 1627
+    },
+    {
+     "start": 1627,
+     "end": 1675
+    }
+   ],
+   "text": "I have constantly relied upon the ascetic practice of patience,\nAnd through my patience toward the harmful actions of sentient beings,\nWho are driven by the dregs of their afflictions,\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "BDctcRIJjHbfpzyBjNQey",
+   "reference": "10",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1675,
+     "end": 1774
+    },
+    {
+     "start": 1774,
+     "end": 1835
+    },
+    {
+     "start": 1835,
+     "end": 1876
+    },
+    {
+     "start": 1876,
+     "end": 1916
+    }
+   ],
+   "text": "Through my cultivation of the meditative concentrations, the liberations, the formless absorptions,\nAnd samādhis as numerous as the grains of sand in the Ganges,\nBy the power of these meditations, may my\nTeachings blaze for a long time to come!"
+  },
+  {
+   "id": "7o6LyM9dIogbS6gtqDUXy",
+   "reference": "11",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1916,
+     "end": 1963
+    },
+    {
+     "start": 1963,
+     "end": 2003
+    },
+    {
+     "start": 2003,
+     "end": 2045
+    },
+    {
+     "start": 2045,
+     "end": 2093
+    }
+   ],
+   "text": "For the sake of primordial wisdom, in the past,\nI relied upon the forests of asceticism,\nAnd by thoroughly studying many treatises,\nMay the teachings blaze for a long time to come!"
+  },
+  {
+   "id": "IZDEDEQK5T7XWVt32y21F",
+   "reference": "12",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2093,
+     "end": 2131
+    },
+    {
+     "start": 2131,
+     "end": 2174
+    },
+    {
+     "start": 2174,
+     "end": 2217
+    },
+    {
+     "start": 2217,
+     "end": 2264
+    }
+   ],
+   "text": "Out of compassion, my flesh and blood,\nAnd my very life, I completely surrendered;\nThrough the giving of my limbs and members,\nMay the ways of the Dharma flourish and expand!"
+  },
+  {
+   "id": "FBpvRgRLGvFzAooD9L2K5",
+   "reference": "13",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2264,
+     "end": 2313
+    },
+    {
+     "start": 2313,
+     "end": 2372
+    },
+    {
+     "start": 2372,
+     "end": 2419
+    },
+    {
+     "start": 2419,
+     "end": 2471
+    }
+   ],
+   "text": "Those who were previously sinful sentient beings,\nI have clearly brought to maturity through loving-kindness,\nAnd by establishing them in the three vehicles,\nMay the sacrificial offering of the Dharma flourish!"
+  },
+  {
+   "id": "XDzm0zwu3XD5r14U9NHJr",
+   "reference": "14",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2471,
+     "end": 2525
+    },
+    {
+     "start": 2525,
+     "end": 2570
+    },
+    {
+     "start": 2570,
+     "end": 2627
+    },
+    {
+     "start": 2627,
+     "end": 2662
+    }
+   ],
+   "text": "When I, in the past, became skillful means and wisdom,\nI liberated sentient beings from wrong views,\nAnd established them in the authentic view; through this,\nMay the Dharma increase and expand!"
+  },
+  {
+   "id": "PDjkoPBLeBHSbayUPFPqt",
+   "reference": "15",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2662,
+     "end": 2711
+    },
+    {
+     "start": 2711,
+     "end": 2768
+    },
+    {
+     "start": 2768,
+     "end": 2822
+    },
+    {
+     "start": 2822,
+     "end": 2865
+    }
+   ],
+   "text": "By means of the four ways of gathering disciples,\nI have liberated beings from the fire of the afflictions;\nSince I have defeated the proliferation of negativity,\nMay my retinue remain for a very long time!"
+  },
+  {
+   "id": "f1F1K7MvDYqNSr8LVJ9oh",
+   "reference": "16",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2865,
+     "end": 2895
+    },
+    {
+     "start": 2895,
+     "end": 2941
+    },
+    {
+     "start": 2941,
+     "end": 2988
+    },
+    {
+     "start": 2988,
+     "end": 3031
+    }
+   ],
+   "text": "Other non-Buddhist extremists,\nI have rescued from the waters of wrong views,\nAnd by establishing them in the authentic view,\nMay I and my retinue always remain devoted!"
+  },
+  {
+   "id": "lL9oXfREs1FMc86O1A1pK",
+   "reference": "17",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3031,
+     "end": 3079
+    },
+    {
+     "start": 3079,
+     "end": 3134
+    },
+    {
+     "start": 3134,
+     "end": 3154
+    },
+    {
+     "start": 3154,
+     "end": 3193
+    },
+    {
+     "start": 3193,
+     "end": 3238
+    }
+   ],
+   "text": "May the teachings blaze for a long time to come!\nMay the Dharma traditions of the Dharma King Tsongkhapa\nFlourish and expand,\nMay the signs of obstacles be pacified,\nAnd may all favorable conditions be complete!"
+  },
+  {
+   "id": "cTnYQinHo8Uz6J7l6Ijat",
+   "reference": "18",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3238,
+     "end": 3275
+    },
+    {
+     "start": 3275,
+     "end": 3335
+    },
+    {
+     "start": 3335,
+     "end": 3385
+    },
+    {
+     "start": 3385,
+     "end": 3415
+    }
+   ],
+   "text": "By relying upon the two accumulations\nConnected with myself and others throughout the three times,\nMay the teachings of the Victorious Lobsang Drakpa\nBlaze for a long time to come!"
+  },
+  {
+   "id": "qwbSZRggn4TjisZ099gCl",
+   "reference": "19",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3415,
+     "end": 3475
+    },
+    {
+     "start": 3475,
+     "end": 3498
+    },
+    {
+     "start": 3498,
+     "end": 3559
+    },
+    {
+     "start": 3559,
+     "end": 3590
+    }
+   ],
+   "text": "May the teachings, the sole source of benefit and happiness,\nEndure for a long time,\nAnd may the lives of the holy beings who uphold the teachings\nBe as firm as a victory banner!"
+  }
+ ],
+ "table_of_contents": [],
+ "yigchungs": [],
+ "durchens": [],
+ "alignment_contexts": [
+  {
+   "aligned_edition_id": "D1SKehgiivid8Q9LJmqmU",
+   "aligned_text_id": "JzdTksx02HFu7AJcrZoca",
+   "target_edition_id": "ZgcOwjZIwWNcISe28NJkp",
+   "target_text_id": "afgXrSYjYkDRdi0yyC7Am",
+   "pairs": [
+    {
+     "source_segment_id": "BwEKIWZuAAzeJ9fK3OcfQ",
+     "source_reference": "1-1",
+     "target_segment_id": "Hxxi8OlZ2rdLR7wrVDlX4",
+     "target_reference": "1"
+    },
+    {
+     "source_segment_id": "XtD7FKU69P9k4wOPxF2HS",
+     "source_reference": "1-2",
+     "target_segment_id": "2P76TIfYDPRx8HPe04SqV",
+     "target_reference": "2"
+    },
+    {
+     "source_segment_id": "4n9z4J4GuNJJetu1pLuER",
+     "source_reference": "1-3",
+     "target_segment_id": "7SnGt78VniGSkxX79hvCq",
+     "target_reference": "3"
+    },
+    {
+     "source_segment_id": "RJA7HZmf2tnncvZAcjhKp",
+     "source_reference": "1-4",
+     "target_segment_id": "rbm9m2aoT7L7mk2eYMTwC",
+     "target_reference": "4"
+    },
+    {
+     "source_segment_id": "U97BlicHP7s7mQjpJo1Mt",
+     "source_reference": "1-5",
+     "target_segment_id": "YvcgVvFAO3jdbvrd5uOXE",
+     "target_reference": "5"
+    },
+    {
+     "source_segment_id": "PxHjQxO8HWTZPp8zaSS9d",
+     "source_reference": "1-6",
+     "target_segment_id": "wk8P5tXOEff2c6UlftOwv",
+     "target_reference": "6"
+    },
+    {
+     "source_segment_id": "g8PH3CxwRH17Gad6lmfgC",
+     "source_reference": "1-7",
+     "target_segment_id": "WtVxRJOdd41TcVRkxVphZ",
+     "target_reference": "7"
+    },
+    {
+     "source_segment_id": "qcs1BnTwQsYeUJzc9vO9W",
+     "source_reference": "1-8",
+     "target_segment_id": "O3qnMpCJnNx8BaQhfbCby",
+     "target_reference": "8"
+    },
+    {
+     "source_segment_id": "LDhcG6ln68TW1cjPB8j48",
+     "source_reference": "1-9",
+     "target_segment_id": "siFEq3McqwoR5kOkiRtOE",
+     "target_reference": "9"
+    },
+    {
+     "source_segment_id": "bpj8NbiYCg8GAFmruXH35",
+     "source_reference": "1-10",
+     "target_segment_id": "BDctcRIJjHbfpzyBjNQey",
+     "target_reference": "10"
+    },
+    {
+     "source_segment_id": "U2s0XstVJBhM6AHuCBjsl",
+     "source_reference": "1-11",
+     "target_segment_id": "7o6LyM9dIogbS6gtqDUXy",
+     "target_reference": "11"
+    },
+    {
+     "source_segment_id": "hmJGvrNcujfSrDvr6wTU4",
+     "source_reference": "1-12",
+     "target_segment_id": "IZDEDEQK5T7XWVt32y21F",
+     "target_reference": "12"
+    },
+    {
+     "source_segment_id": "87npTGG4bmZtPCjF6JnoU",
+     "source_reference": "1-13",
+     "target_segment_id": "FBpvRgRLGvFzAooD9L2K5",
+     "target_reference": "13"
+    },
+    {
+     "source_segment_id": "3mqzzDMpWZugh3kVPV3nN",
+     "source_reference": "1-14",
+     "target_segment_id": "XDzm0zwu3XD5r14U9NHJr",
+     "target_reference": "14"
+    },
+    {
+     "source_segment_id": "ZyBNmsli3JtfZKk1Bya4N",
+     "source_reference": "1-15",
+     "target_segment_id": "PDjkoPBLeBHSbayUPFPqt",
+     "target_reference": "15"
+    },
+    {
+     "source_segment_id": "vfnf2n1dLEsEMz4FLql8T",
+     "source_reference": "1-16",
+     "target_segment_id": "f1F1K7MvDYqNSr8LVJ9oh",
+     "target_reference": "16"
+    },
+    {
+     "source_segment_id": "UttrwrkB66Gxw96gH2QkE",
+     "source_reference": "1-17",
+     "target_segment_id": "cTnYQinHo8Uz6J7l6Ijat",
+     "target_reference": "18"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "file_number": "06",
+ "text_id": "nhXxS7zxf9rzbmIKyK1L2",
+ "edition_id": "RU2DH2HFFdyWufgnplS1e",
+ "old_segmentation_id": "j8WNVxdiscEsPA2FOHm9W",
+ "old_segments": 19,
+ "new_segments": 18,
+ "syllable_similarity": 0.9,
+ "min_similarity": 0.5,
+ "source_payload": "4-SYSTEM/scripts/parser-root-text/output/06. བཅོམ་ལྡན་འདས་ཐུབ་པའི་དབང་པོའི་མཛད་པ་བཅུ་གཉིས་ལ་མངོན་པར་བསྟོད་པ་བཞུགས་སོ/06. བཅོམ་ལྡན་འདས་ཐུབ་པའི་དབང་པོའི་མཛད་པ་བཅུ་གཉིས་ལ་མངོན་པར་བསྟོད་པ་བཞུགས་སོ.edition.json",
+ "segment": [
+  {
+   "old_segment_id": "GuAOYn5blAFfuWwyZpBvA",
+   "old_reference": "1",
+   "new_reference": "1-1",
+   "similarity": 0.93,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "pB9zch4VWBgCF8Rof6ihn",
+   "old_reference": "2",
+   "new_reference": "1-2",
+   "similarity": 0.97,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "ivgkzlF57uSXnvVCMwq5l",
+   "old_reference": "3",
+   "new_reference": "1-3",
+   "similarity": 0.94,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "dE1D0uwlWBIY4vOy75dl7",
+   "old_reference": "4",
+   "new_reference": "1-4",
+   "similarity": 0.96,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "rRkMqHx5vXrVBN9dUB8rb",
+   "old_reference": "5",
+   "new_reference": "1-5",
+   "similarity": 0.87,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "07D1Ov1RKSJMcSvZN5q6u",
+   "old_reference": "6",
+   "new_reference": "1-6",
+   "similarity": 0.96,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "ZBlHYTWyHufmoR4o8oOOu",
+   "old_reference": "7",
+   "new_reference": "1-7",
+   "similarity": 0.99,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "7mdzPjbgsBjOodByE08PT",
+   "old_reference": "8",
+   "new_reference": "1-8",
+   "similarity": 0.97,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "fJ5ng0KV6UJFDRrzcWJYd",
+   "old_reference": "9",
+   "new_reference": "1-9",
+   "similarity": 0.99,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "uo125dEkNO87uuMbND1qq",
+   "old_reference": "10",
+   "new_reference": "1-10",
+   "similarity": 0.96,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "wVdIrqR2lWoodEi7JwpIF",
+   "old_reference": "11",
+   "new_reference": "1-11",
+   "similarity": 0.96,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "LI5E1wJM4tOE7dvf1jKFK",
+   "old_reference": "12",
+   "new_reference": "1-12",
+   "similarity": 0.99,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "KHmENzQsMNNBRIOi3oqZF",
+   "old_reference": "13",
+   "new_reference": "1-13",
+   "similarity": 0.92,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "VTVx8sT0zboIOm8FthjKP",
+   "old_reference": "14",
+   "new_reference": "1-14",
+   "similarity": 0.96,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "CstwEPDRPIYwTGErDFWXs",
+   "old_reference": "15",
+   "new_reference": "1-15",
+   "similarity": 0.97,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "YiQETEmzwrAxUjCe0gecO",
+   "old_reference": "16",
+   "new_reference": "1-16",
+   "similarity": 0.97,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "Daqkk6O3ULx5rDN4rLSz7",
+   "old_reference": "17",
+   "new_reference": "1-17",
+   "similarity": 0.94,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "ftTYshTMBlSOWh5QO59fZ",
+   "old_reference": "18",
+   "new_reference": "1-18",
+   "similarity": 0.92,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "SlStf3A1TD3PMuwsyWXYK",
+   "old_reference": "19",
+   "new_reference": null,
+   "similarity": 0.0,
+   "best_other": null
+  }
+ ],
+ "new_without_old": []
+}

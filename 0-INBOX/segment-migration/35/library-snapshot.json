@@ -1,0 +1,2668 @@
+{
+ "snapshot_taken": "2026-10-30T22:09:52+05:30",
+ "host": "https://library-prod.webuddhist.com",
+ "file_number": "35",
+ "text": {
+  "bdrc": "WA0RK0529",
+  "wiki": null,
+  "date": null,
+  "title": {
+   "en": "The Heart of Wisdom",
+   "bo": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།"
+  },
+  "alt_titles": [
+   {
+    "bo": "ཤེར་སྙིང་།"
+   },
+   {
+    "bo": "འཕགས་པ་བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།"
+   },
+   {
+    "bo": "ཤེར་རབ་སྙིང་པོ།"
+   }
+  ],
+  "language": "bo",
+  "commentary_of": null,
+  "translation_of": "j0aFMqWUNkfR99ekbFf4T",
+  "category_id": "uGpinx0GZlvU1uw44RyYS",
+  "license": "public",
+  "id": "bt0xXVpb3CcXI6cYqTr8n",
+  "contributions": [
+   {
+    "type": "person",
+    "id": "uki0xlRI7xzRnbIM5M87A",
+    "bdrc_id": "P1256",
+    "role": "translator",
+    "name": {
+     "bo": "སྒྲོ་ལོ་ཙཱ་བ་རིན་ཆེན་སྡེ།"
+    }
+   }
+  ],
+  "commentaries": [
+   "JmjgpOmWu27Z8Qu0zldVO",
+   "QZGVWIFEDxv5DJy2byPDj",
+   "OZUuFf2TG8JOgD95uwSBA"
+  ],
+  "translations": [
+   "nAeaBpPotJGaMqCyZxV0j",
+   "JDKwwWvxUyLyZYHZfxT7k",
+   "jAbkANAPGQNpXFgGJodLW"
+  ],
+  "editions": [
+   "kCC9HbEhy1RLWYaNNBEr9",
+   "V7DB0V8522WjIyoxpkjuP"
+  ],
+  "tag_ids": [
+   "ZPcgMZgVJxAMQ7rpfW72a",
+   "FZ5STsdU0eLvo7Nb2CpvH"
+  ]
+ },
+ "editions": [
+  {
+   "bdrc": "WA0RK0529",
+   "wiki": null,
+   "type": "diplomatic",
+   "source": "https://84000.co/translation/toh21",
+   "colophon": null,
+   "incipit_title": null,
+   "alt_incipit_titles": null,
+   "id": "kCC9HbEhy1RLWYaNNBEr9",
+   "text_id": "bt0xXVpb3CcXI6cYqTr8n"
+  },
+  {
+   "bdrc": null,
+   "wiki": null,
+   "type": "critical",
+   "source": "https://library.bdrc.io/show/bdr:WA0RK0529?s=q%3D%2522%25E0%25BD%25A4%25E0%25BD%25BA%25E0%25BD%25A6%25E0%25BC%258B%25E0%25BD%25A2%25E0%25BD%2596%25E0%25BC%258B%25E0%25BD%25A6%25E0%25BE%2599%25E0%25BD%25B2%25E0%25BD%2584%25E0%25BC%258B%25E0%25BD%2594%25E0%25BD%25BC%25E0%25BC%258D%2522~1%26lg%3Dbo%26t%3DWork%26n%3D1",
+   "colophon": null,
+   "incipit_title": null,
+   "alt_incipit_titles": null,
+   "id": "V7DB0V8522WjIyoxpkjuP",
+   "text_id": "bt0xXVpb3CcXI6cYqTr8n"
+  }
+ ],
+ "critical_edition_id": "V7DB0V8522WjIyoxpkjuP",
+ "segmentation": {
+  "id": "0FMLKNeUew5RajpolI2az",
+  "edition_id": "V7DB0V8522WjIyoxpkjuP",
+  "text_id": "bt0xXVpb3CcXI6cYqTr8n"
+ },
+ "content": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ། །༄༅། །​རྒྱ་གར་སྐད་དུ། བྷ་ག་བ་ཏི་པྲ་ཛྙ་པ་ར་མི་ཏཱྀ་ཧྲད་ཡ།བོད་སྐད་དུ། བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།བམ་པོ་གཅིག་གོ །​བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་དུ་ཕྱིན་པ་ལ་ཕྱག་འཚལ་ལོ། །​འདི་སྐད་བདག་གིས་ཐོས་པ་དུས་གཅིག་ན།བཅོམ་ལྡན་འདས་རྒྱལ་པོའི་ཁབ་བྱ་རྒོད་ཕུང་པོའི་རི་ལ་དགེ་སློང་གི་དགེ་འདུན་ཆེན་པོ་དང་། ​བྱང་ཆུབ་སེམས་དཔའི་དགེ་འདུན་ཆེན་པོ་དང་ཐབས་ཅིག་ཏུ་བཞུགས་ཏེ།དེའི་ཚེ་བཅོམ་ལྡན་འདས་ཟབ་མོ་སྣང་བ་ཞེས་བྱ་བའི་ཆོས་ཀྱི་རྣམ་གྲངས་ཀྱི་ཏིང་ངེ་འཛིན་ལ་སྙོམས་པར་ཞུགས་སོ། །​ཡང་དེའི་ཚེ་བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོའི་སྤྱོད་པ་ཉིད་ལ་རྣམ་པར་བལྟ་ཞིང་།ཕུང་པོ་ལྔ་པོ་དེ་དག་ལ་ཡང་རང་བཞིན་གྱིས་སྟོང་པར་རྣམ་པར་བལྟའོ། །​དེ་ནས་སངས་རྒྱས་ཀྱི་མཐུས། ​ཚེ་དང་ལྡན་པ་ཤཱ་རིའི་བུས་བྱང་ཆུབ་སེམས་དཔའ་ཆེན་པོ་འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་ལ་འདི་སྐད་ཅེས་སྨྲས་སོ། །​རིགས་ཀྱི་བུ་གང་ལ་ལ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོའི་སྤྱོད་པ་སྤྱད་པར་འདོད་པ་དེས་ཇི་ལྟར་བསླབ་པར་བྱ། དེ་སྐད་ཅེས་སྨྲས་པ་དང་། བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་གིས་ཚེ་དང་ལྡན་པ་ཤཱ་ར་དྭ་ཏའི་བུ་ལ་འདི་སྐད་ཅེས་སྨྲས་སོ། །​ཤཱ་རིའི་བུ་རིགས་ཀྱི་བུའམ། རིགས་ཀྱི་བུ་མོ་གང་ལ་ལ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོའི་སྤྱོད་པ་སྤྱད་པར་འདོད་པ་དེས་འདི་ལྟར་རྣམ་པར་བལྟ་བར་བྱ་སྟེ། ​ཕུང་པོ་ལྔ་པོ་དེ་དག་ཀྱང་རང་བཞིན་གྱིས་སྟོང་པར་རྣམ་པར་ཡང་དག་པར་རྗེས་སུ་བལྟའོ། །​གཟུགས་སྟོང་པའོ། །སྟོང་པ་ཉིད་གཟུགས་སོ། །​གཟུགས་ལས་སྟོང་པ་ཉིད་གཞན་མ་ཡིན། སྟོང་པ་ཉིད་ལས་ཀྱང་གཟུགས་གཞན་མ་ཡིན་ནོ། །​དེ་བཞིན་དུ་ཚོར་བ་དང་། ​འདུ་ཤེས་དང་། འདུ་བྱེད་དང་། རྣམ་པར་ཤེས་པ་རྣམས་སྟོང་པའོ། །​ཤཱ་རིའི་བུ་དེ་ལྟ་བས་ན་ཆོས་ཐམས་ཅད་སྟོང་པ་ཉིད་དེ། མཚན་ཉིད་མེད་པ། མ་སྐྱེས་པ། ​མ་འགགས་པ། དྲི་མ་མེད་པ། དྲི་མ་དང་བྲལ་བ་མེད་པ། ​བྲི་བ་མེད་པ། གང་བ་མེད་པའོ། །​ཤཱ་རིའི་བུ་དེ་ལྟ་བས་ན་སྟོང་པ་ཉིད་ལ་གཟུགས་མེད། ཚོར་བ་མེད། ​འདུ་ཤེས་མེད། འདུ་བྱེད་མེད། རྣམ་པར་ཤེས་པ་མེད། མིག་མེད། རྣ་བ་མེད། སྣ་མེད། ལྕེ་མེད། ལུས་མེད། ཡིད་མེད །གཟུགས་མེད། སྒྲ་མེད། དྲི་མེད། རོ་མེད། རེག་བྱ་མེད། ཆོས་མེད་དོ། །​མིག་གི་ཁམས་མེད་པ་ནས་ཡིད་ཀྱི་ཁམས་མེད། ཡིད་ཀྱི་རྣམ་པར་ཤེས་པའི་ཁམས་ཀྱི་བར་དུ་ཡང་མེད་དོ། །​མ་རིག་པ་མེད། ​མ་རིག་པ་ཟད་པ་མེད་པ་ནས་རྒ་ཤི་མེད། ​རྒ་ཤི་ཟད་པའི་བར་དུ་ཡང་མེད་དོ། ། སྡུག་བསྔལ་བ་དང་། ཀུན་འབྱུང་བ་དང་། འགོག་པ་དང་། ལམ་མེད། ཡེ་ཤེས་མེད། ཐོབ་པ་མེད། མ་ཐོབ་པ་ཡང་མེད་དོ། །​ཤཱ་རིའི་བུ་དེ་ལྟ་བས་ན་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཐོབ་པ་མེད་པའི་ཕྱིར། ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ལ་བརྟེན་ཅིང་གནས་ཏེ།སེམས་ལ་སྒྲིབ་པ་མེད་པས་སྐྲག་པ་མེད་དེ། ཕྱིན་ཅི་ལོག་ལས་ཤིན་ཏུ་འདས་ནས་མྱ་ངན་ལས་འདས་པར་མཐར་ཕྱིན་ཏོ། །​དུས་གསུམ་དུ་རྣམ་པར་བཞུགས་པའི་སངས་རྒྱས་ཐམས་ཅད་ཀྱང་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ལ་བརྟེན་ནས་བླ་ན་མེད་པ་ཡང་དག་པར་རྫོགས་པའི་བྱང་ཆུབ་ཏུ་མངོན་པར་རྫོགས་པར་སངས་རྒྱས་སོ། །​དེ་ལྟ་བས་ན་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྔགས། རིག་པ་ཆེན་པོའི་སྔགས། བླ་ན་མེད་པའི་སྔགས། མི་མཉམ་པ་དང་མཉམ་པའི་སྔགས། སྡུག་བསྔལ་ཐམས་ཅད་རབ་ཏུ་ཞི་བར་བྱེད་པའི་སྔགས། མི་རྫུན་པས་ན་བདེན་པར་ཤེས་པར་བྱ་སྟེ། ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྔགས་སྨྲས་པ།ཏདྱ་ཐཱ། ག་ཏེ་ག་ཏེ་པཱ་ར་ག་ཏེ། པཱ་ར་སཾ་ག་ཏེ། བོ་དྷི་སྭ་ཧཱ།ཤཱ་རིའི་བུ་བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་དེ་ལྟར་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོ་ལ་བསླབ་པར་བྱའོ། །​དེ་ནས་བཅོམ་ལྡན་འདས་ཏིང་ངེ་འཛིན་དེ་ལས་བཞེངས་ཏེ། བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོས་འཕགས་པ ་སྤྱན་རས་དབང་ཕྱུག་ལ་ལེགས་སོ་ཞེས་བྱ་བ་བྱིན་ནས། ལེགས་སོ་ལེགས་སོ། རིགས་ཀྱི་བུ་དེ་དེ་བཞིན་ནོ། །​རིགས་ཀྱི་བུ་དེ་དེ་བཞིན་ཏེ། ཇི་ལྟར་ཁྱོད་ཀྱིས་བསྟན་པ་བཞིན་དུ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོ་ལ་སྤྱད་པར་བྱ་སྟེ།དེ་བཞིན་གཤེགས་པ་རྣམས་ཀྱང་རྗེས་སུ་ཡི་རང་ངོ་། །​བཅོམ་ལྡན་འདས་ཀྱིས་དེ་སྐད་ཅེས་བཀའ་སྩལ་ནས།ཚེ་དང་ལྡན་པ་ཤཱ་ར་དྭ་ཏིའི་བུ་དང་། བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་དང་། ཐམས་ཅད་དང་ལྡན་པའི་འཁོར་དེ་དག་དང་། ​ལྷ་དང་། མི་དང་། ལྷ་མ་ཡིན་དང་། དྲི་ཟར་བཅས་པའི་འཇིག་རྟེན་ཡི་རངས་ཏེ། བཅོམ་ལྡན་འདས་ཀྱིས་གསུངས་པ་ལ་མངོན་པར་བསྟོད་དོ། །​འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ་རྫོགས་སོ། །​རྒྱ་གར་གྱི་མཁན་པོ་བི་མ་ལ་མི་ཏྲ་དང་། ལོཙྪ་བ་དགེ་སློང་རིན་ཆེན་སྡེས་བསྒྱུར་ཅིང་ཞུ་ཆེན་གྱི་ལོཙྪ་བ་དགེ་བློ་དང་ནམ་མཁའ་ལ་སོགས་པས་ཞུས་ཏེ་གཏན་ལ་ཕབ་པ།། །།དཔལ་བསམ་ཡས་ལྷུན་གྱིས་གྲུབ་པའི་གཙུག་ལག་གི་དགེ་རྒྱས་བྱེ་མ་གླིང་གི་རྩིག་ངོས་ལ་བྲིས་པ་དང་ཞུ་དག་ལེགས་པར་བགྱིས་སོ།། །།",
+ "segments": [
+  {
+   "id": "GkCYPBrVy5AQTjpiQjbwT",
+   "reference": "0-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 0,
+     "end": 54
+    }
+   ],
+   "tags": [],
+   "text": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ། །"
+  },
+  {
+   "id": "z5wgc865x2izZiJNbV392",
+   "reference": "1-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 54,
+     "end": 108
+    }
+   ],
+   "tags": [],
+   "text": "༄༅། །​རྒྱ་གར་སྐད་དུ། བྷ་ག་བ་ཏི་པྲ་ཛྙ་པ་ར་མི་ཏཱྀ་ཧྲད་ཡ།"
+  },
+  {
+   "id": "xyJyKXgYRhNTiH3DMcOym",
+   "reference": "1-2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 108,
+     "end": 172
+    }
+   ],
+   "tags": [],
+   "text": "བོད་སྐད་དུ། བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།"
+  },
+  {
+   "id": "4RvEtgpwyKOwbQLnlGMNc",
+   "reference": "1-3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 172,
+     "end": 188
+    }
+   ],
+   "tags": [],
+   "text": "བམ་པོ་གཅིག་གོ །​"
+  },
+  {
+   "id": "JK6KOO5lOreSlVZfITz79",
+   "reference": "1-4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 188,
+     "end": 245
+    }
+   ],
+   "tags": [],
+   "text": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་དུ་ཕྱིན་པ་ལ་ཕྱག་འཚལ་ལོ། །"
+  },
+  {
+   "id": "R5H9oPpZSxuOWZorpn2vk",
+   "reference": "1-5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 245,
+     "end": 279
+    }
+   ],
+   "tags": [],
+   "text": "​འདི་སྐད་བདག་གིས་ཐོས་པ་དུས་གཅིག་ན།"
+  },
+  {
+   "id": "iDB2mGxzzdd2UDluJJr0P",
+   "reference": "1-6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 279,
+     "end": 418
+    }
+   ],
+   "tags": [],
+   "text": "བཅོམ་ལྡན་འདས་རྒྱལ་པོའི་ཁབ་བྱ་རྒོད་ཕུང་པོའི་རི་ལ་དགེ་སློང་གི་དགེ་འདུན་ཆེན་པོ་དང་། ​བྱང་ཆུབ་སེམས་དཔའི་དགེ་འདུན་ཆེན་པོ་དང་ཐབས་ཅིག་ཏུ་བཞུགས་ཏེ།"
+  },
+  {
+   "id": "mJqs4kLNBakJT1eVhCGmL",
+   "reference": "1-7",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 418,
+     "end": 516
+    }
+   ],
+   "tags": [],
+   "text": "དེའི་ཚེ་བཅོམ་ལྡན་འདས་ཟབ་མོ་སྣང་བ་ཞེས་བྱ་བའི་ཆོས་ཀྱི་རྣམ་གྲངས་ཀྱི་ཏིང་ངེ་འཛིན་ལ་སྙོམས་པར་ཞུགས་སོ། །"
+  },
+  {
+   "id": "bU90tbxcadIyu77vBpZC3",
+   "reference": "1-8",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 516,
+     "end": 656
+    }
+   ],
+   "tags": [],
+   "text": "​ཡང་དེའི་ཚེ་བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོའི་སྤྱོད་པ་ཉིད་ལ་རྣམ་པར་བལྟ་ཞིང་།"
+  },
+  {
+   "id": "qbyFeHMorcZzyQta4uCvN",
+   "reference": "1-9",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 656,
+     "end": 716
+    }
+   ],
+   "tags": [],
+   "text": "ཕུང་པོ་ལྔ་པོ་དེ་དག་ལ་ཡང་རང་བཞིན་གྱིས་སྟོང་པར་རྣམ་པར་བལྟའོ། །"
+  },
+  {
+   "id": "DjabebXtQ9FThgCNaMEn5",
+   "reference": "2-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 716,
+     "end": 846
+    }
+   ],
+   "tags": [],
+   "text": "​དེ་ནས་སངས་རྒྱས་ཀྱི་མཐུས། ​ཚེ་དང་ལྡན་པ་ཤཱ་རིའི་བུས་བྱང་ཆུབ་སེམས་དཔའ་ཆེན་པོ་འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་ལ་འདི་སྐད་ཅེས་སྨྲས་སོ། །​"
+  },
+  {
+   "id": "ApzQgkb57NujYEauW2KjA",
+   "reference": "2-2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 846,
+     "end": 1305
+    }
+   ],
+   "tags": [],
+   "text": "རིགས་ཀྱི་བུ་གང་ལ་ལ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོའི་སྤྱོད་པ་སྤྱད་པར་འདོད་པ་དེས་ཇི་ལྟར་བསླབ་པར་བྱ། དེ་སྐད་ཅེས་སྨྲས་པ་དང་། བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་འཕགས་པ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་གིས་ཚེ་དང་ལྡན་པ་ཤཱ་ར་དྭ་ཏའི་བུ་ལ་འདི་སྐད་ཅེས་སྨྲས་སོ། །​ཤཱ་རིའི་བུ་རིགས་ཀྱི་བུའམ། རིགས་ཀྱི་བུ་མོ་གང་ལ་ལ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོའི་སྤྱོད་པ་སྤྱད་པར་འདོད་པ་དེས་འདི་ལྟར་རྣམ་པར་བལྟ་བར་བྱ་སྟེ། ​ཕུང་པོ་ལྔ་པོ་དེ་དག་ཀྱང་རང་བཞིན་གྱིས་སྟོང་པར་རྣམ་པར་ཡང་དག་པར་རྗེས་སུ་བལྟའོ། །"
+  },
+  {
+   "id": "MK8gBaT2PiZ4ykkC9tye2",
+   "reference": "2-3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1305,
+     "end": 1345
+    }
+   ],
+   "tags": [],
+   "text": "​གཟུགས་སྟོང་པའོ། །སྟོང་པ་ཉིད་གཟུགས་སོ། །"
+  },
+  {
+   "id": "Iz3NV3LKfH8sEofrZjcxi",
+   "reference": "2-4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1345,
+     "end": 1416
+    }
+   ],
+   "tags": [],
+   "text": "​གཟུགས་ལས་སྟོང་པ་ཉིད་གཞན་མ་ཡིན། སྟོང་པ་ཉིད་ལས་ཀྱང་གཟུགས་གཞན་མ་ཡིན་ནོ། །"
+  },
+  {
+   "id": "4yIS5umRI8JfDMjLD90NJ",
+   "reference": "2-5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1416,
+     "end": 1496
+    }
+   ],
+   "tags": [],
+   "text": "​དེ་བཞིན་དུ་ཚོར་བ་དང་། ​འདུ་ཤེས་དང་། འདུ་བྱེད་དང་། རྣམ་པར་ཤེས་པ་རྣམས་སྟོང་པའོ། །"
+  },
+  {
+   "id": "OYLLZbyPMciQapPmtUEvs",
+   "reference": "2-6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1496,
+     "end": 1646
+    }
+   ],
+   "tags": [],
+   "text": "​ཤཱ་རིའི་བུ་དེ་ལྟ་བས་ན་ཆོས་ཐམས་ཅད་སྟོང་པ་ཉིད་དེ། མཚན་ཉིད་མེད་པ། མ་སྐྱེས་པ། ​མ་འགགས་པ། དྲི་མ་མེད་པ། དྲི་མ་དང་བྲལ་བ་མེད་པ། ​བྲི་བ་མེད་པ། གང་བ་མེད་པའོ། །"
+  },
+  {
+   "id": "mLAGsfldSmCuHH4JVCFlM",
+   "reference": "2-7",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1646,
+     "end": 1866
+    }
+   ],
+   "tags": [],
+   "text": "​ཤཱ་རིའི་བུ་དེ་ལྟ་བས་ན་སྟོང་པ་ཉིད་ལ་གཟུགས་མེད། ཚོར་བ་མེད། ​འདུ་ཤེས་མེད། འདུ་བྱེད་མེད། རྣམ་པར་ཤེས་པ་མེད། མིག་མེད། རྣ་བ་མེད། སྣ་མེད། ལྕེ་མེད། ལུས་མེད། ཡིད་མེད །གཟུགས་མེད། སྒྲ་མེད། དྲི་མེད། རོ་མེད། རེག་བྱ་མེད། ཆོས་མེད་དོ། །"
+  },
+  {
+   "id": "AgsOQo09JBBbvDhu2QEUH",
+   "reference": "2-8",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1866,
+     "end": 1953
+    }
+   ],
+   "tags": [],
+   "text": "​མིག་གི་ཁམས་མེད་པ་ནས་ཡིད་ཀྱི་ཁམས་མེད། ཡིད་ཀྱི་རྣམ་པར་ཤེས་པའི་ཁམས་ཀྱི་བར་དུ་ཡང་མེད་དོ། །"
+  },
+  {
+   "id": "3ERqedQrgtY2fB4UjNSoj",
+   "reference": "2-9",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1953,
+     "end": 2131
+    }
+   ],
+   "tags": [],
+   "text": "​མ་རིག་པ་མེད། ​མ་རིག་པ་ཟད་པ་མེད་པ་ནས་རྒ་ཤི་མེད། ​རྒ་ཤི་ཟད་པའི་བར་དུ་ཡང་མེད་དོ། ། སྡུག་བསྔལ་བ་དང་། ཀུན་འབྱུང་བ་དང་། འགོག་པ་དང་། ལམ་མེད། ཡེ་ཤེས་མེད། ཐོབ་པ་མེད། མ་ཐོབ་པ་ཡང་མེད་དོ། །"
+  },
+  {
+   "id": "vZxIg4ieMFkrpzd8yyWqa",
+   "reference": "2-10",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2131,
+     "end": 2242
+    }
+   ],
+   "tags": [],
+   "text": "​ཤཱ་རིའི་བུ་དེ་ལྟ་བས་ན་བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཐོབ་པ་མེད་པའི་ཕྱིར། ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ལ་བརྟེན་ཅིང་གནས་ཏེ།"
+  },
+  {
+   "id": "zVP7rut8e0x6MZpBEBdHp",
+   "reference": "2-11",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2242,
+     "end": 2338
+    }
+   ],
+   "tags": [],
+   "text": "སེམས་ལ་སྒྲིབ་པ་མེད་པས་སྐྲག་པ་མེད་དེ། ཕྱིན་ཅི་ལོག་ལས་ཤིན་ཏུ་འདས་ནས་མྱ་ངན་ལས་འདས་པར་མཐར་ཕྱིན་ཏོ། །"
+  },
+  {
+   "id": "rcp7qJS3beRwBrQ5HcR5S",
+   "reference": "2-12",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2338,
+     "end": 2498
+    }
+   ],
+   "tags": [],
+   "text": "​དུས་གསུམ་དུ་རྣམ་པར་བཞུགས་པའི་སངས་རྒྱས་ཐམས་ཅད་ཀྱང་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ལ་བརྟེན་ནས་བླ་ན་མེད་པ་ཡང་དག་པར་རྫོགས་པའི་བྱང་ཆུབ་ཏུ་མངོན་པར་རྫོགས་པར་སངས་རྒྱས་སོ། །"
+  },
+  {
+   "id": "VlZBbVVLESKvCb2g8nXPJ",
+   "reference": "2-13",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2498,
+     "end": 2732
+    }
+   ],
+   "tags": [],
+   "text": "​དེ་ལྟ་བས་ན་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྔགས། རིག་པ་ཆེན་པོའི་སྔགས། བླ་ན་མེད་པའི་སྔགས། མི་མཉམ་པ་དང་མཉམ་པའི་སྔགས། སྡུག་བསྔལ་ཐམས་ཅད་རབ་ཏུ་ཞི་བར་བྱེད་པའི་སྔགས། མི་རྫུན་པས་ན་བདེན་པར་ཤེས་པར་བྱ་སྟེ། ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྔགས་སྨྲས་པ།"
+  },
+  {
+   "id": "gdlApbCzvJW4BhxFdOdHf",
+   "reference": "2-14",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2732,
+     "end": 2788
+    }
+   ],
+   "tags": [],
+   "text": "ཏདྱ་ཐཱ། ག་ཏེ་ག་ཏེ་པཱ་ར་ག་ཏེ། པཱ་ར་སཾ་ག་ཏེ། བོ་དྷི་སྭ་ཧཱ།"
+  },
+  {
+   "id": "YsyIVdfNE5JIvbO7SzHdd",
+   "reference": "2-15",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2788,
+     "end": 2889
+    }
+   ],
+   "tags": [],
+   "text": "ཤཱ་རིའི་བུ་བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་དེ་ལྟར་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོ་ལ་བསླབ་པར་བྱའོ། །"
+  },
+  {
+   "id": "mUZsll5baiBbrE5qGCQQ7",
+   "reference": "2-16",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2889,
+     "end": 3070
+    }
+   ],
+   "tags": [],
+   "text": "​དེ་ནས་བཅོམ་ལྡན་འདས་ཏིང་ངེ་འཛིན་དེ་ལས་བཞེངས་ཏེ། བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོས་འཕགས་པ ་སྤྱན་རས་དབང་ཕྱུག་ལ་ལེགས་སོ་ཞེས་བྱ་བ་བྱིན་ནས། ལེགས་སོ་ལེགས་སོ། རིགས་ཀྱི་བུ་དེ་དེ་བཞིན་ནོ། །​"
+  },
+  {
+   "id": "msZFKgZ9KBPayTLvOLiQu",
+   "reference": "2-17",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3070,
+     "end": 3179
+    }
+   ],
+   "tags": [],
+   "text": "རིགས་ཀྱི་བུ་དེ་དེ་བཞིན་ཏེ། ཇི་ལྟར་ཁྱོད་ཀྱིས་བསྟན་པ་བཞིན་དུ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པ་ཟབ་མོ་ལ་སྤྱད་པར་བྱ་སྟེ།"
+  },
+  {
+   "id": "4yY9Zu4jxGLZ97Fdj0IrW",
+   "reference": "2-18",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3179,
+     "end": 3224
+    }
+   ],
+   "tags": [],
+   "text": "དེ་བཞིན་གཤེགས་པ་རྣམས་ཀྱང་རྗེས་སུ་ཡི་རང་ངོ་། །"
+  },
+  {
+   "id": "nTWWSok92CRs3Xkh1AzQk",
+   "reference": "2-19",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3224,
+     "end": 3265
+    }
+   ],
+   "tags": [],
+   "text": "​བཅོམ་ལྡན་འདས་ཀྱིས་དེ་སྐད་ཅེས་བཀའ་སྩལ་ནས།"
+  },
+  {
+   "id": "cW6HLTthz5cYyhiEq28qZ",
+   "reference": "2-20",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3265,
+     "end": 3507
+    }
+   ],
+   "tags": [],
+   "text": "ཚེ་དང་ལྡན་པ་ཤཱ་ར་དྭ་ཏིའི་བུ་དང་། བྱང་ཆུབ་སེམས་དཔའ་སེམས་དཔའ་ཆེན་པོ་སྤྱན་རས་གཟིགས་དབང་ཕྱུག་དང་། ཐམས་ཅད་དང་ལྡན་པའི་འཁོར་དེ་དག་དང་། ​ལྷ་དང་། མི་དང་། ལྷ་མ་ཡིན་དང་། དྲི་ཟར་བཅས་པའི་འཇིག་རྟེན་ཡི་རངས་ཏེ། བཅོམ་ལྡན་འདས་ཀྱིས་གསུངས་པ་ལ་མངོན་པར་བསྟོད་དོ། །"
+  },
+  {
+   "id": "hRkgEmbkr3HJH8AXSMLGt",
+   "reference": "2-21",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3507,
+     "end": 3564
+    }
+   ],
+   "tags": [],
+   "text": "​འཕགས་པ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ་རྫོགས་སོ། །​"
+  },
+  {
+   "id": "g4DSy4oMDM14OOu7XfU4o",
+   "reference": "3-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3564,
+     "end": 3820
+    }
+   ],
+   "tags": [],
+   "text": "རྒྱ་གར་གྱི་མཁན་པོ་བི་མ་ལ་མི་ཏྲ་དང་། ལོཙྪ་བ་དགེ་སློང་རིན་ཆེན་སྡེས་བསྒྱུར་ཅིང་ཞུ་ཆེན་གྱི་ལོཙྪ་བ་དགེ་བློ་དང་ནམ་མཁའ་ལ་སོགས་པས་ཞུས་ཏེ་གཏན་ལ་ཕབ་པ།། །།དཔལ་བསམ་ཡས་ལྷུན་གྱིས་གྲུབ་པའི་གཙུག་ལག་གི་དགེ་རྒྱས་བྱེ་མ་གླིང་གི་རྩིག་ངོས་ལ་བྲིས་པ་དང་ཞུ་དག་ལེགས་པར་བགྱིས་སོ།། །།"
+  }
+ ],
+ "table_of_contents": [
+  {
+   "id": "Yt4vqX6se0A3XwujIenuA",
+   "edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "sections": [
+    {
+     "id": "vuLebU10lfEyj0XfRrGza",
+     "title": {
+      "bo": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།"
+     },
+     "span": {
+      "start": 0,
+      "end": 3820
+     },
+     "subsections": [
+      {
+       "id": "6jv8CAfUwWhqgRSjjH8qk",
+       "title": {
+        "bo": "མདོའི་གླེང་གཞི།"
+       },
+       "span": {
+        "start": 54,
+        "end": 716
+       },
+       "subsections": []
+      },
+      {
+       "id": "nRMpurfOQdfk7xKaiA2LZ",
+       "title": {
+        "bo": "མདོ་དོན་དངོས།"
+       },
+       "span": {
+        "start": 716,
+        "end": 3564
+       },
+       "subsections": []
+      },
+      {
+       "id": "e1VCc1rUFREI2YYz8tHn9",
+       "title": {
+        "bo": "མཇུག་བྱང་།"
+       },
+       "span": {
+        "start": 3564,
+        "end": 3820
+       },
+       "subsections": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "yigchungs": [],
+ "durchens": [],
+ "alignment_contexts": [
+  {
+   "aligned_edition_id": "xUsnIpw1eZlQbPUu4MpWt",
+   "aligned_text_id": "JmjgpOmWu27Z8Qu0zldVO",
+   "target_edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "target_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "pairs": [
+    {
+     "source_segment_id": "vjLVtN4yS3Gy66vR7eOan",
+     "source_reference": "0-2",
+     "target_segment_id": "xyJyKXgYRhNTiH3DMcOym",
+     "target_reference": "1-2"
+    },
+    {
+     "source_segment_id": "v92BWSPskNuif01etqpVr",
+     "source_reference": "2-1",
+     "target_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+     "target_reference": "1-5"
+    },
+    {
+     "source_segment_id": "v92BWSPskNuif01etqpVr",
+     "source_reference": "2-1",
+     "target_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "nu9WBqkDWUBjPyfRZuE1Z",
+     "source_reference": "3-1",
+     "target_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+     "target_reference": "1-7"
+    },
+    {
+     "source_segment_id": "Ih3YwTjjk3zar1xbso48N",
+     "source_reference": "3-2",
+     "target_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "target_reference": "1-8"
+    },
+    {
+     "source_segment_id": "3AoCGbHvHgFGbHJeC9wMz",
+     "source_reference": "3-3",
+     "target_segment_id": "qbyFeHMorcZzyQta4uCvN",
+     "target_reference": "1-9"
+    },
+    {
+     "source_segment_id": "YOaALffRpr6q27OO5jJQe",
+     "source_reference": "5-1",
+     "target_segment_id": "DjabebXtQ9FThgCNaMEn5",
+     "target_reference": "2-1"
+    },
+    {
+     "source_segment_id": "PqMg216ZJOJ7eR97c3tgB",
+     "source_reference": "5-2",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "b0khBZp1ypRkBQjR3GlJI",
+     "source_reference": "6-1",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "IQroyDtOMaKHYFGkXzxQN",
+     "source_reference": "7-1",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "TqEV5HdEEg50nwMrrGapR",
+     "source_reference": "7-2",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "1nEgs5UWX4LjdONSNdqSb",
+     "source_reference": "7-3",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "6dnRaCGJOMTv5c28jsuxY",
+     "source_reference": "8-1",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "nn1j1wyE26B11WSTZMevy",
+     "source_reference": "9-1",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "9mYR0e2qTDi33AuPIw3AQ",
+     "source_reference": "9-2",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "pNNBaHOaeeVJ0FhHUgfoz",
+     "source_reference": "9-3",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "aBZSetUatemjuo9ljdX4R",
+     "source_reference": "9-4",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "aYHai07SZtPZj5sLzUFkz",
+     "source_reference": "9-5",
+     "target_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "TcLZDN4UnDAejX3dTW4oE",
+     "source_reference": "9-6",
+     "target_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "qutrAXpSJ2h99iK5iJWoc",
+     "source_reference": "9-7",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "h54l4IR3sr3adux91XSJ3",
+     "source_reference": "9-8",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "DbT77Oi4uJHhnjoie0M5k",
+     "source_reference": "9-9",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "UHmLt6XkPL3wJwU2VN3bv",
+     "source_reference": "9-10",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "I3ZRJ2arLFJ9CW2yzSfQH",
+     "source_reference": "9-11",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "mxqKxvZ5WAyusqpRTAOC3",
+     "source_reference": "9-12",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "V4skhQxRhBwO8RJh58H2V",
+     "source_reference": "9-13",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "YuyJie9osXOoM9EZhqjNs",
+     "source_reference": "9-14",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "R8IBvD2dypPXGN6OpbYOd",
+     "source_reference": "11-1",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "xd5Xl8jm7kvyRAsJ1dpTF",
+     "source_reference": "11-2",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "FDEFELlMbrVdtzkWGfv6w",
+     "source_reference": "11-3",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "mdjqLzJSXWJWt1t2Sttox",
+     "source_reference": "11-4",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "NMuqNYlOvmijatXhDXUML",
+     "source_reference": "11-5",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "B9mcal0DgkHuPOZ0p4znU",
+     "source_reference": "11-6",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "y6JfwDmTZXDaTJy04PgW9",
+     "source_reference": "12-1",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "Gkax5aQlz6dm82YTOdhc5",
+     "source_reference": "12-2",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "sP5phkG3uBpgGYgdX3J7M",
+     "source_reference": "13-1",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "LHvjiWZlHTFkEqvU950ph",
+     "source_reference": "13-2",
+     "target_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "P1OKYK8gClquCQC2fTRe0",
+     "source_reference": "14-1",
+     "target_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "cyMLW3hP89LHO17rLmhjC",
+     "source_reference": "14-2",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "sYpbHJhDQquIsK9nQ7e0u",
+     "source_reference": "14-3",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "SEmTUP0ReWYmwCWwFKACa",
+     "source_reference": "15-1",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "RjE6nReuwzUXswBEo8EJh",
+     "source_reference": "15-2",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "eEIyzCV0mVWX2KRIj2tyh",
+     "source_reference": "16-1",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "pkTRpKTfKP8cU8tf9Ngjq",
+     "source_reference": "16-2",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "lZKVhSnff2zDxv6NjHgD5",
+     "source_reference": "16-3",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "lGrFjWFUwaagn6W4kuHrG",
+     "source_reference": "16-4",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "uhmYxcNrBpSeu60Ixc23w",
+     "source_reference": "17-1",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "pjlqEHBYZIe7L0LALaZE2",
+     "source_reference": "17-2",
+     "target_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "8QTz73qUixX6hNLhlL8sc",
+     "source_reference": "17-3",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "Km2jdjfNssMywIEe7MVDj",
+     "source_reference": "17-4",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "yH0TyCv6DjSTUQm5qQjI9",
+     "source_reference": "17-5",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "umKNsVHaoTRr1fmpBWqGF",
+     "source_reference": "18-1",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "xtFr4P6BWE0DTR3mXtj3X",
+     "source_reference": "18-2",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "A3QnC2wgGWEsZJ9WIEiev",
+     "source_reference": "18-3",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "GbGresrqNz7uRLalbgPPE",
+     "source_reference": "19-1",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "DQc46uiUlNz890YpYOHBZ",
+     "source_reference": "19-2",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "vUid0VA4OncigXDJZG781",
+     "source_reference": "19-3",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "vca20Ze0NIa5hWziXAivm",
+     "source_reference": "19-4",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "XUWv7KhTF8JM6hhkaJSsC",
+     "source_reference": "19-5",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "R3pOT6UgEVk06LMysRsHy",
+     "source_reference": "19-6",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "P7pTLGgB95xV7amVw24ZL",
+     "source_reference": "19-7",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "yle4HgbslNgVLiTjOOmxK",
+     "source_reference": "19-8",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "PhxEApUwAfQWMtXYO4Eh7",
+     "source_reference": "19-9",
+     "target_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+     "target_reference": "2-14"
+    },
+    {
+     "source_segment_id": "cYnrBReHk9XlYJ8BaAuCz",
+     "source_reference": "20-1",
+     "target_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+     "target_reference": "2-14"
+    },
+    {
+     "source_segment_id": "TcjlFt2RrnXTKTmn9G2bF",
+     "source_reference": "20-2",
+     "target_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "qEVGVWudIUPiSsmUj42y4",
+     "source_reference": "21-1",
+     "target_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "phbA1vn1WkHkD4iSGfXfW",
+     "source_reference": "21-2",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "yWLSWVohQQWsmr1ucICEG",
+     "source_reference": "21-3",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "OKrgxAVMQpe2bcbGgloRt",
+     "source_reference": "21-4",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "IoJxudUzdMTb5j2UTdsXM",
+     "source_reference": "21-5",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "D1OWAP4Ee3v89QcQixIyX",
+     "source_reference": "21-6",
+     "target_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "TKuNcEeeFdvuQGrNVKDGF",
+     "source_reference": "21-7",
+     "target_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "J1KR2QGg1m2UBK9nqxHG3",
+     "source_reference": "21-8",
+     "target_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+     "target_reference": "2-18"
+    },
+    {
+     "source_segment_id": "I2zUCwU0MJoHXW9m07IuM",
+     "source_reference": "22-1",
+     "target_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+     "target_reference": "2-18"
+    },
+    {
+     "source_segment_id": "9vB2x7w4RTzHHxBCSzduq",
+     "source_reference": "22-2",
+     "target_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+     "target_reference": "2-19"
+    },
+    {
+     "source_segment_id": "nTvTTk8zX6KwQH7iUTrZG",
+     "source_reference": "22-3",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "CyhwAqhiustDpRcZwByrj",
+     "source_reference": "22-4",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "stMm8tOOdSmXcotFCVgYd",
+     "source_reference": "22-5",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "sdmuJNXaFlgAnNhF34YJa",
+     "source_reference": "23-1",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    }
+   ]
+  },
+  {
+   "aligned_edition_id": "IdK1G7Vdnbzw4V6YzFTpV",
+   "aligned_text_id": "OZUuFf2TG8JOgD95uwSBA",
+   "target_edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "target_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "pairs": [
+    {
+     "source_segment_id": "CYmr77KkQGZutI3lJqQf2",
+     "source_reference": "1-4",
+     "target_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+     "target_reference": "1-5"
+    },
+    {
+     "source_segment_id": "LEdZCz1qdqPcxBJSVZdIG",
+     "source_reference": "2-1",
+     "target_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "SFutXGoQkQEwG7HnNI7q0",
+     "source_reference": "3-1",
+     "target_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "Qe03m4oKdIm0rVJgQKyqc",
+     "source_reference": "4-1",
+     "target_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+     "target_reference": "1-7"
+    },
+    {
+     "source_segment_id": "asG1byx1LFNrQtQQDGmsQ",
+     "source_reference": "4-2",
+     "target_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "target_reference": "1-8"
+    },
+    {
+     "source_segment_id": "lFOaM1PUIysyREOUg2Dod",
+     "source_reference": "5-1",
+     "target_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "target_reference": "1-8"
+    },
+    {
+     "source_segment_id": "DhT1VD6LKgMhQ23lUMtjM",
+     "source_reference": "5-2",
+     "target_segment_id": "qbyFeHMorcZzyQta4uCvN",
+     "target_reference": "1-9"
+    },
+    {
+     "source_segment_id": "u0YNauvDZd5beMGHaUsn1",
+     "source_reference": "6-1",
+     "target_segment_id": "DjabebXtQ9FThgCNaMEn5",
+     "target_reference": "2-1"
+    },
+    {
+     "source_segment_id": "y4vx2P9zFJVIKwxaHhKnr",
+     "source_reference": "6-2",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "QAbLxAC9q7FKGt4E5smPs",
+     "source_reference": "6-3",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "E0iNAkUuQvBV5Azlcaehv",
+     "source_reference": "7-1",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "0AVvyW9R28xsafb4qCLml",
+     "source_reference": "7-2",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "zY80DK3wlidyqqqWd31mV",
+     "source_reference": "7-3",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "lPk5SyIVbhXtqWqdcMLDq",
+     "source_reference": "7-4",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "7uILfr3sJ0gfAjwMdpCXv",
+     "source_reference": "7-5",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "dNdHXLjbj09WhcGNgY5qL",
+     "source_reference": "7-6",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "ubw4ffnjrYYvdsLixJYT5",
+     "source_reference": "7-7",
+     "target_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "HZNkIXyfij4rIKcOwHknw",
+     "source_reference": "7-8",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "HbxqBVXNHZoDnFkZyjCqG",
+     "source_reference": "7-9",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "lZSUp3ebDKUcuxIeTIlAP",
+     "source_reference": "7-10",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "7RjsMbL9rXc5lKVDduZCp",
+     "source_reference": "7-11",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "21AB6cqfOP1ZkKZdvD5w8",
+     "source_reference": "7-12",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "xoGvgIXpLcWQcUOfUDxyG",
+     "source_reference": "7-13",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "DO9lzNETCjN3cvFESKzFx",
+     "source_reference": "7-14",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "mIpd7YBQQpc0HDg2bFpyj",
+     "source_reference": "7-15",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "tXTCY6tL8y5K1u2Q1ZC8Y",
+     "source_reference": "7-16",
+     "target_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "g94vXyNMsdxR4SvhweNMs",
+     "source_reference": "7-17",
+     "target_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "TqUeQRRTyS1ujDHZbB4h2",
+     "source_reference": "7-18",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "NyvRy9GUaBDynSsbR0qTU",
+     "source_reference": "7-19",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "blf4gfTlU0tvzQvNp62Im",
+     "source_reference": "7-20",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "lYFZHeDcOSUnhwu0Rs7SG",
+     "source_reference": "7-21",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "vGwpttJuexDh9IfIMrQUV",
+     "source_reference": "7-22",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "MjLzd0af7KNtlvb2n4jNY",
+     "source_reference": "7-23",
+     "target_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "c2DVeoEb3y11zuzPxXNHg",
+     "source_reference": "7-24",
+     "target_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "RYO6KmmZ3QqEgs9DabRyG",
+     "source_reference": "7-25",
+     "target_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "gfedxYpgZ0uv7mKx7u1fc",
+     "source_reference": "7-26",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "jFCGLB8bjgFS886nYR7j9",
+     "source_reference": "7-27",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "Aw34jlgP47tuiK3y58rI5",
+     "source_reference": "7-28",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "ohS1LGihnop8Yjv9PsGOI",
+     "source_reference": "7-29",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "TYws4QyLRUAo4vibmVwuc",
+     "source_reference": "7-30",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "xtYqpN2nx0PMy5aFQGkqH",
+     "source_reference": "7-31",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "A1FYrMkhXbKJjHuzeSjEY",
+     "source_reference": "7-32",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "0SZX2BWnVz75OxXk3dHCQ",
+     "source_reference": "7-33",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "ztrkKcsVJ6exIiww6mO0o",
+     "source_reference": "7-34",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "Crt0Y5DW1q3YbPekNTBHC",
+     "source_reference": "7-35",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "MjwnHI9iDRLYaMHjVn0wO",
+     "source_reference": "7-36",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "IYzGfrAvK7XmPYouuys6a",
+     "source_reference": "7-37",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "bX7lbgL3CfnH6bqzMghkA",
+     "source_reference": "7-38",
+     "target_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "Q04GlEeJ9XOJV7adI6sOS",
+     "source_reference": "7-39",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "8fo3VeCatvDrJr9bhf65k",
+     "source_reference": "7-40",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "nHWD7U7Mpx1MtrplSzgs4",
+     "source_reference": "7-41",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "2c3niWd3zxJgTjyYkaVpu",
+     "source_reference": "7-42",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "ZnbBiVKp2zlYRT6u0bQZH",
+     "source_reference": "7-43",
+     "target_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "xzQZSyinliAnOzmHKkaHC",
+     "source_reference": "7-44",
+     "target_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "Hju9n66PJ0XH2O2eip28k",
+     "source_reference": "8-1",
+     "target_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+     "target_reference": "2-18"
+    },
+    {
+     "source_segment_id": "u8V8FrfcY4Nlz6akR2M3P",
+     "source_reference": "8-2",
+     "target_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+     "target_reference": "2-19"
+    },
+    {
+     "source_segment_id": "gKtRa7jt2AWWjDodohXrD",
+     "source_reference": "8-3",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "GieT0rc5NjkCRFbbqNFtg",
+     "source_reference": "8-4",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "BJ5XGuojTXzDSgbWW2kIv",
+     "source_reference": "8-5",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "qpVXwfFs875nbNHmoSPH5",
+     "source_reference": "8-6",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "Jcbn6TqrcQb5SNZ1YKifA",
+     "source_reference": "8-7",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    }
+   ]
+  },
+  {
+   "aligned_edition_id": "vMhOG3Aj0aST8UPfUqOLT",
+   "aligned_text_id": "QZGVWIFEDxv5DJy2byPDj",
+   "target_edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "target_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "pairs": [
+    {
+     "source_segment_id": "onFc2gauNgj7bN9umsQR2",
+     "source_reference": "1-1",
+     "target_segment_id": "xyJyKXgYRhNTiH3DMcOym",
+     "target_reference": "1-2"
+    },
+    {
+     "source_segment_id": "kF4texiEYLx92opb8QzeQ",
+     "source_reference": "1-2",
+     "target_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+     "target_reference": "1-5"
+    },
+    {
+     "source_segment_id": "kF4texiEYLx92opb8QzeQ",
+     "source_reference": "1-2",
+     "target_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "RuLjwXpdZxOE2MDF8Vp8A",
+     "source_reference": "1-3",
+     "target_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+     "target_reference": "1-7"
+    },
+    {
+     "source_segment_id": "HuHOWLKacDSXR7x9hyJ1w",
+     "source_reference": "1-4",
+     "target_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "target_reference": "1-8"
+    },
+    {
+     "source_segment_id": "wT6IPMHJwKKIOYtTM5iaf",
+     "source_reference": "1-5",
+     "target_segment_id": "qbyFeHMorcZzyQta4uCvN",
+     "target_reference": "1-9"
+    },
+    {
+     "source_segment_id": "zSBmtVcSxxbZsTBs9g7MU",
+     "source_reference": "1-6",
+     "target_segment_id": "DjabebXtQ9FThgCNaMEn5",
+     "target_reference": "2-1"
+    },
+    {
+     "source_segment_id": "rIllRVgs2RsjP7Z38vZF7",
+     "source_reference": "1-7",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "MpvmtJQEa2qrtP4fZmfhX",
+     "source_reference": "1-8",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "6oYrHVBePx1ye1lB281OX",
+     "source_reference": "1-9",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "syZduy2xPWeYm1nXy9BIT",
+     "source_reference": "1-10",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "wU1fBV0jx1CnchrXGe9VL",
+     "source_reference": "1-11",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "wU1fBV0jx1CnchrXGe9VL",
+     "source_reference": "1-11",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "Z9ayYJnQ832mJM0vkYDtf",
+     "source_reference": "1-12",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "Z9ayYJnQ832mJM0vkYDtf",
+     "source_reference": "1-12",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "UtpuRx1XWoMkWcTKieXND",
+     "source_reference": "1-13",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "UtpuRx1XWoMkWcTKieXND",
+     "source_reference": "1-13",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "tJgXg0cp6Rtz6BOTdtidt",
+     "source_reference": "1-14",
+     "target_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "b6D54uilgCrV377r5vOgc",
+     "source_reference": "1-15",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "jINwLIZQ0xiwoeWbsXAGB",
+     "source_reference": "1-16",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "mSE5jibLQfXgBkOtMXr64",
+     "source_reference": "1-17",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "3YXiw483cIF8DDe074jpj",
+     "source_reference": "1-18",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "lyIS2YdqqW9GQlRI2Ll8G",
+     "source_reference": "1-19",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "iDwxhfbS1j8KwgkSRX8U2",
+     "source_reference": "1-20",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "e7RzZ8QrKgBrpNXnHKtMf",
+     "source_reference": "1-21",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "yLk6hip3pCv1V2SpBTJyw",
+     "source_reference": "1-22",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "1ESYoHxvkM9WzKRD3QSAJ",
+     "source_reference": "1-23",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "oVyVHcnDbW0npHGtcdaRf",
+     "source_reference": "1-24",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "xNXnKw2ehxtTmNARZB70h",
+     "source_reference": "1-25",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "SAlCxTDRWvaqlXr2JUJ5s",
+     "source_reference": "1-26",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "rw8R2r9AbXV60SVnHFRJm",
+     "source_reference": "1-27",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "soHpB9Tl4S2AujMJHb0Rn",
+     "source_reference": "1-28",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "NKqsmxmq24ovbZeJ7XR7y",
+     "source_reference": "1-29",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "vqKL3gZJ0NftuHV2zUsaW",
+     "source_reference": "1-30",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "AXc4GL307voeEu6AyVtAR",
+     "source_reference": "1-31",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "zvmquRC7A9yW1dV9vwmEi",
+     "source_reference": "1-32",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "zLJRw3PhSQN7U6F3PBaBP",
+     "source_reference": "1-33",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "caKSguw4TEHl64Q68disV",
+     "source_reference": "1-34",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "UtmM06CNbrGEEIWLL1LHP",
+     "source_reference": "1-35",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "FuQgbFUAWqWsNOF06eKfm",
+     "source_reference": "1-36",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "szpujUA9POYU0fSj4mSkF",
+     "source_reference": "1-37",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "RpnejafAJJtFUHiGNn0gC",
+     "source_reference": "1-38",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "aJNaCYAk7LiTf8K0ppjLa",
+     "source_reference": "1-39",
+     "target_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "QAsaFCwrDHwEMRUUofAwb",
+     "source_reference": "1-40",
+     "target_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "TGyzfCOFG8lLbMuaaDJuk",
+     "source_reference": "1-41",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "2k0TjyUg3Tz9Q5smXez7a",
+     "source_reference": "1-42",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "1U4w5CLCW5c9W7Wz56umk",
+     "source_reference": "1-43",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "rBm6a5dA6itktjTZF4G1X",
+     "source_reference": "1-44",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "4ipOtaJ6ib61Rns3qzdyg",
+     "source_reference": "1-45",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "aFVyvalyHbgWTlVwgWFvd",
+     "source_reference": "1-46",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "jCrRdTbBGICuKQ86jtgXI",
+     "source_reference": "1-47",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "iPwGCruEBJkIdjwhPRjto",
+     "source_reference": "1-48",
+     "target_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "xtsRU1tudJ0avWoqBwfrq",
+     "source_reference": "1-49",
+     "target_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "ewtPCeFDXI9E0mLWj4VLf",
+     "source_reference": "1-50",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "6ToaWn9lxHcV0PU2Elq0f",
+     "source_reference": "1-51",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "JR9s5Hwa2JozVeNxIMdM4",
+     "source_reference": "1-52",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "WJkxd0wk2tM7HSBF81Cjs",
+     "source_reference": "1-53",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "KnWFdgaZmDt2GKL7w1iDA",
+     "source_reference": "1-54",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "f6SSGQbhzRLN66oZkLO2x",
+     "source_reference": "1-55",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "sxTIDk8nYFuddW3Bfwd49",
+     "source_reference": "1-56",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "CzjzClYo0hTFKqMJyvph7",
+     "source_reference": "1-57",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "uQXEDQkTPQBAeCSJPa9ty",
+     "source_reference": "1-58",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "b0gbXbOZeZB4gphJQIMU5",
+     "source_reference": "1-59",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "M2vmRQyQgR3mP21Z0vXBc",
+     "source_reference": "1-60",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "Evi2OvYO7KaWHaVBoTAEI",
+     "source_reference": "1-61",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "JlPpjTGYYfOXRVIfGgW5s",
+     "source_reference": "1-62",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "qCefMxvqb1u9GZgbaddTT",
+     "source_reference": "1-63",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "hL7N1AUNnLk0aDMNpzhLS",
+     "source_reference": "1-64",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "ZZCQEPOMiztHZfcN4ZsRH",
+     "source_reference": "1-65",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "EL201Fj4BCjnCvSjm3QkF",
+     "source_reference": "1-66",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "o0hLfYeIkIgt5YKQDxIQv",
+     "source_reference": "1-67",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "rFdNqgP7uwaeGsqy5v7iw",
+     "source_reference": "1-68",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "prKWJui0bbo3FRSG9MNAx",
+     "source_reference": "1-69",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    }
+   ]
+  },
+  {
+   "aligned_edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "aligned_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "target_edition_id": "HyBq1Dyy9QlXTPYE563Fi",
+   "target_text_id": "JDKwwWvxUyLyZYHZfxT7k",
+   "pairs": [
+    {
+     "source_segment_id": "GkCYPBrVy5AQTjpiQjbwT",
+     "source_reference": "0-1",
+     "target_segment_id": "GwR8gdkTmjL8uX5Ijlw6q",
+     "target_reference": "0-1"
+    },
+    {
+     "source_segment_id": "z5wgc865x2izZiJNbV392",
+     "source_reference": "1-1",
+     "target_segment_id": "oTn5MTe8Ojj3SAKDmHQ9p",
+     "target_reference": "1-1"
+    },
+    {
+     "source_segment_id": "xyJyKXgYRhNTiH3DMcOym",
+     "source_reference": "1-2",
+     "target_segment_id": "oTn5MTe8Ojj3SAKDmHQ9p",
+     "target_reference": "1-1"
+    },
+    {
+     "source_segment_id": "4RvEtgpwyKOwbQLnlGMNc",
+     "source_reference": "1-3",
+     "target_segment_id": "FJt4R5tf5R9Tn8orSYuj4",
+     "target_reference": "1-2"
+    },
+    {
+     "source_segment_id": "JK6KOO5lOreSlVZfITz79",
+     "source_reference": "1-4",
+     "target_segment_id": "6FfVfs3d077xwx7SB49Nu",
+     "target_reference": "1-3"
+    },
+    {
+     "source_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+     "source_reference": "1-5",
+     "target_segment_id": "ZN9mUU8lv1AJ2Y7Wv87pv",
+     "target_reference": "1-4"
+    },
+    {
+     "source_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "source_reference": "1-6",
+     "target_segment_id": "ZN9mUU8lv1AJ2Y7Wv87pv",
+     "target_reference": "1-4"
+    },
+    {
+     "source_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+     "source_reference": "1-7",
+     "target_segment_id": "7vaLr9JVvXmdx60WS0JeH",
+     "target_reference": "1-5"
+    },
+    {
+     "source_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "source_reference": "1-8",
+     "target_segment_id": "EPIRhuR3SLYRATbKToJfl",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "qbyFeHMorcZzyQta4uCvN",
+     "source_reference": "1-9",
+     "target_segment_id": "EPIRhuR3SLYRATbKToJfl",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "DjabebXtQ9FThgCNaMEn5",
+     "source_reference": "2-1",
+     "target_segment_id": "dckgCn5TsXchbUv99SZiW",
+     "target_reference": "2-1"
+    },
+    {
+     "source_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "source_reference": "2-2",
+     "target_segment_id": "TqC8vrXSUgxiM3zrzyjmV",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "source_reference": "2-3",
+     "target_segment_id": "gaD4870lcbjNGKZ9DjZZa",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "source_reference": "2-4",
+     "target_segment_id": "gaD4870lcbjNGKZ9DjZZa",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "source_reference": "2-5",
+     "target_segment_id": "YLx1mWsl6AOXSyZWuLa3F",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "source_reference": "2-6",
+     "target_segment_id": "KzDKixPPfQivVYx94r55X",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "source_reference": "2-7",
+     "target_segment_id": "9WYGYUAUJ77yDcUMXFKSJ",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "source_reference": "2-8",
+     "target_segment_id": "XbBycvxK0nYx4RAP0RCQs",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "source_reference": "2-9",
+     "target_segment_id": "uJfGs9MkpmT4JTpUx8E9f",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "source_reference": "2-10",
+     "target_segment_id": "JB6NYOwSYgcWL5vP3MRMq",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "source_reference": "2-11",
+     "target_segment_id": "JB6NYOwSYgcWL5vP3MRMq",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "source_reference": "2-12",
+     "target_segment_id": "tRcgWbSa6Jx7TdpTpUBrl",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "source_reference": "2-13",
+     "target_segment_id": "eN3aeTd2ifzzgLTblPCmj",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+     "source_reference": "2-14",
+     "target_segment_id": "9iC98IiGbvs8wpB3lCSUN",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+     "source_reference": "2-15",
+     "target_segment_id": "hLzlLlgKf72VEDGJZNyII",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "source_reference": "2-16",
+     "target_segment_id": "Bj9kqD1QBiHrcETQ02NQc",
+     "target_reference": "2-14"
+    },
+    {
+     "source_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "source_reference": "2-17",
+     "target_segment_id": "0QdkkLgRG211pzI27hb0w",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+     "source_reference": "2-18",
+     "target_segment_id": "0QdkkLgRG211pzI27hb0w",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+     "source_reference": "2-19",
+     "target_segment_id": "qtZ7lSHDVFt3XyATQwfce",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "source_reference": "2-20",
+     "target_segment_id": "odQnzixv0wSOvM0iqz8rV",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "hRkgEmbkr3HJH8AXSMLGt",
+     "source_reference": "2-21",
+     "target_segment_id": "wx54ILmHKvLuLSzVm5MqK",
+     "target_reference": "2-18"
+    }
+   ]
+  },
+  {
+   "aligned_edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "aligned_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "target_edition_id": "76bDGiJK4N1awzfSX4sbS",
+   "target_text_id": "jAbkANAPGQNpXFgGJodLW",
+   "pairs": [
+    {
+     "source_segment_id": "GkCYPBrVy5AQTjpiQjbwT",
+     "source_reference": "0-1",
+     "target_segment_id": "mm5BwbK83JWd9Wy3wDcVu",
+     "target_reference": "0-1"
+    },
+    {
+     "source_segment_id": "z5wgc865x2izZiJNbV392",
+     "source_reference": "1-1",
+     "target_segment_id": "aQpe98SrIYrH9kq6nMDBQ",
+     "target_reference": "1-1"
+    },
+    {
+     "source_segment_id": "xyJyKXgYRhNTiH3DMcOym",
+     "source_reference": "1-2",
+     "target_segment_id": "oBlN2PyWM3pohkT9NuKBE",
+     "target_reference": "1-2"
+    },
+    {
+     "source_segment_id": "4RvEtgpwyKOwbQLnlGMNc",
+     "source_reference": "1-3",
+     "target_segment_id": "lEKSxoEJBYIfGRAAm8p0c",
+     "target_reference": "1-3"
+    },
+    {
+     "source_segment_id": "JK6KOO5lOreSlVZfITz79",
+     "source_reference": "1-4",
+     "target_segment_id": "9UupdhFlQqK93F86XdRDq",
+     "target_reference": "1-4"
+    },
+    {
+     "source_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+     "source_reference": "1-5",
+     "target_segment_id": "8bWvyPjato9jIFI5gJHD7",
+     "target_reference": "1-5"
+    },
+    {
+     "source_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "source_reference": "1-6",
+     "target_segment_id": "e8C72q3MmTSH3JBLkQwEi",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+     "source_reference": "1-7",
+     "target_segment_id": "yPCp0J8JUCsTAZ5V9c3x3",
+     "target_reference": "1-7"
+    },
+    {
+     "source_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "source_reference": "1-8",
+     "target_segment_id": "myHEL3vyrPluyS1CxNQDb",
+     "target_reference": "1-8"
+    },
+    {
+     "source_segment_id": "qbyFeHMorcZzyQta4uCvN",
+     "source_reference": "1-9",
+     "target_segment_id": "QaUGpwrhf3PHY7Zw5AkuR",
+     "target_reference": "1-9"
+    },
+    {
+     "source_segment_id": "DjabebXtQ9FThgCNaMEn5",
+     "source_reference": "2-1",
+     "target_segment_id": "iqrZNnMLd2iBAz3aEpBng",
+     "target_reference": "2-1"
+    },
+    {
+     "source_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "source_reference": "2-2",
+     "target_segment_id": "oHRCQ4ijepMu3VutmKMbI",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "source_reference": "2-3",
+     "target_segment_id": "JqRzGRS3QLqcj16gUm4ya",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "source_reference": "2-4",
+     "target_segment_id": "yYKRgdPWPmlXMnjkKm5ZQ",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "source_reference": "2-5",
+     "target_segment_id": "HydRr0MT8FDlxbaxiSFMR",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "source_reference": "2-6",
+     "target_segment_id": "YgH62mwqDtFX2baAJ5l6Z",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "source_reference": "2-7",
+     "target_segment_id": "UvfOmYZI4HZGqkaHb2uJ4",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "source_reference": "2-8",
+     "target_segment_id": "Hya8bn3s2Trh3rWdVkJaQ",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "source_reference": "2-9",
+     "target_segment_id": "MXIAedW16juWB58h30yuD",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "source_reference": "2-10",
+     "target_segment_id": "ymm63ykeaY4Dkp32zMhtY",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "source_reference": "2-11",
+     "target_segment_id": "pgijTzze57BPSUYVjlT6U",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "source_reference": "2-12",
+     "target_segment_id": "KFJf0wK2ybxDyr4GgS8Bh",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "source_reference": "2-13",
+     "target_segment_id": "fUioIZlXBiRjLwR54ZozM",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+     "source_reference": "2-14",
+     "target_segment_id": "H5S7v7Ocefx3GtEZyklvv",
+     "target_reference": "2-14"
+    },
+    {
+     "source_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+     "source_reference": "2-15",
+     "target_segment_id": "WdynfwDTa6UBTRhkSNoZo",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "source_reference": "2-16",
+     "target_segment_id": "RTRw0km7tolx9D93fQx1b",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "source_reference": "2-17",
+     "target_segment_id": "FxDtpqXdOwTjRspmacqZc",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+     "source_reference": "2-18",
+     "target_segment_id": "5RmLhPujAdCNjxQvobPIG",
+     "target_reference": "2-18"
+    },
+    {
+     "source_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+     "source_reference": "2-19",
+     "target_segment_id": "8GG820Tb6wvibdNFcmwAH",
+     "target_reference": "2-19"
+    },
+    {
+     "source_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "source_reference": "2-20",
+     "target_segment_id": "zATzi3cx7JwrdQV0zbmyw",
+     "target_reference": "2-20"
+    }
+   ]
+  },
+  {
+   "aligned_edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "aligned_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "target_edition_id": "WJddwrJM62SyOolKahzlE",
+   "target_text_id": "nAeaBpPotJGaMqCyZxV0j",
+   "pairs": [
+    {
+     "source_segment_id": "GkCYPBrVy5AQTjpiQjbwT",
+     "source_reference": "0-1",
+     "target_segment_id": "o2eFVTqj8npv4z7JLch71",
+     "target_reference": "0-1"
+    },
+    {
+     "source_segment_id": "z5wgc865x2izZiJNbV392",
+     "source_reference": "1-1",
+     "target_segment_id": "T06KmUPxWhzq7kIy7IdVp",
+     "target_reference": "1-1"
+    },
+    {
+     "source_segment_id": "xyJyKXgYRhNTiH3DMcOym",
+     "source_reference": "1-2",
+     "target_segment_id": "KC3Bq9uFHroBIokfr8aNb",
+     "target_reference": "1-2"
+    },
+    {
+     "source_segment_id": "4RvEtgpwyKOwbQLnlGMNc",
+     "source_reference": "1-3",
+     "target_segment_id": "YWfBgB02XBzS9g6djaW2H",
+     "target_reference": "1-3"
+    },
+    {
+     "source_segment_id": "JK6KOO5lOreSlVZfITz79",
+     "source_reference": "1-4",
+     "target_segment_id": "7SihpV16vHaMoaE8Kadz6",
+     "target_reference": "1-4"
+    },
+    {
+     "source_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+     "source_reference": "1-5",
+     "target_segment_id": "nqEeTM7dJRJVvau0ge3BX",
+     "target_reference": "1-5"
+    },
+    {
+     "source_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "source_reference": "1-6",
+     "target_segment_id": "0nMCtK1eNUzPi4rpadwlw",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+     "source_reference": "1-7",
+     "target_segment_id": "i1kueNrSbTwjrMKyrEdXx",
+     "target_reference": "1-7"
+    },
+    {
+     "source_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "source_reference": "1-8",
+     "target_segment_id": "FjvVBYAaLv5l66O7v2Oma",
+     "target_reference": "1-8"
+    },
+    {
+     "source_segment_id": "qbyFeHMorcZzyQta4uCvN",
+     "source_reference": "1-9",
+     "target_segment_id": "tmpqgNEE0R6vAqwgeZZea",
+     "target_reference": "1-9"
+    },
+    {
+     "source_segment_id": "DjabebXtQ9FThgCNaMEn5",
+     "source_reference": "2-1",
+     "target_segment_id": "AwbNeSY39p3PUQWpZddcc",
+     "target_reference": "2-1"
+    },
+    {
+     "source_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "source_reference": "2-2",
+     "target_segment_id": "YIrBXBpvesUfAmRt2oc9e",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "source_reference": "2-3",
+     "target_segment_id": "XInhZVeXBZoCv6UGCx8IZ",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "source_reference": "2-4",
+     "target_segment_id": "l3tjZKjO7YshJSg71CiLg",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "source_reference": "2-5",
+     "target_segment_id": "X8uwqWrE8gLoLwphNfeZy",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "source_reference": "2-6",
+     "target_segment_id": "DORRq31yHOOGNbnSnqgBK",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "source_reference": "2-7",
+     "target_segment_id": "nBLUOXC4JGIjoqXhjuk5x",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "source_reference": "2-8",
+     "target_segment_id": "M5ukVLs8DojY0OrxOzOyu",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "source_reference": "2-9",
+     "target_segment_id": "V9zbcXOTH2estPZolXIyD",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "source_reference": "2-10",
+     "target_segment_id": "0HxXd7VgivCN6SRJ3SD0f",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "source_reference": "2-11",
+     "target_segment_id": "jIizZTpIhiWSoRgofXgJV",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "source_reference": "2-12",
+     "target_segment_id": "iooSDXNzptHlWzdTXyWzq",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "source_reference": "2-13",
+     "target_segment_id": "RPJULqxJKqlA86SlU5VlJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+     "source_reference": "2-14",
+     "target_segment_id": "7edqPyd2G6mOvcuGeE7y0",
+     "target_reference": "2-14"
+    },
+    {
+     "source_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+     "source_reference": "2-15",
+     "target_segment_id": "Qw0wyzrZwcqjpkiyzzTKx",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "source_reference": "2-16",
+     "target_segment_id": "jyXelFPn01xHzH12JhyHw",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "source_reference": "2-17",
+     "target_segment_id": "tglMNTjaeqhPSH978A7yO",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+     "source_reference": "2-18",
+     "target_segment_id": "lHcM6SsuoM62suiar1dFi",
+     "target_reference": "2-18"
+    },
+    {
+     "source_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+     "source_reference": "2-19",
+     "target_segment_id": "BbRyZIkHeygbp22CPktDk",
+     "target_reference": "2-19"
+    },
+    {
+     "source_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "source_reference": "2-20",
+     "target_segment_id": "FKXZXUZo6XlTlMPRBkJxx",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "hRkgEmbkr3HJH8AXSMLGt",
+     "source_reference": "2-21",
+     "target_segment_id": "L8O2VLe6TKpDfMw3VlnCD",
+     "target_reference": "2-21"
+    },
+    {
+     "source_segment_id": "g4DSy4oMDM14OOu7XfU4o",
+     "source_reference": "3-1",
+     "target_segment_id": "dfDqAQ0EujRJdBkrZmC9g",
+     "target_reference": "3-1"
+    }
+   ]
+  },
+  {
+   "aligned_edition_id": "2C5NmJoo3zcMJHSOqFRtI",
+   "aligned_text_id": "j0aFMqWUNkfR99ekbFf4T",
+   "target_edition_id": "V7DB0V8522WjIyoxpkjuP",
+   "target_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+   "pairs": [
+    {
+     "source_segment_id": "Bc55zyX46AFvYQJRzGMlx",
+     "source_reference": "0-1",
+     "target_segment_id": "GkCYPBrVy5AQTjpiQjbwT",
+     "target_reference": "0-1"
+    },
+    {
+     "source_segment_id": "iReb2in70tS6HeGePgI33",
+     "source_reference": "1-1",
+     "target_segment_id": "JK6KOO5lOreSlVZfITz79",
+     "target_reference": "1-4"
+    },
+    {
+     "source_segment_id": "WLzTKCEbKf3oCYkobZKXv",
+     "source_reference": "1-2",
+     "target_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+     "target_reference": "1-5"
+    },
+    {
+     "source_segment_id": "2onadKGXdHXafy9ot9qmW",
+     "source_reference": "1-3",
+     "target_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+     "target_reference": "1-6"
+    },
+    {
+     "source_segment_id": "bX6cnL8rbZh9PH1jBHmm7",
+     "source_reference": "1-4",
+     "target_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+     "target_reference": "1-7"
+    },
+    {
+     "source_segment_id": "oXvgBXXvsfMCQXjMigO3y",
+     "source_reference": "1-5",
+     "target_segment_id": "bU90tbxcadIyu77vBpZC3",
+     "target_reference": "1-8"
+    },
+    {
+     "source_segment_id": "5pQHtkFiyPinmmbGMbBAU",
+     "source_reference": "1-6",
+     "target_segment_id": "qbyFeHMorcZzyQta4uCvN",
+     "target_reference": "1-9"
+    },
+    {
+     "source_segment_id": "UUNYYFKiAv6vEzAMO0AVu",
+     "source_reference": "2-1",
+     "target_segment_id": "DjabebXtQ9FThgCNaMEn5",
+     "target_reference": "2-1"
+    },
+    {
+     "source_segment_id": "TYVtVBmC91wZmr7QwDApf",
+     "source_reference": "2-2",
+     "target_segment_id": "ApzQgkb57NujYEauW2KjA",
+     "target_reference": "2-2"
+    },
+    {
+     "source_segment_id": "Y1f2FJwtLLpezaL2lMAWG",
+     "source_reference": "2-3",
+     "target_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+     "target_reference": "2-3"
+    },
+    {
+     "source_segment_id": "6gNZQo72A1EJnh6OdFAev",
+     "source_reference": "2-4",
+     "target_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+     "target_reference": "2-4"
+    },
+    {
+     "source_segment_id": "WhP9TIVGjUTdBGRCgcjDI",
+     "source_reference": "2-6",
+     "target_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+     "target_reference": "2-5"
+    },
+    {
+     "source_segment_id": "Dsoiz2AkI1MV5ifFDKYrs",
+     "source_reference": "2-7",
+     "target_segment_id": "OYLLZbyPMciQapPmtUEvs",
+     "target_reference": "2-6"
+    },
+    {
+     "source_segment_id": "M6ICSJsOYLjMFgNUsOtMz",
+     "source_reference": "2-8",
+     "target_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+     "target_reference": "2-7"
+    },
+    {
+     "source_segment_id": "Ly6Cw801DMeNZL8pEZ3Ma",
+     "source_reference": "2-9",
+     "target_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+     "target_reference": "2-8"
+    },
+    {
+     "source_segment_id": "aftDzi2n5XlLuPtnFwLxj",
+     "source_reference": "2-10",
+     "target_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+     "target_reference": "2-9"
+    },
+    {
+     "source_segment_id": "wmjpWgHfyarHTkqAvUpZr",
+     "source_reference": "2-11",
+     "target_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+     "target_reference": "2-10"
+    },
+    {
+     "source_segment_id": "GTHahnZkx7iQJXo8RQerh",
+     "source_reference": "2-12",
+     "target_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+     "target_reference": "2-11"
+    },
+    {
+     "source_segment_id": "aI5naZa5SPM0AJq1w3NLq",
+     "source_reference": "2-13",
+     "target_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+     "target_reference": "2-12"
+    },
+    {
+     "source_segment_id": "CL8R1484GJyoSx5t68JnL",
+     "source_reference": "2-14",
+     "target_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+     "target_reference": "2-13"
+    },
+    {
+     "source_segment_id": "J1M68Rxmbd1jv3kolE8zO",
+     "source_reference": "2-15",
+     "target_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+     "target_reference": "2-14"
+    },
+    {
+     "source_segment_id": "F6gc07oCISDTC3r6LZ9vh",
+     "source_reference": "2-16",
+     "target_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+     "target_reference": "2-15"
+    },
+    {
+     "source_segment_id": "FZ70FiaBFXwa9uaQZL8rv",
+     "source_reference": "2-17",
+     "target_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+     "target_reference": "2-16"
+    },
+    {
+     "source_segment_id": "7RXH70wX0igjfvy9q9qeR",
+     "source_reference": "2-18",
+     "target_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+     "target_reference": "2-17"
+    },
+    {
+     "source_segment_id": "dK6vIp6VefNSbr8at9Knq",
+     "source_reference": "2-19",
+     "target_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+     "target_reference": "2-18"
+    },
+    {
+     "source_segment_id": "8kpUZCvE4NcmMnbq3At1Z",
+     "source_reference": "2-20",
+     "target_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+     "target_reference": "2-19"
+    },
+    {
+     "source_segment_id": "vZYmyhIYVw3FD0ejhzkxl",
+     "source_reference": "2-21",
+     "target_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+     "target_reference": "2-20"
+    },
+    {
+     "source_segment_id": "gOxN06gKKMUrGBa9tUvyB",
+     "source_reference": "2-22",
+     "target_segment_id": "hRkgEmbkr3HJH8AXSMLGt",
+     "target_reference": "2-21"
+    }
+   ]
+  }
+ ],
+ "translations": [
+  {
+   "text_id": "nAeaBpPotJGaMqCyZxV0j",
+   "language": "en",
+   "title": {
+    "en": "The Heart of the Blessed Mother, the Perfection of Wisdom"
+   },
+   "editions": [
+    "WJddwrJM62SyOolKahzlE"
+   ],
+   "aligned_to_critical": true,
+   "aligned_edition_id": "WJddwrJM62SyOolKahzlE",
+   "alignment_pairs": 32
+  },
+  {
+   "text_id": "JDKwwWvxUyLyZYHZfxT7k",
+   "language": "en",
+   "title": {
+    "en": "The Sūtra of the Heart of Transcendent Wisdom"
+   },
+   "editions": [
+    "HyBq1Dyy9QlXTPYE563Fi"
+   ],
+   "aligned_to_critical": true,
+   "aligned_edition_id": "HyBq1Dyy9QlXTPYE563Fi",
+   "alignment_pairs": 31
+  },
+  {
+   "text_id": "jAbkANAPGQNpXFgGJodLW",
+   "language": "zh",
+   "title": {
+    "zh": "般若波羅密多心經"
+   },
+   "editions": [
+    "76bDGiJK4N1awzfSX4sbS"
+   ],
+   "aligned_to_critical": true,
+   "aligned_edition_id": "76bDGiJK4N1awzfSX4sbS",
+   "alignment_pairs": 30
+  }
+ ]
+}

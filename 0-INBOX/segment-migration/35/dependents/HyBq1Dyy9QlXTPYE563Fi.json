@@ -1,0 +1,514 @@
+{
+ "edition_id": "HyBq1Dyy9QlXTPYE563Fi",
+ "text_id": "JDKwwWvxUyLyZYHZfxT7k",
+ "language": "en",
+ "type": null,
+ "role": "translation",
+ "root_is_source": true,
+ "title": {
+  "en": "The Sūtra of the Heart of Transcendent Wisdom"
+ },
+ "edition": {
+  "bdrc": null,
+  "wiki": null,
+  "type": "critical",
+  "source": "https://www.lotsawahouse.org/words-of-the-buddha/heart-sutra",
+  "colophon": null,
+  "incipit_title": null,
+  "alt_incipit_titles": null,
+  "id": "HyBq1Dyy9QlXTPYE563Fi",
+  "text_id": "JDKwwWvxUyLyZYHZfxT7k"
+ },
+ "content": "The Sūtra of the Heart of Transcendent WisdomIn the language of India: Bhagavatī prajñāpāramitā hṛdaya In the language of Tibet: Chomden dema sherab kyi parol tu chinpé nyingpo In the English language:The Blessed Mother, the Heart of the Transcendent Perfection of WisdomIn a single segment.Homage to the Bhagavatī Prajñāpāramitā!Thus have I heard: At one time the Blessed One was dwelling in Rājgṛha at Vulture Peak mountain, together with a great community of monks and a great community of bodhisattvas.At that time, the Blessed One entered an absorption on categories of phenomena called ‘perception of the profound’.At the same time, noble Avalokiteśvara, the bodhisattva and great being, beheld the practice of the profound perfection of wisdom, And saw that the five aggregates are empty of nature.Then, through the Buddha's power, Venerable Śāriputra said to noble Avalokiteśvara, the bodhisattva and great being:“How should a child of noble family who wishes to practise the profound perfection of wisdom train?” This is what he said, and the noble Avalokiteśvara, the bodhisattva and great being, replied to venerable Śāriputra as follows: “O Śāriputra, a son of noble family or daughter of noble family who wishes to practise the profound perfection of wisdom should regard things in this way: They should see the five aggregates to be empty of nature.Form is empty; emptiness is form; Emptiness is not other than form; Form is not other than emptiness.In the same way, sensation, recognition, Conditioning factors and consciousness are emptiness.Therefore, Śāriputra, all dharmas are emptiness. They are without characteristics; they are unarisen and unceasing; They are not tainted and not untainted; They are not deficient and not complete.Therefore, Śāriputra, in emptiness, there is no form, No sensation, no recognition, no conditioning factors, no consciousness; No eye, no ear, no nose, no tongue, no body, no mind; No visible form, no sound, no odour, no taste, no texture, and no mental objects;There is no eye element up to no mind element; And as far as no mental consciousness element;There is no ignorance, no extinction of ignorance up to no old age and death, No extinction of old age and death; No suffering, no origin, No cessation, no path, no wisdom, no attainment, And no non-attainment.Therefore, Śāriputra, since bodhisattvas have no attainment, They rely on and abide by the perfection of wisdom. Since their minds are unobscured, they have no fear. They completely transcend error and reach the ultimate nirvāṇa.All the buddhas throughout the three times Fully awaken to unsurpassable, true, complete enlightenment by means of the perfection of wisdom.Therefore, the mantra of the perfection of wisdom— The mantra of great insight, the unsurpassed mantra, The mantra that equals the unequalled, the mantra that pacifies all suffering— Is not false and should be understood as true. The mantra of the perfection of wisdom is proclaimed as follows:tadyathā | oṃ gate gate pāragate | pārasaṃgate | bodhi svāhāŚāriputra, a bodhisattva and great being should train in the profound perfection of wisdom in this way.”Thereupon, the Blessed One arose from that absorption And commended Avalokiteśvara, the bodhisattva and great being: “Excellent, excellent, O son of noble family, that is how it is. That is just how it is.One should practise the profound perfection of wisdom just as you have taught And then even the tathāgatas will rejoice.”When the Blessed One had said this, Venerable Śāriputra, andNoble Avalokiteśvara, the bodhisattva and great being, Together with the whole assembly and the world of gods, human beings, Asuras and gandharvas rejoiced and praised The speech of the Blessed One.Thus concludes the Mahāyāna Sūtra of the Blessed Mother, the Heart of the Transcendent Perfection of Wisdom.",
+ "segments": [
+  {
+   "id": "GwR8gdkTmjL8uX5Ijlw6q",
+   "reference": "0-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 0,
+     "end": 45
+    }
+   ],
+   "text": "The Sūtra of the Heart of Transcendent Wisdom"
+  },
+  {
+   "id": "oTn5MTe8Ojj3SAKDmHQ9p",
+   "reference": "1-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 45,
+     "end": 271
+    }
+   ],
+   "text": "In the language of India: Bhagavatī prajñāpāramitā hṛdaya In the language of Tibet: Chomden dema sherab kyi parol tu chinpé nyingpo In the English language:The Blessed Mother, the Heart of the Transcendent Perfection of Wisdom"
+  },
+  {
+   "id": "FJt4R5tf5R9Tn8orSYuj4",
+   "reference": "1-2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 271,
+     "end": 291
+    }
+   ],
+   "text": "In a single segment."
+  },
+  {
+   "id": "6FfVfs3d077xwx7SB49Nu",
+   "reference": "1-3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 291,
+     "end": 330
+    }
+   ],
+   "text": "Homage to the Bhagavatī Prajñāpāramitā!"
+  },
+  {
+   "id": "ZN9mUU8lv1AJ2Y7Wv87pv",
+   "reference": "1-4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 330,
+     "end": 506
+    }
+   ],
+   "text": "Thus have I heard: At one time the Blessed One was dwelling in Rājgṛha at Vulture Peak mountain, together with a great community of monks and a great community of bodhisattvas."
+  },
+  {
+   "id": "7vaLr9JVvXmdx60WS0JeH",
+   "reference": "1-5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 506,
+     "end": 621
+    }
+   ],
+   "text": "At that time, the Blessed One entered an absorption on categories of phenomena called ‘perception of the profound’."
+  },
+  {
+   "id": "EPIRhuR3SLYRATbKToJfl",
+   "reference": "1-6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 621,
+     "end": 805
+    }
+   ],
+   "text": "At the same time, noble Avalokiteśvara, the bodhisattva and great being, beheld the practice of the profound perfection of wisdom, And saw that the five aggregates are empty of nature."
+  },
+  {
+   "id": "dckgCn5TsXchbUv99SZiW",
+   "reference": "2-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 805,
+     "end": 921
+    }
+   ],
+   "text": "Then, through the Buddha's power, Venerable Śāriputra said to noble Avalokiteśvara, the bodhisattva and great being:"
+  },
+  {
+   "id": "TqC8vrXSUgxiM3zrzyjmV",
+   "reference": "2-2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 921,
+     "end": 1363
+    }
+   ],
+   "text": "“How should a child of noble family who wishes to practise the profound perfection of wisdom train?” This is what he said, and the noble Avalokiteśvara, the bodhisattva and great being, replied to venerable Śāriputra as follows: “O Śāriputra, a son of noble family or daughter of noble family who wishes to practise the profound perfection of wisdom should regard things in this way: They should see the five aggregates to be empty of nature."
+  },
+  {
+   "id": "gaD4870lcbjNGKZ9DjZZa",
+   "reference": "2-3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1363,
+     "end": 1464
+    }
+   ],
+   "text": "Form is empty; emptiness is form; Emptiness is not other than form; Form is not other than emptiness."
+  },
+  {
+   "id": "YLx1mWsl6AOXSyZWuLa3F",
+   "reference": "2-4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1464,
+     "end": 1558
+    }
+   ],
+   "text": "In the same way, sensation, recognition, Conditioning factors and consciousness are emptiness."
+  },
+  {
+   "id": "KzDKixPPfQivVYx94r55X",
+   "reference": "2-5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1558,
+     "end": 1754
+    }
+   ],
+   "text": "Therefore, Śāriputra, all dharmas are emptiness. They are without characteristics; they are unarisen and unceasing; They are not tainted and not untainted; They are not deficient and not complete."
+  },
+  {
+   "id": "9WYGYUAUJ77yDcUMXFKSJ",
+   "reference": "2-6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1754,
+     "end": 2016
+    }
+   ],
+   "text": "Therefore, Śāriputra, in emptiness, there is no form, No sensation, no recognition, no conditioning factors, no consciousness; No eye, no ear, no nose, no tongue, no body, no mind; No visible form, no sound, no odour, no taste, no texture, and no mental objects;"
+  },
+  {
+   "id": "XbBycvxK0nYx4RAP0RCQs",
+   "reference": "2-7",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2016,
+     "end": 2109
+    }
+   ],
+   "text": "There is no eye element up to no mind element; And as far as no mental consciousness element;"
+  },
+  {
+   "id": "uJfGs9MkpmT4JTpUx8E9f",
+   "reference": "2-8",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2109,
+     "end": 2319
+    }
+   ],
+   "text": "There is no ignorance, no extinction of ignorance up to no old age and death, No extinction of old age and death; No suffering, no origin, No cessation, no path, no wisdom, no attainment, And no non-attainment."
+  },
+  {
+   "id": "JB6NYOwSYgcWL5vP3MRMq",
+   "reference": "2-9",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2319,
+     "end": 2548
+    }
+   ],
+   "text": "Therefore, Śāriputra, since bodhisattvas have no attainment, They rely on and abide by the perfection of wisdom. Since their minds are unobscured, they have no fear. They completely transcend error and reach the ultimate nirvāṇa."
+  },
+  {
+   "id": "tRcgWbSa6Jx7TdpTpUBrl",
+   "reference": "2-10",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2548,
+     "end": 2688
+    }
+   ],
+   "text": "All the buddhas throughout the three times Fully awaken to unsurpassable, true, complete enlightenment by means of the perfection of wisdom."
+  },
+  {
+   "id": "eN3aeTd2ifzzgLTblPCmj",
+   "reference": "2-11",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2688,
+     "end": 2982
+    }
+   ],
+   "text": "Therefore, the mantra of the perfection of wisdom— The mantra of great insight, the unsurpassed mantra, The mantra that equals the unequalled, the mantra that pacifies all suffering— Is not false and should be understood as true. The mantra of the perfection of wisdom is proclaimed as follows:"
+  },
+  {
+   "id": "9iC98IiGbvs8wpB3lCSUN",
+   "reference": "2-12",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2982,
+     "end": 3042
+    }
+   ],
+   "text": "tadyathā | oṃ gate gate pāragate | pārasaṃgate | bodhi svāhā"
+  },
+  {
+   "id": "hLzlLlgKf72VEDGJZNyII",
+   "reference": "2-13",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3042,
+     "end": 3146
+    }
+   ],
+   "text": "Śāriputra, a bodhisattva and great being should train in the profound perfection of wisdom in this way.”"
+  },
+  {
+   "id": "Bj9kqD1QBiHrcETQ02NQc",
+   "reference": "2-14",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3146,
+     "end": 3351
+    }
+   ],
+   "text": "Thereupon, the Blessed One arose from that absorption And commended Avalokiteśvara, the bodhisattva and great being: “Excellent, excellent, O son of noble family, that is how it is. That is just how it is."
+  },
+  {
+   "id": "0QdkkLgRG211pzI27hb0w",
+   "reference": "2-15",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3351,
+     "end": 3472
+    }
+   ],
+   "text": "One should practise the profound perfection of wisdom just as you have taught And then even the tathāgatas will rejoice.”"
+  },
+  {
+   "id": "qtZ7lSHDVFt3XyATQwfce",
+   "reference": "2-16",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3472,
+     "end": 3532
+    }
+   ],
+   "text": "When the Blessed One had said this, Venerable Śāriputra, and"
+  },
+  {
+   "id": "odQnzixv0wSOvM0iqz8rV",
+   "reference": "2-17",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3532,
+     "end": 3730
+    }
+   ],
+   "text": "Noble Avalokiteśvara, the bodhisattva and great being, Together with the whole assembly and the world of gods, human beings, Asuras and gandharvas rejoiced and praised The speech of the Blessed One."
+  },
+  {
+   "id": "wx54ILmHKvLuLSzVm5MqK",
+   "reference": "2-18",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3730,
+     "end": 3838
+    }
+   ],
+   "text": "Thus concludes the Mahāyāna Sūtra of the Blessed Mother, the Heart of the Transcendent Perfection of Wisdom."
+  }
+ ],
+ "pairs": [
+  {
+   "segment_id": "GwR8gdkTmjL8uX5Ijlw6q",
+   "reference": "0-1",
+   "root_segment_id": "GkCYPBrVy5AQTjpiQjbwT",
+   "root_reference": "0-1"
+  },
+  {
+   "segment_id": "oTn5MTe8Ojj3SAKDmHQ9p",
+   "reference": "1-1",
+   "root_segment_id": "z5wgc865x2izZiJNbV392",
+   "root_reference": "1-1"
+  },
+  {
+   "segment_id": "oTn5MTe8Ojj3SAKDmHQ9p",
+   "reference": "1-1",
+   "root_segment_id": "xyJyKXgYRhNTiH3DMcOym",
+   "root_reference": "1-2"
+  },
+  {
+   "segment_id": "FJt4R5tf5R9Tn8orSYuj4",
+   "reference": "1-2",
+   "root_segment_id": "4RvEtgpwyKOwbQLnlGMNc",
+   "root_reference": "1-3"
+  },
+  {
+   "segment_id": "6FfVfs3d077xwx7SB49Nu",
+   "reference": "1-3",
+   "root_segment_id": "JK6KOO5lOreSlVZfITz79",
+   "root_reference": "1-4"
+  },
+  {
+   "segment_id": "ZN9mUU8lv1AJ2Y7Wv87pv",
+   "reference": "1-4",
+   "root_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+   "root_reference": "1-5"
+  },
+  {
+   "segment_id": "ZN9mUU8lv1AJ2Y7Wv87pv",
+   "reference": "1-4",
+   "root_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+   "root_reference": "1-6"
+  },
+  {
+   "segment_id": "7vaLr9JVvXmdx60WS0JeH",
+   "reference": "1-5",
+   "root_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+   "root_reference": "1-7"
+  },
+  {
+   "segment_id": "EPIRhuR3SLYRATbKToJfl",
+   "reference": "1-6",
+   "root_segment_id": "bU90tbxcadIyu77vBpZC3",
+   "root_reference": "1-8"
+  },
+  {
+   "segment_id": "EPIRhuR3SLYRATbKToJfl",
+   "reference": "1-6",
+   "root_segment_id": "qbyFeHMorcZzyQta4uCvN",
+   "root_reference": "1-9"
+  },
+  {
+   "segment_id": "dckgCn5TsXchbUv99SZiW",
+   "reference": "2-1",
+   "root_segment_id": "DjabebXtQ9FThgCNaMEn5",
+   "root_reference": "2-1"
+  },
+  {
+   "segment_id": "TqC8vrXSUgxiM3zrzyjmV",
+   "reference": "2-2",
+   "root_segment_id": "ApzQgkb57NujYEauW2KjA",
+   "root_reference": "2-2"
+  },
+  {
+   "segment_id": "gaD4870lcbjNGKZ9DjZZa",
+   "reference": "2-3",
+   "root_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+   "root_reference": "2-3"
+  },
+  {
+   "segment_id": "gaD4870lcbjNGKZ9DjZZa",
+   "reference": "2-3",
+   "root_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+   "root_reference": "2-4"
+  },
+  {
+   "segment_id": "YLx1mWsl6AOXSyZWuLa3F",
+   "reference": "2-4",
+   "root_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+   "root_reference": "2-5"
+  },
+  {
+   "segment_id": "KzDKixPPfQivVYx94r55X",
+   "reference": "2-5",
+   "root_segment_id": "OYLLZbyPMciQapPmtUEvs",
+   "root_reference": "2-6"
+  },
+  {
+   "segment_id": "9WYGYUAUJ77yDcUMXFKSJ",
+   "reference": "2-6",
+   "root_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+   "root_reference": "2-7"
+  },
+  {
+   "segment_id": "XbBycvxK0nYx4RAP0RCQs",
+   "reference": "2-7",
+   "root_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+   "root_reference": "2-8"
+  },
+  {
+   "segment_id": "uJfGs9MkpmT4JTpUx8E9f",
+   "reference": "2-8",
+   "root_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+   "root_reference": "2-9"
+  },
+  {
+   "segment_id": "JB6NYOwSYgcWL5vP3MRMq",
+   "reference": "2-9",
+   "root_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+   "root_reference": "2-10"
+  },
+  {
+   "segment_id": "JB6NYOwSYgcWL5vP3MRMq",
+   "reference": "2-9",
+   "root_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+   "root_reference": "2-11"
+  },
+  {
+   "segment_id": "tRcgWbSa6Jx7TdpTpUBrl",
+   "reference": "2-10",
+   "root_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+   "root_reference": "2-12"
+  },
+  {
+   "segment_id": "eN3aeTd2ifzzgLTblPCmj",
+   "reference": "2-11",
+   "root_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+   "root_reference": "2-13"
+  },
+  {
+   "segment_id": "9iC98IiGbvs8wpB3lCSUN",
+   "reference": "2-12",
+   "root_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+   "root_reference": "2-14"
+  },
+  {
+   "segment_id": "hLzlLlgKf72VEDGJZNyII",
+   "reference": "2-13",
+   "root_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+   "root_reference": "2-15"
+  },
+  {
+   "segment_id": "Bj9kqD1QBiHrcETQ02NQc",
+   "reference": "2-14",
+   "root_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+   "root_reference": "2-16"
+  },
+  {
+   "segment_id": "0QdkkLgRG211pzI27hb0w",
+   "reference": "2-15",
+   "root_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+   "root_reference": "2-17"
+  },
+  {
+   "segment_id": "0QdkkLgRG211pzI27hb0w",
+   "reference": "2-15",
+   "root_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+   "root_reference": "2-18"
+  },
+  {
+   "segment_id": "qtZ7lSHDVFt3XyATQwfce",
+   "reference": "2-16",
+   "root_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+   "root_reference": "2-19"
+  },
+  {
+   "segment_id": "odQnzixv0wSOvM0iqz8rV",
+   "reference": "2-17",
+   "root_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+   "root_reference": "2-20"
+  },
+  {
+   "segment_id": "wx54ILmHKvLuLSzVm5MqK",
+   "reference": "2-18",
+   "root_segment_id": "hRkgEmbkr3HJH8AXSMLGt",
+   "root_reference": "2-21"
+  }
+ ],
+ "snapshot_pairs": 31
+}

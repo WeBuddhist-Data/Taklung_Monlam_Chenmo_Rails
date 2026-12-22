@@ -1,0 +1,35 @@
+{
+ "steps": {
+  "delete alignment BEviNp2GVbhwTAYVDoB1z->8acLhVb9DNdjdXbOvPqpg": {
+   "at": "2026-10-30T22:59:24+05:30",
+   "result": null
+  },
+  "delete segmentation": {
+   "at": "2026-10-30T22:59:24+05:30",
+   "result": null
+  },
+  "replace content": {
+   "at": "2026-10-30T22:59:25+05:30",
+   "result": {
+    "chars": 2611
+   }
+  },
+  "post segmentation": {
+   "at": "2026-10-30T22:59:25+05:30",
+   "result": {
+    "id": "DSROhb2nYS1GhL3uwOL1b"
+   }
+  },
+  "post toc": {
+   "at": "2026-10-30T22:59:26+05:30",
+   "result": {
+    "id": "aL9WvNix3PFMDpyj6reTT"
+   }
+  },
+  "put alignment BEviNp2GVbhwTAYVDoB1z->8acLhVb9DNdjdXbOvPqpg": {
+   "at": "2026-10-30T22:59:26+05:30",
+   "result": null
+  }
+ },
+ "finished": "2026-10-30T22:59:26+05:30"
+}

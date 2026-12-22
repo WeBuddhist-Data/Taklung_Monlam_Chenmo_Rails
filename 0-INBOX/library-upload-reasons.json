@@ -1,0 +1,3 @@
+{
+  "_about": "Human-written reasons for not uploading a root text, keyed by the file's number prefix. Read by library_status.py: a text listed here is marked \"don't upload\" and this reason replaces the automatic one in the report's Reason column. `verified` is the evidence, shown under the table. Texts the lookup already matched in the library are marked \"don't upload\" without an entry here; only a clean text (nothing in the library) joins the upload queue."
+}

@@ -1,0 +1,334 @@
+[
+ {
+  "file_number": "02",
+  "text_id": "Tqh7WbzjdF9mxrIx9qGGT",
+  "title": {
+   "bo": "ཡན་ལག་བདུན་པ།"
+  },
+  "critical_edition_id": "BEviNp2GVbhwTAYVDoB1z",
+  "segmentation_id": "6pJqm9Q0ty3OVNhqvuxBF",
+  "segments": 12,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 12,
+   "ne": 12,
+   "mn": 12,
+   "hi": 12,
+   "zh": 12,
+   "en": 12
+  },
+  "english": [
+   {
+    "text_id": "5VfPK3FKqBkjNDridZE9x",
+    "title": {
+     "en": "The Seven Branches"
+    },
+    "edition_ids": [
+     "8acLhVb9DNdjdXbOvPqpg"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 12
+   }
+  ]
+ },
+ {
+  "file_number": "04",
+  "text_id": "N4loXiCK144VPVHVSJaUG",
+  "title": {
+   "bo": "འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་གྱི་མདོ།"
+  },
+  "critical_edition_id": "xdOKmSRBcOgrEBDPaVBRk",
+  "segmentation_id": "yJ9ALpPG9olOQK71vKZIE",
+  "segments": 4,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 4,
+   "ne": 4,
+   "mn": 4,
+   "hi": 4,
+   "zh": 4,
+   "en": 4
+  },
+  "english": [
+   {
+    "text_id": "q0q6diHoLP6Dmr44TS5LA",
+    "title": {
+     "en": "The Noble Sūtra of Recalling the Three Jewels"
+    },
+    "edition_ids": [
+     "n3VouA8kK7dn0jXsLkb1g"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 4
+   }
+  ]
+ },
+ {
+  "file_number": "06",
+  "text_id": "nhXxS7zxf9rzbmIKyK1L2",
+  "title": {
+   "bo": "ཐབས་མཁས་ཐུགས་རྗེ་མ་བཞུགས་སོ།"
+  },
+  "critical_edition_id": "RU2DH2HFFdyWufgnplS1e",
+  "segmentation_id": "j8WNVxdiscEsPA2FOHm9W",
+  "segments": 19,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 19,
+   "ne": 19,
+   "mn": 19,
+   "hi": 19,
+   "zh": 19,
+   "en": 19
+  },
+  "english": [
+   {
+    "text_id": "wh96h7P5f11nMQnj3ziap",
+    "title": {
+     "en": "Praise of the Buddha"
+    },
+    "edition_ids": [
+     "bwMWumskDnUnBN6vYo8sE"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 19
+   }
+  ]
+ },
+ {
+  "file_number": "24",
+  "text_id": "xwxtVIpGmMP8EySCorQLp",
+  "title": {
+   "bo": "བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།"
+  },
+  "critical_edition_id": "exSrreS5O6MSHU0694Ykv",
+  "segmentation_id": "0NgDb0t1h7WtfOnapqT2b",
+  "segments": 9,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 9,
+   "ne": 9,
+   "mn": 9,
+   "hi": 9,
+   "zh": 9,
+   "en": 9
+  },
+  "english": [
+   {
+    "text_id": "gkuok3APEwp3CQoLamC5S",
+    "title": {
+     "en": "The Bodhisattva's Confession of Downfalls"
+    },
+    "edition_ids": [
+     "ilinuFytqNCN77aok14Iw"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 9
+   }
+  ]
+ },
+ {
+  "file_number": "25",
+  "text_id": "HfTEGGmFOf7N5AMd05vq4",
+  "title": {
+   "bo": "འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ།"
+  },
+  "critical_edition_id": "MRWJADM7XHzkWre7muf0q",
+  "segmentation_id": "bEhmZFN2M5os3cIjGn2hV",
+  "segments": 66,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 66,
+   "ne": 66,
+   "mn": 66,
+   "hi": 66,
+   "zh": 66,
+   "en": 66
+  },
+  "english": [
+   {
+    "text_id": "UAc5Z4FkE00SETCgY3EXF",
+    "title": {
+     "en": "The King of Aspiration Prayers: Samantabhadra's Aspiration to Good Actions"
+    },
+    "edition_ids": [
+     "rnepFs1T4AvX5PCQ0rcFK"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 66
+   }
+  ]
+ },
+ {
+  "file_number": "26",
+  "text_id": "SClA1JiIroXSx5MnwSsuz",
+  "title": {
+   "bo": "བྱམས་པའི་སྨོན་ལམ།"
+  },
+  "critical_edition_id": "nI0G0IFn7Dtot3x3JQIkT",
+  "segmentation_id": "iRvmvO5TqX4vrqrxwyrgK",
+  "segments": 27,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 27,
+   "ne": 27,
+   "mn": 27,
+   "hi": 27,
+   "zh": 27,
+   "en": 27
+  },
+  "english": [
+   {
+    "text_id": "x6FoB8DWtkReXETX2DNXo",
+    "title": {
+     "en": "The Noble Maitreya's King of Aspirations"
+    },
+    "edition_ids": [
+     "l2PsWWCjYm5BIwiuhCg91"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 27
+   }
+  ]
+ },
+ {
+  "file_number": "28",
+  "text_id": "17Ui1qnL3NJCnEowPZ2ZQ",
+  "title": {
+   "bo": "སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ།"
+  },
+  "critical_edition_id": "f7qs8kKZMFZ30ynqq7cif",
+  "segmentation_id": "S9EcFJ7nhnsj8oIVZeKZ2",
+  "segments": 56,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 56,
+   "ne": 56,
+   "mn": 56,
+   "hi": 56,
+   "zh": 56,
+   "en": 56
+  },
+  "english": [
+   {
+    "text_id": "1JV8GzsC9Q938KzIMd5ul",
+    "title": {
+     "en": "Aspiration Prayer from the Bodhicharyāvatāra"
+    },
+    "edition_ids": [
+     "9AcmJNU0rKeRKbBjSmDhf"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 56
+   }
+  ]
+ },
+ {
+  "file_number": "35",
+  "text_id": "bt0xXVpb3CcXI6cYqTr8n",
+  "title": {
+   "en": "The Heart of Wisdom",
+   "bo": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།"
+  },
+  "critical_edition_id": "V7DB0V8522WjIyoxpkjuP",
+  "segmentation_id": "0FMLKNeUew5RajpolI2az",
+  "segments": 32,
+  "toc": 1,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 7,
+  "translations": {
+   "en": 31,
+   "zh": 30
+  },
+  "english": [
+   {
+    "text_id": "nAeaBpPotJGaMqCyZxV0j",
+    "title": {
+     "en": "The Heart of the Blessed Mother, the Perfection of Wisdom"
+    },
+    "edition_ids": [
+     "WJddwrJM62SyOolKahzlE"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 32
+   },
+   {
+    "text_id": "JDKwwWvxUyLyZYHZfxT7k",
+    "title": {
+     "en": "The Sūtra of the Heart of Transcendent Wisdom"
+    },
+    "edition_ids": [
+     "HyBq1Dyy9QlXTPYE563Fi"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 31
+   }
+  ]
+ },
+ {
+  "file_number": "49",
+  "text_id": "JzdTksx02HFu7AJcrZoca",
+  "title": {
+   "bo": "བསྟན་འབར་མ་བཞུགས་སོ།"
+  },
+  "critical_edition_id": "D1SKehgiivid8Q9LJmqmU",
+  "segmentation_id": "Ie8f4filkjtnjrzUqUoiV",
+  "segments": 19,
+  "toc": 0,
+  "yigchungs": 0,
+  "durchens": 0,
+  "segment_tags": 0,
+  "alignment_contexts": 6,
+  "translations": {
+   "vi": 19,
+   "ne": 19,
+   "mn": 19,
+   "hi": 19,
+   "zh": 19,
+   "en": 19
+  },
+  "english": [
+   {
+    "text_id": "afgXrSYjYkDRdi0yyC7Am",
+    "title": {
+     "en": "Prayer for the Future of the Dharma"
+    },
+    "edition_ids": [
+     "ZgcOwjZIwWNcISe28NJkp"
+    ],
+    "aligned_to_critical": true,
+    "alignment_pairs": 19
+   }
+  ]
+ }
+]

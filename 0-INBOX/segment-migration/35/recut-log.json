@@ -1,0 +1,93 @@
+{
+ "steps": {
+  "delete alignment 2C5NmJoo3zcMJHSOqFRtI->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:44+05:30",
+   "result": null
+  },
+  "delete alignment IdK1G7Vdnbzw4V6YzFTpV->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:44+05:30",
+   "result": null
+  },
+  "delete alignment V7DB0V8522WjIyoxpkjuP->76bDGiJK4N1awzfSX4sbS": {
+   "at": "2026-10-31T13:32:44+05:30",
+   "result": null
+  },
+  "delete alignment V7DB0V8522WjIyoxpkjuP->HyBq1Dyy9QlXTPYE563Fi": {
+   "at": "2026-10-31T13:32:44+05:30",
+   "result": null
+  },
+  "delete alignment V7DB0V8522WjIyoxpkjuP->WJddwrJM62SyOolKahzlE": {
+   "at": "2026-10-31T13:32:45+05:30",
+   "result": null
+  },
+  "delete alignment vMhOG3Aj0aST8UPfUqOLT->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:45+05:30",
+   "result": null
+  },
+  "delete alignment xUsnIpw1eZlQbPUu4MpWt->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:45+05:30",
+   "result": null
+  },
+  "delete toc Yt4vqX6se0A3XwujIenuA": {
+   "at": "2026-10-31T13:32:46+05:30",
+   "result": null
+  },
+  "delete segmentation": {
+   "at": "2026-10-31T13:32:46+05:30",
+   "result": null
+  },
+  "replace content": {
+   "at": "2026-10-31T13:32:47+05:30",
+   "result": {
+    "chars": 4666
+   }
+  },
+  "post segmentation": {
+   "at": "2026-10-31T13:32:47+05:30",
+   "result": {
+    "id": "gkXfgM7rDQ66F4AFezarI"
+   }
+  },
+  "post toc 1": {
+   "at": "2026-10-31T13:32:48+05:30",
+   "result": {
+    "id": "s9JdQQOsSt6wVvLEcXZcE"
+   }
+  },
+  "post yigchungs": {
+   "at": "2026-10-31T13:32:48+05:30",
+   "result": {
+    "created": 1
+   }
+  },
+  "put alignment xUsnIpw1eZlQbPUu4MpWt->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:48+05:30",
+   "result": null
+  },
+  "put alignment IdK1G7Vdnbzw4V6YzFTpV->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:49+05:30",
+   "result": null
+  },
+  "put alignment vMhOG3Aj0aST8UPfUqOLT->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:49+05:30",
+   "result": null
+  },
+  "put alignment V7DB0V8522WjIyoxpkjuP->HyBq1Dyy9QlXTPYE563Fi": {
+   "at": "2026-10-31T13:32:49+05:30",
+   "result": null
+  },
+  "put alignment V7DB0V8522WjIyoxpkjuP->76bDGiJK4N1awzfSX4sbS": {
+   "at": "2026-10-31T13:32:50+05:30",
+   "result": null
+  },
+  "put alignment V7DB0V8522WjIyoxpkjuP->WJddwrJM62SyOolKahzlE": {
+   "at": "2026-10-31T13:32:50+05:30",
+   "result": null
+  },
+  "put alignment 2C5NmJoo3zcMJHSOqFRtI->V7DB0V8522WjIyoxpkjuP": {
+   "at": "2026-10-31T13:32:50+05:30",
+   "result": null
+  }
+ },
+ "finished": "2026-10-31T13:32:51+05:30"
+}

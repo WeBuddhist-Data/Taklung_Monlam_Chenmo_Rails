@@ -1,0 +1,37 @@
+{
+  "_about": "The entries these texts had in 0-INBOX/library-upload-reasons.json before their library critical edition was re-cut in place with our text (2026-10-30). Kept as the record of how our file differed from the library's earlier wording.",
+  "02": {
+    "verified": "2026-10-30: near-verbatim copy in the library (Tqh7WbzjdF9mxrIx9qGGT, edition BEviNp2GVbhwTAYVDoB1z), sim 0.96. Differences: our file opens with the homage line འཕགས་པ་འཇམ་དཔལ་གཞོན་ནུར་གྱུར་པ་ལ་ཕྱག་འཚལ་ལོ the library lacks, a handful of spelling variants (སེང་གེ/སེངྒེ, གི/གིས), and a different last line of the dedication."
+  },
+  "04": {
+    "reason": "Library has it (N4loXiCK144VPVHVSJaUG) but no verse-level segmentation.",
+    "verified": "2026-10-30: segmentation exists but is 4 paragraph-sized segments (our file: 73 blocks). Our file also has the Sanskrit title (^1-1–1-2) and 3 closing blocks (^1-71–1-73) the library lacks."
+  },
+  "06": {
+    "reason": "Our file has three extra verses at the end.",
+    "verified": "2026-10-30: true against the canonical Nāgārjuna version kIENaFHbq4vF6Q5inHMDq (our last 3 dedication verses are absent there). The closer library match nhXxS7zxf9rzbmIKyK1L2 (ཐབས་མཁས་ཐུགས་རྗེ་མ) already contains those 3 verses; it differs in ^1-18 and adds a one-line attribution to Jigten Sumgön."
+  },
+  "24": {
+    "reason": "Library has it (xwxtVIpGmMP8EySCorQLp) but no verse-level segmentation.",
+    "verified": "2026-10-30: segmentation exists but is 9 paragraph-sized segments (our file: 90 blocks). The library also repeats དེ་བཞིན་གཤེགས་པ before each of the 35 Buddha names, and lacks our closing confession ^1-87–1-90."
+  },
+  "25": {
+    "reason": "Library has it (HfTEGGmFOf7N5AMd05vq4); only a few spelling differences.",
+    "verified": "2026-10-30: confirmed — 41 small differences, 66 verse segments matching our 66 blocks. Our file additionally ends with the translators' colophon (^1-66)."
+  },
+  "26": {
+    "reason": "Library file has an extra paragraph; our file has three extra verses at the end.",
+    "verified": "2026-10-30: confirmed — library (SClA1JiIroXSx5MnwSsuz) opens with the Sanskrit title and a prose introduction (~108 syllables) we lack; our file ends with the translators' colophon (^1-24–1-25) and three dedication verses (^1-26–1-28) the library lacks."
+  },
+  "28": {
+    "reason": "Library has it (17Ui1qnL3NJCnEowPZ2ZQ); only a few spelling differences.",
+    "verified": "2026-10-30: confirmed as spelling/particle variants only — but ~100 of them across 1,778 syllables, plus a 7-syllable omission in ^1-41. 56 segments match our 56 blocks. Library adds the chapter colophon."
+  },
+  "35": {
+    "reason": "Our file has extra paragraphs and verses at the end.",
+    "verified": "2026-10-30: confirmed against bt0xXVpb3CcXI6cYqTr8n — our ^1-62–1-73 (recitation instruction, the repelling-obstacles prayer, closing verses) are absent from the library, as is our opening homage verse ^1-1."
+  },
+  "49": {
+    "verified": "2026-10-30: library text JzdTksx02HFu7AJcrZoca (edition D1SKehgiivid8Q9LJmqmU) is word-for-word the same until the closing verses, sim 0.91: where ours ends with Taklung lines (…སྟག་ལུང་པ་ཡི…, བཀྲ་ཤིས་ཞལ་དྲོ་མངྒ་ལཾ), the library has a dedication to Tsongkhapa's tradition (ཆོས་ཀྱི་རྒྱལ་པོ་ཙོང་ཁ་པའི་ཆོས་ཚུལ…) — another tradition's edition of the same prayer."
+  }
+}

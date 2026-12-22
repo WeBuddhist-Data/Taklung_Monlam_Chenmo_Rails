@@ -1,0 +1,75 @@
+{
+ "steps": {
+  "delete alignment f7qs8kKZMFZ30ynqq7cif->9AcmJNU0rKeRKbBjSmDhf": {
+   "at": "2026-10-30T22:40:48+05:30",
+   "result": null
+  },
+  "delete alignment f7qs8kKZMFZ30ynqq7cif->DbobuK42VBl1FmveY93Ot": {
+   "at": "2026-10-30T22:40:48+05:30",
+   "result": null
+  },
+  "delete alignment f7qs8kKZMFZ30ynqq7cif->JJSViNYKN6MNGA2ZQFiP8": {
+   "at": "2026-10-30T22:40:48+05:30",
+   "result": null
+  },
+  "delete alignment f7qs8kKZMFZ30ynqq7cif->ZKvAovhkur5znEYrauFoS": {
+   "at": "2026-10-30T22:40:48+05:30",
+   "result": null
+  },
+  "delete alignment f7qs8kKZMFZ30ynqq7cif->dnevr4yRB6AMp69I47nyK": {
+   "at": "2026-10-30T22:40:49+05:30",
+   "result": null
+  },
+  "delete alignment f7qs8kKZMFZ30ynqq7cif->oXlw6yxyOT55FLaajuQ7B": {
+   "at": "2026-10-30T22:40:49+05:30",
+   "result": null
+  },
+  "delete segmentation": {
+   "at": "2026-10-30T22:40:49+05:30",
+   "result": null
+  },
+  "replace content": {
+   "at": "2026-10-30T22:40:50+05:30",
+   "result": {
+    "chars": 7317
+   }
+  },
+  "post segmentation": {
+   "at": "2026-10-30T22:40:51+05:30",
+   "result": {
+    "id": "kECYruozErEholsVZ7LD0"
+   }
+  },
+  "post toc 1": {
+   "at": "2026-10-30T22:40:51+05:30",
+   "result": {
+    "id": "BNIxErlxaXVmZ3U2CYhZf"
+   }
+  },
+  "put alignment f7qs8kKZMFZ30ynqq7cif->9AcmJNU0rKeRKbBjSmDhf": {
+   "at": "2026-10-30T22:40:51+05:30",
+   "result": null
+  },
+  "put alignment f7qs8kKZMFZ30ynqq7cif->dnevr4yRB6AMp69I47nyK": {
+   "at": "2026-10-30T22:40:52+05:30",
+   "result": null
+  },
+  "put alignment f7qs8kKZMFZ30ynqq7cif->DbobuK42VBl1FmveY93Ot": {
+   "at": "2026-10-30T22:40:52+05:30",
+   "result": null
+  },
+  "put alignment f7qs8kKZMFZ30ynqq7cif->ZKvAovhkur5znEYrauFoS": {
+   "at": "2026-10-30T22:40:52+05:30",
+   "result": null
+  },
+  "put alignment f7qs8kKZMFZ30ynqq7cif->oXlw6yxyOT55FLaajuQ7B": {
+   "at": "2026-10-30T22:40:52+05:30",
+   "result": null
+  },
+  "put alignment f7qs8kKZMFZ30ynqq7cif->JJSViNYKN6MNGA2ZQFiP8": {
+   "at": "2026-10-30T22:40:53+05:30",
+   "result": null
+  }
+ },
+ "finished": "2026-10-30T22:40:53+05:30"
+}

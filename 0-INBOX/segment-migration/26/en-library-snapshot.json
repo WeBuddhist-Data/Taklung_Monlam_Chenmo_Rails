@@ -1,0 +1,833 @@
+{
+ "text": {
+  "bdrc": null,
+  "wiki": null,
+  "date": null,
+  "title": {
+   "en": "The Noble Maitreya's King of Aspirations"
+  },
+  "alt_titles": null,
+  "language": "en",
+  "commentary_of": null,
+  "translation_of": "SClA1JiIroXSx5MnwSsuz",
+  "category_id": "LCorCb2K98p3TICt3UCDm",
+  "license": "public",
+  "id": "x6FoB8DWtkReXETX2DNXo",
+  "contributions": [],
+  "commentaries": [],
+  "translations": [],
+  "editions": [
+   "l2PsWWCjYm5BIwiuhCg91"
+  ],
+  "tag_ids": [
+   "ZPcgMZgVJxAMQ7rpfW72a",
+   "FZ5STsdU0eLvo7Nb2CpvH"
+  ]
+ },
+ "snapshot_taken": "2026-10-30T22:58:16+05:30",
+ "host": "https://library-prod.webuddhist.com",
+ "edition": {
+  "bdrc": null,
+  "wiki": null,
+  "type": "critical",
+  "source": "https://dharmamitra.org",
+  "colophon": null,
+  "incipit_title": null,
+  "alt_incipit_titles": null,
+  "id": "l2PsWWCjYm5BIwiuhCg91",
+  "text_id": "x6FoB8DWtkReXETX2DNXo"
+ },
+ "content": "The Noble Maitreya's King of AspirationsHomage to all buddhas and bodhisattvas.Ānanda, in the past, when the bodhisattva mahāsattva Maitreya was practicing the conduct of a bodhisattva, three times each day and three times each night, he would adjust his upper robe over one shoulder, rest his right knee on the ground, join his palms, and, making all the buddhas manifest before him, offer this prayer:Homage to all the Buddhas.Homage to the sages who possess the divine eye,To the bodhisattvas,And to the śrāvakas as well.Turning one back from the lower realms,Perfectly showing the path to the higher realms,And leading to the state without aging or death,To this bodhicitta, I pay homage.Because I have fallen under the power of the mind,Whatever misdeeds I have committed,Having come into the presence of the Buddhas,I shall confess them all.Whatever merit has been generatedThrough the three aspects,May it be the seed of my omniscience,And may my enlightenment be inexhaustible.In the realms of the ten directions,Whatever offerings are made to the Buddhas,In which the Buddhas in their wisdom rejoice,In that, I also rejoice.I confess all my misdeeds,I rejoice in all merit,I prostrate to all the Buddhas,And may I attain the supreme primordial wisdom.Throughout the various quarters of the ten directions,To the bodhisattvas dwelling on the ten stages,I offer this exhortationTo attain supreme, enlightened Buddhahood.Having fully awakened into the most sacred enlightenment,And having subdued the Maras along with their hosts,For the sake of benefiting all living beings,May you turn the wheel of Dharma.Through the sound of the great drum of Dharma,May beings in suffering be liberated.Throughout inconceivable tens of millions of eons,May you remain and continue to teach the Dharma.Sunk in the mire of desire,Tightly bound by the cords of craving,I am fettered by every form of bondage;O Supreme among Humans, please look upon me.The Buddhas do not express contemptFor those whose minds have become defiled.Possessing a heart of love for all sentient beings,May they deliver them from the ocean of existence.To all the perfect Buddhas who currently abide,And all those who have passed away or are yet to come,I shall train by following in their footsteps,And may I practice the conduct of enlightenment.Having brought the six perfections to completion,May I bring the sentient beings of the six realms to the final goal.Having actualized the six superknowledges,May I attain unsurpassed enlightenment.Unborn and non-arising,Without intrinsic nature and without location,Without mental representation and without substance,May I realize the phenomena of emptiness.Just like the Buddha, the Great Sage,Without sentient beings, without life-force,Without individuals, without persons,May I realize the dharma of selflessness.Without dwelling upon any entityOf grasping at a self or grasping at \"mine,\"For the sake of benefiting all sentient beings,May I practice generosity without stinginess.Since entities do not exist as entities,May my resources be spontaneously accomplished.Through the total disintegration of all things,May I complete the perfection of generosity.With ethical discipline that is flawless,Endowed with discipline that is utterly pure,Through discipline free from arrogance,May I complete the perfection of ethical discipline.Like the elements of earth, water, fire,Or the element of wind, may I not dwell,And being without patience or anger,May I complete the perfection of patience.Through the diligence of initiated effort,Being stable, enthusiastic, and free from laziness,With a body and mind endowed with strength,May I complete the perfection of diligence.Through the illusion-like samādhi,The samādhi of heroic progress,And the vajra-like samādhi,May I complete the perfection of meditative concentration.Through the three doors of liberation,The equality of the three times,And the realization of the three types of higher knowledge,May I complete the perfection of wisdom.Through the praise of all the Buddhas,The blazing of light and majesty,And the diligence of a Bodhisattva,May my aspirations be fulfilled.Engaging in such practices,And possessing the renown of Maitreya,Having completed the six perfections,May I firmly abide upon the ten stages.Immediately upon passing away from this life,May I be born in Tuṣita with a joyful mind,And having swiftly delighted the Protector Maitreya,May I receive the prophecy of my enlightenment.",
+ "segmentation": {
+  "id": "IJVuAXYT7bSnjTlCj0e1f",
+  "edition_id": "l2PsWWCjYm5BIwiuhCg91",
+  "text_id": "x6FoB8DWtkReXETX2DNXo"
+ },
+ "segments": [
+  {
+   "id": "c2IHCxnPL1QLKqYTtaOGY",
+   "reference": "1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 0,
+     "end": 40
+    }
+   ],
+   "text": "The Noble Maitreya's King of Aspirations"
+  },
+  {
+   "id": "HWKIvb9x19465DIicFwVa",
+   "reference": "2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 40,
+     "end": 79
+    },
+    {
+     "start": 79,
+     "end": 403
+    }
+   ],
+   "text": "Homage to all buddhas and bodhisattvas.\nĀnanda, in the past, when the bodhisattva mahāsattva Maitreya was practicing the conduct of a bodhisattva, three times each day and three times each night, he would adjust his upper robe over one shoulder, rest his right knee on the ground, join his palms, and, making all the buddhas manifest before him, offer this prayer:"
+  },
+  {
+   "id": "BoiMHa9sYFhpX3StAi52s",
+   "reference": "3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 403,
+     "end": 429
+    },
+    {
+     "start": 429,
+     "end": 476
+    },
+    {
+     "start": 476,
+     "end": 496
+    },
+    {
+     "start": 496,
+     "end": 524
+    }
+   ],
+   "text": "Homage to all the Buddhas.\nHomage to the sages who possess the divine eye,\nTo the bodhisattvas,\nAnd to the śrāvakas as well."
+  },
+  {
+   "id": "HHXkdE5dntzBhYvzhg5fb",
+   "reference": "4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 524,
+     "end": 563
+    },
+    {
+     "start": 563,
+     "end": 611
+    },
+    {
+     "start": 611,
+     "end": 659
+    },
+    {
+     "start": 659,
+     "end": 692
+    }
+   ],
+   "text": "Turning one back from the lower realms,\nPerfectly showing the path to the higher realms,\nAnd leading to the state without aging or death,\nTo this bodhicitta, I pay homage."
+  },
+  {
+   "id": "uxW5cExEViTaPqcRfW2ue",
+   "reference": "5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 692,
+     "end": 742
+    },
+    {
+     "start": 742,
+     "end": 777
+    },
+    {
+     "start": 777,
+     "end": 822
+    },
+    {
+     "start": 822,
+     "end": 847
+    }
+   ],
+   "text": "Because I have fallen under the power of the mind,\nWhatever misdeeds I have committed,\nHaving come into the presence of the Buddhas,\nI shall confess them all."
+  },
+  {
+   "id": "1rnRmtrtz1KASKTCV76sc",
+   "reference": "6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 847,
+     "end": 880
+    },
+    {
+     "start": 880,
+     "end": 906
+    },
+    {
+     "start": 906,
+     "end": 943
+    },
+    {
+     "start": 943,
+     "end": 985
+    }
+   ],
+   "text": "Whatever merit has been generated\nThrough the three aspects,\nMay it be the seed of my omniscience,\nAnd may my enlightenment be inexhaustible."
+  },
+  {
+   "id": "ZD9VuDyq6HGLCvkLVAetc",
+   "reference": "7",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 985,
+     "end": 1021
+    },
+    {
+     "start": 1021,
+     "end": 1064
+    },
+    {
+     "start": 1064,
+     "end": 1109
+    },
+    {
+     "start": 1109,
+     "end": 1133
+    }
+   ],
+   "text": "In the realms of the ten directions,\nWhatever offerings are made to the Buddhas,\nIn which the Buddhas in their wisdom rejoice,\nIn that, I also rejoice."
+  },
+  {
+   "id": "Q5VFhdPUhoKBfcT6JvSsF",
+   "reference": "8",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1133,
+     "end": 1159
+    },
+    {
+     "start": 1159,
+     "end": 1182
+    },
+    {
+     "start": 1182,
+     "end": 1213
+    },
+    {
+     "start": 1213,
+     "end": 1260
+    }
+   ],
+   "text": "I confess all my misdeeds,\nI rejoice in all merit,\nI prostrate to all the Buddhas,\nAnd may I attain the supreme primordial wisdom."
+  },
+  {
+   "id": "F5XsyflRL37D6cx1kbXEk",
+   "reference": "9",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1260,
+     "end": 1314
+    },
+    {
+     "start": 1314,
+     "end": 1361
+    },
+    {
+     "start": 1361,
+     "end": 1385
+    },
+    {
+     "start": 1385,
+     "end": 1427
+    }
+   ],
+   "text": "Throughout the various quarters of the ten directions,\nTo the bodhisattvas dwelling on the ten stages,\nI offer this exhortation\nTo attain supreme, enlightened Buddhahood."
+  },
+  {
+   "id": "tdJdsaaGZ89otHVKNVM9E",
+   "reference": "10",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1427,
+     "end": 1484
+    },
+    {
+     "start": 1484,
+     "end": 1536
+    },
+    {
+     "start": 1536,
+     "end": 1581
+    },
+    {
+     "start": 1581,
+     "end": 1614
+    }
+   ],
+   "text": "Having fully awakened into the most sacred enlightenment,\nAnd having subdued the Maras along with their hosts,\nFor the sake of benefiting all living beings,\nMay you turn the wheel of Dharma."
+  },
+  {
+   "id": "w6h4HY62zcqZKwkPob1hM",
+   "reference": "11",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1614,
+     "end": 1660
+    },
+    {
+     "start": 1660,
+     "end": 1697
+    },
+    {
+     "start": 1697,
+     "end": 1747
+    },
+    {
+     "start": 1747,
+     "end": 1795
+    }
+   ],
+   "text": "Through the sound of the great drum of Dharma,\nMay beings in suffering be liberated.\nThroughout inconceivable tens of millions of eons,\nMay you remain and continue to teach the Dharma."
+  },
+  {
+   "id": "80DJZGmy3E2RzXEqsZdjn",
+   "reference": "12",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1795,
+     "end": 1822
+    },
+    {
+     "start": 1822,
+     "end": 1860
+    },
+    {
+     "start": 1860,
+     "end": 1899
+    },
+    {
+     "start": 1899,
+     "end": 1943
+    }
+   ],
+   "text": "Sunk in the mire of desire,\nTightly bound by the cords of craving,\nI am fettered by every form of bondage;\nO Supreme among Humans, please look upon me."
+  },
+  {
+   "id": "mSr9OZUUTZejt7nrmTrRK",
+   "reference": "13",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 1943,
+     "end": 1978
+    },
+    {
+     "start": 1978,
+     "end": 2020
+    },
+    {
+     "start": 2020,
+     "end": 2071
+    },
+    {
+     "start": 2071,
+     "end": 2121
+    }
+   ],
+   "text": "The Buddhas do not express contempt\nFor those whose minds have become defiled.\nPossessing a heart of love for all sentient beings,\nMay they deliver them from the ocean of existence."
+  },
+  {
+   "id": "kh8unIkB94roEht1y7hZH",
+   "reference": "14",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2121,
+     "end": 2168
+    },
+    {
+     "start": 2168,
+     "end": 2222
+    },
+    {
+     "start": 2222,
+     "end": 2268
+    },
+    {
+     "start": 2268,
+     "end": 2316
+    }
+   ],
+   "text": "To all the perfect Buddhas who currently abide,\nAnd all those who have passed away or are yet to come,\nI shall train by following in their footsteps,\nAnd may I practice the conduct of enlightenment."
+  },
+  {
+   "id": "J4186AQufS2C4WxQdpmtp",
+   "reference": "15",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2316,
+     "end": 2365
+    },
+    {
+     "start": 2365,
+     "end": 2433
+    },
+    {
+     "start": 2433,
+     "end": 2475
+    },
+    {
+     "start": 2475,
+     "end": 2514
+    }
+   ],
+   "text": "Having brought the six perfections to completion,\nMay I bring the sentient beings of the six realms to the final goal.\nHaving actualized the six superknowledges,\nMay I attain unsurpassed enlightenment."
+  },
+  {
+   "id": "8O3kCcelWr1pcylbPwxeM",
+   "reference": "16",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2514,
+     "end": 2537
+    },
+    {
+     "start": 2537,
+     "end": 2583
+    },
+    {
+     "start": 2583,
+     "end": 2635
+    },
+    {
+     "start": 2635,
+     "end": 2676
+    }
+   ],
+   "text": "Unborn and non-arising,\nWithout intrinsic nature and without location,\nWithout mental representation and without substance,\nMay I realize the phenomena of emptiness."
+  },
+  {
+   "id": "P2hdG0fvXCgfGyPingeib",
+   "reference": "17",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2676,
+     "end": 2713
+    },
+    {
+     "start": 2713,
+     "end": 2757
+    },
+    {
+     "start": 2757,
+     "end": 2794
+    },
+    {
+     "start": 2794,
+     "end": 2835
+    }
+   ],
+   "text": "Just like the Buddha, the Great Sage,\nWithout sentient beings, without life-force,\nWithout individuals, without persons,\nMay I realize the dharma of selflessness."
+  },
+  {
+   "id": "U4CDm77o5vhpqv1WcXn4u",
+   "reference": "18",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 2835,
+     "end": 2867
+    },
+    {
+     "start": 2867,
+     "end": 2911
+    },
+    {
+     "start": 2911,
+     "end": 2958
+    },
+    {
+     "start": 2958,
+     "end": 3003
+    }
+   ],
+   "text": "Without dwelling upon any entity\nOf grasping at a self or grasping at \"mine,\"\nFor the sake of benefiting all sentient beings,\nMay I practice generosity without stinginess."
+  },
+  {
+   "id": "wZmrwZChW2XoDIUVVsW7c",
+   "reference": "19",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3003,
+     "end": 3043
+    },
+    {
+     "start": 3043,
+     "end": 3090
+    },
+    {
+     "start": 3090,
+     "end": 3137
+    },
+    {
+     "start": 3137,
+     "end": 3181
+    }
+   ],
+   "text": "Since entities do not exist as entities,\nMay my resources be spontaneously accomplished.\nThrough the total disintegration of all things,\nMay I complete the perfection of generosity."
+  },
+  {
+   "id": "SahhXvCVeYtWbFfAs3omA",
+   "reference": "20",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3181,
+     "end": 3222
+    },
+    {
+     "start": 3222,
+     "end": 3267
+    },
+    {
+     "start": 3267,
+     "end": 3306
+    },
+    {
+     "start": 3306,
+     "end": 3358
+    }
+   ],
+   "text": "With ethical discipline that is flawless,\nEndowed with discipline that is utterly pure,\nThrough discipline free from arrogance,\nMay I complete the perfection of ethical discipline."
+  },
+  {
+   "id": "9yGn3lUi0BrfisqT8aGdU",
+   "reference": "21",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3358,
+     "end": 3398
+    },
+    {
+     "start": 3398,
+     "end": 3438
+    },
+    {
+     "start": 3438,
+     "end": 3474
+    },
+    {
+     "start": 3474,
+     "end": 3516
+    }
+   ],
+   "text": "Like the elements of earth, water, fire,\nOr the element of wind, may I not dwell,\nAnd being without patience or anger,\nMay I complete the perfection of patience."
+  },
+  {
+   "id": "CivGN3V4JMZ4IiNTcbUIk",
+   "reference": "22",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3516,
+     "end": 3558
+    },
+    {
+     "start": 3558,
+     "end": 3609
+    },
+    {
+     "start": 3609,
+     "end": 3652
+    },
+    {
+     "start": 3652,
+     "end": 3695
+    }
+   ],
+   "text": "Through the diligence of initiated effort,\nBeing stable, enthusiastic, and free from laziness,\nWith a body and mind endowed with strength,\nMay I complete the perfection of diligence."
+  },
+  {
+   "id": "QUQDYQry9ZsqZP4Xs9vNi",
+   "reference": "23",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3695,
+     "end": 3729
+    },
+    {
+     "start": 3729,
+     "end": 3760
+    },
+    {
+     "start": 3760,
+     "end": 3787
+    },
+    {
+     "start": 3787,
+     "end": 3845
+    }
+   ],
+   "text": "Through the illusion-like samādhi,\nThe samādhi of heroic progress,\nAnd the vajra-like samādhi,\nMay I complete the perfection of meditative concentration."
+  },
+  {
+   "id": "6pSxywdX86MpqW6HWeA4O",
+   "reference": "24",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 3845,
+     "end": 3883
+    },
+    {
+     "start": 3883,
+     "end": 3915
+    },
+    {
+     "start": 3915,
+     "end": 3974
+    },
+    {
+     "start": 3974,
+     "end": 4014
+    }
+   ],
+   "text": "Through the three doors of liberation,\nThe equality of the three times,\nAnd the realization of the three types of higher knowledge,\nMay I complete the perfection of wisdom."
+  },
+  {
+   "id": "zgwOToIM1MBwNrcxCmnHv",
+   "reference": "25",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 4014,
+     "end": 4052
+    },
+    {
+     "start": 4052,
+     "end": 4085
+    },
+    {
+     "start": 4085,
+     "end": 4120
+    },
+    {
+     "start": 4120,
+     "end": 4152
+    }
+   ],
+   "text": "Through the praise of all the Buddhas,\nThe blazing of light and majesty,\nAnd the diligence of a Bodhisattva,\nMay my aspirations be fulfilled."
+  },
+  {
+   "id": "1fhUXGxLYzAejCVBpLj8Y",
+   "reference": "26",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 4152,
+     "end": 4179
+    },
+    {
+     "start": 4179,
+     "end": 4217
+    },
+    {
+     "start": 4217,
+     "end": 4254
+    },
+    {
+     "start": 4254,
+     "end": 4293
+    }
+   ],
+   "text": "Engaging in such practices,\nAnd possessing the renown of Maitreya,\nHaving completed the six perfections,\nMay I firmly abide upon the ten stages."
+  },
+  {
+   "id": "BwCNg1Sjhlq1joIrHZgGy",
+   "reference": "27",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 4293,
+     "end": 4338
+    },
+    {
+     "start": 4338,
+     "end": 4381
+    },
+    {
+     "start": 4381,
+     "end": 4433
+    },
+    {
+     "start": 4433,
+     "end": 4480
+    }
+   ],
+   "text": "Immediately upon passing away from this life,\nMay I be born in Tuṣita with a joyful mind,\nAnd having swiftly delighted the Protector Maitreya,\nMay I receive the prophecy of my enlightenment."
+  }
+ ],
+ "table_of_contents": [],
+ "yigchungs": [],
+ "durchens": [],
+ "alignment_contexts": [
+  {
+   "aligned_edition_id": "nI0G0IFn7Dtot3x3JQIkT",
+   "aligned_text_id": "SClA1JiIroXSx5MnwSsuz",
+   "target_edition_id": "l2PsWWCjYm5BIwiuhCg91",
+   "target_text_id": "x6FoB8DWtkReXETX2DNXo",
+   "pairs": [
+    {
+     "source_segment_id": "qBJzXy4InjhfgVBPWxE4s",
+     "source_reference": "1-1",
+     "target_segment_id": "BoiMHa9sYFhpX3StAi52s",
+     "target_reference": "3"
+    },
+    {
+     "source_segment_id": "BTzk1H868KWO863dnjq7b",
+     "source_reference": "1-2",
+     "target_segment_id": "HHXkdE5dntzBhYvzhg5fb",
+     "target_reference": "4"
+    },
+    {
+     "source_segment_id": "AK8z56wfTuMTBILgF0asM",
+     "source_reference": "1-3",
+     "target_segment_id": "uxW5cExEViTaPqcRfW2ue",
+     "target_reference": "5"
+    },
+    {
+     "source_segment_id": "MUraaDIEbpbgWKYDHjFpk",
+     "source_reference": "1-4",
+     "target_segment_id": "1rnRmtrtz1KASKTCV76sc",
+     "target_reference": "6"
+    },
+    {
+     "source_segment_id": "knFMYkoMuyMvJGEIBdGpF",
+     "source_reference": "1-5",
+     "target_segment_id": "ZD9VuDyq6HGLCvkLVAetc",
+     "target_reference": "7"
+    },
+    {
+     "source_segment_id": "0WajWXRDvqL6CGl8nOz9b",
+     "source_reference": "1-6",
+     "target_segment_id": "Q5VFhdPUhoKBfcT6JvSsF",
+     "target_reference": "8"
+    },
+    {
+     "source_segment_id": "wyDv61N27UwPq9QTvV5Jt",
+     "source_reference": "1-7",
+     "target_segment_id": "F5XsyflRL37D6cx1kbXEk",
+     "target_reference": "9"
+    },
+    {
+     "source_segment_id": "xayE0XcY1S9UzvbI0y6Tm",
+     "source_reference": "1-8",
+     "target_segment_id": "tdJdsaaGZ89otHVKNVM9E",
+     "target_reference": "10"
+    },
+    {
+     "source_segment_id": "LaMKGkfkHvLygq2gXHRu3",
+     "source_reference": "1-9",
+     "target_segment_id": "w6h4HY62zcqZKwkPob1hM",
+     "target_reference": "11"
+    },
+    {
+     "source_segment_id": "y2HGMSTwT2mglg7BfJxXF",
+     "source_reference": "1-10",
+     "target_segment_id": "80DJZGmy3E2RzXEqsZdjn",
+     "target_reference": "12"
+    },
+    {
+     "source_segment_id": "CT260XjFiqB9KV0KkGJ0B",
+     "source_reference": "1-11",
+     "target_segment_id": "mSr9OZUUTZejt7nrmTrRK",
+     "target_reference": "13"
+    },
+    {
+     "source_segment_id": "8PbpRqGJ90lMvqcvZVI8q",
+     "source_reference": "1-12",
+     "target_segment_id": "kh8unIkB94roEht1y7hZH",
+     "target_reference": "14"
+    },
+    {
+     "source_segment_id": "wsjSBCZWIpPdFULGULoaj",
+     "source_reference": "1-13",
+     "target_segment_id": "J4186AQufS2C4WxQdpmtp",
+     "target_reference": "15"
+    },
+    {
+     "source_segment_id": "SFi1KSOQJCL95H0PLKMGH",
+     "source_reference": "1-14",
+     "target_segment_id": "8O3kCcelWr1pcylbPwxeM",
+     "target_reference": "16"
+    },
+    {
+     "source_segment_id": "kiuefdoMc6HQsRDlD7F3d",
+     "source_reference": "1-15",
+     "target_segment_id": "P2hdG0fvXCgfGyPingeib",
+     "target_reference": "17"
+    },
+    {
+     "source_segment_id": "ZzpoLcvnp2tiy1Vb6YlmG",
+     "source_reference": "1-16",
+     "target_segment_id": "U4CDm77o5vhpqv1WcXn4u",
+     "target_reference": "18"
+    },
+    {
+     "source_segment_id": "apr6TO2mv43GAHsbZXP8r",
+     "source_reference": "1-17",
+     "target_segment_id": "wZmrwZChW2XoDIUVVsW7c",
+     "target_reference": "19"
+    },
+    {
+     "source_segment_id": "qU2LIcnROyAnOgPy88jeU",
+     "source_reference": "1-18",
+     "target_segment_id": "SahhXvCVeYtWbFfAs3omA",
+     "target_reference": "20"
+    },
+    {
+     "source_segment_id": "SG1f1wlD5IWMWbXVim7k2",
+     "source_reference": "1-19",
+     "target_segment_id": "9yGn3lUi0BrfisqT8aGdU",
+     "target_reference": "21"
+    },
+    {
+     "source_segment_id": "zgEVYegbt2uiCnODgW7lY",
+     "source_reference": "1-20",
+     "target_segment_id": "CivGN3V4JMZ4IiNTcbUIk",
+     "target_reference": "22"
+    },
+    {
+     "source_segment_id": "B1Kd7TMFImjrwc91d2W44",
+     "source_reference": "1-21",
+     "target_segment_id": "QUQDYQry9ZsqZP4Xs9vNi",
+     "target_reference": "23"
+    },
+    {
+     "source_segment_id": "u7rzJN7TmkcWgRTRCSE5I",
+     "source_reference": "1-22",
+     "target_segment_id": "6pSxywdX86MpqW6HWeA4O",
+     "target_reference": "24"
+    },
+    {
+     "source_segment_id": "7jC4NEMnHl7AC39EmvoJC",
+     "source_reference": "1-23",
+     "target_segment_id": "zgwOToIM1MBwNrcxCmnHv",
+     "target_reference": "25"
+    },
+    {
+     "source_segment_id": "nLPZD5xVhmcWxbcffEcvs",
+     "source_reference": "1-24",
+     "target_segment_id": "1fhUXGxLYzAejCVBpLj8Y",
+     "target_reference": "26"
+    }
+   ]
+  }
+ ]
+}

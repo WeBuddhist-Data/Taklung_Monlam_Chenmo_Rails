@@ -1,0 +1,8 @@
+{
+  "_about": "Human decisions that lift ONE guard of translation-upload: 'the live root already has a translation in this language'. Keyed by the translation file's number prefix. `allow_language` is the language a further translation is allowed in; `decided` the date and who decided; `why` the evidence. Read by library_status.py (the row is queued instead of held back) and upload_translation.py (the language check is passed with a note). Every other guard — the same-title check, the queue, the live segment check, identity alignment — still applies. Add an entry only on a human's explicit decision in the conversation.",
+  "35": {
+    "allow_language": "en",
+    "decided": "2026-10-31, by the user in chat (\"then upload this as separate\")",
+    "why": "Our The Heart of Wisdom is a separate translation, not a copy: 10–11% of its 4-word phrases occur in the library's The Sūtra of the Heart of Transcendent Wisdom (JDKwwWvxUyLyZYHZfxT7k) or The Heart of the Blessed Mother, the Perfection of Wisdom (nAeaBpPotJGaMqCyZxV0j), and it is the only English translation covering the re-cut edition's homage verse ^1-1 and closing liturgy ^1-62–1-73."
+  }
+}

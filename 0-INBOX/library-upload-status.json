@@ -1,0 +1,3561 @@
+{
+  "generated": "2026-10-31T15:29:47",
+  "base": "https://library-prod.webuddhist.com",
+  "results": [
+    {
+      "file": "01. སྐྱབས་སེམས་དང་སྤྱན་འདྲེན་ས་གཞི་བྱིན་རླབས་སོགས་བཞུགས་སོ.md",
+      "num": "01",
+      "title": "སྐྱབས་སེམས་དང་སྤྱན་འདྲེན་ས་གཞི་བྱིན་རླབས་སོགས་བཞུགས་སོ",
+      "digest": "36535757112905f1",
+      "status": "UPLOADED",
+      "text": {
+        "id": "Ee5OL68wz7BUTuyEL8vtb",
+        "title": "སྐྱབས་སེམས་དང་སྤྱན་འདྲེན་ས་གཞི་བྱིན་རླབས་སོགས་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "iJURscCTTnYBHCX3LDURj",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "fmWRCo4Ksh9FbL6969tmu",
+            "segments": 37,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "oOTKu24BMD91SqTWDWqAA"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "02. ཡན་ལག་བདུན་པ.md",
+      "num": "02",
+      "title": "ཡན་ལག་བདུན་པ",
+      "digest": "0ee10f30c4482365",
+      "status": "UPLOADED",
+      "text": {
+        "id": "Tqh7WbzjdF9mxrIx9qGGT",
+        "title": "ཡན་ལག་བདུན་པ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "BEviNp2GVbhwTAYVDoB1z",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "x8epKMNvnyacuD6z0U8y7",
+            "segments": 13,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "8IyGpeCwWtXS21dUzuBh4"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/02/segment_map_02.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: vi 12/12, en 12/12, zh 12/12, mn 12/12, ne 12/12, hi 12/12). Their alignment needs proper fixing: our segments without an old partner (1-1) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "03. སྟག་ལུང་པའི་ཆོས་སྤྱོད་བཅོ་ལྔ་བཞུགས་སོ.md",
+      "num": "03",
+      "title": "སྟག་ལུང་པའི་ཆོས་སྤྱོད་བཅོ་ལྔ་བཞུགས་སོ",
+      "digest": "19dcd1458a91f571",
+      "status": "UPLOADED",
+      "text": {
+        "id": "dLGTNcQM0A9kPqOVCxZTD",
+        "title": "སྟག་ལུང་པའི་ཆོས་སྤྱོད་བཅོ་ལྔ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "s8PXHaCSE4KOqGm87954n",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "Vm8OwEP2mvzDFhN2uXCmp",
+            "segments": 170,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "I4P1x0E1V7VgyAcQZTHHx"
+            ],
+            "durchens": 0,
+            "yigchungs": 14
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "04. དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ.md",
+      "num": "04",
+      "title": "དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ",
+      "digest": "f6fca077a7bb22a1",
+      "status": "UPLOADED",
+      "text": {
+        "id": "N4loXiCK144VPVHVSJaUG",
+        "title": "འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་གྱི་མདོ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "xdOKmSRBcOgrEBDPaVBRk",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "et7NsBKGO0kdwbdd8M7MI",
+            "segments": 73,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "1TO6QnV9z1sIR26lFzx2j"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/04/segment_map_04.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: zh 1/4, ne 1/4, hi 1/4, en 1/4, vi 1/4, mn 1/4). Their alignment needs proper fixing: our segments without an old partner (1-1, 1-2, 1-4, 1-5, 1-6, 1-7, 1-8, 1-9, 1-10, 1-11, 1-12, 1-13, 1-14, 1-15, 1-16, 1-17, 1-18, 1-19, 1-20, 1-21, 1-22, 1-23, 1-24, 1-25, 1-26, 1-27, 1-28, 1-29, 1-30, 1-31, 1-32, 1-33, 1-34, 1-35, 1-36, 1-37, 1-38, 1-39, 1-40, 1-41, 1-42, 1-43, 1-44, 1-45, 1-46, 1-47, 1-48, 1-49, 1-50, 1-51, 1-52, 1-53, 1-54, 1-55, 1-56, 1-57, 1-58, 1-59, 1-60, 1-61, 1-62, 1-63, 1-64, 1-65, 1-66, 1-67, 1-68, 1-69, 1-70, 1-71, 1-72, 1-73) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "05. རྒྱུན་ཆགས་གསུམ་པ.md",
+      "num": "05",
+      "title": "རྒྱུན་ཆགས་གསུམ་པ",
+      "digest": "188b67b4136df6fb",
+      "status": "UPLOADED",
+      "text": {
+        "id": "dByTGcXap28C7iOS7nBxM",
+        "title": "རྒྱུན་ཆགས་གསུམ་པ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "iR07pJHLCWerxrf6rWfn9",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "XaEnz5rAh3sMxDHbm5Ush",
+            "segments": 15,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "YHWn0Qd3S6ph0RkrPiMsQ"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "06. བཅོམ་ལྡན་འདས་ཐུབ་པའི་དབང་པོའི་མཛད་པ་བཅུ་གཉིས་ལ་མངོན་པར་བསྟོད་པ་བཞུགས་སོ.md",
+      "num": "06",
+      "title": "བཅོམ་ལྡན་འདས་ཐུབ་པའི་དབང་པོའི་མཛད་པ་བཅུ་གཉིས་ལ་མངོན་པར་བསྟོད་པ་བཞུགས་སོ",
+      "digest": "d42a24845d93dbb3",
+      "status": "UPLOADED",
+      "text": {
+        "id": "nhXxS7zxf9rzbmIKyK1L2",
+        "title": "ཐབས་མཁས་ཐུགས་རྗེ་མ་བཞུགས་སོ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "RU2DH2HFFdyWufgnplS1e",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "5WYcuk53BBNhsX5xT3nuj",
+            "segments": 18,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "3cMoYeNtQD6yjCMF5LYT1"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/06/segment_map_06.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: zh 18/19, mn 18/19, ne 18/19, hi 18/19, vi 18/19, en 18/19). Their alignment needs proper fixing: our segments without an old partner (none) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "07. ཐུབ་བསྟོད.md",
+      "num": "07",
+      "title": "ཐུབ་བསྟོད",
+      "digest": "d84bb65e81a81022",
+      "status": "UPLOADED",
+      "text": {
+        "id": "DPqfnJ1KaBxDTSkVoyyVI",
+        "title": "ཐུབ་བསྟོད",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "Kqcaxj40woPsUbKOwELgb",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "UW8uXIqas6SIonhLI52UI",
+            "segments": 20,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "CeeUbyC3HlPyj41str5Ro"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "08. ཐུབ་པའི་དབང་པོ་སློབ་མར་བཅས་པ་ལ་བསྔགས་པ་བཏང་སྙོམས་ཆེན་པོ་ལས་འགྲོ་བའི་དོན་དུ་སད་པར་བྱེད་པའི་རྔ་གསང་ཞེས་བྱ་བ་བཞུག ….md",
+      "num": "08",
+      "title": "ཐུབ་པའི་དབང་པོ་སློབ་མར་བཅས་པ་ལ་བསྔགས་པ་བཏང་སྙོམས་ཆེན་པོ་ལས་འགྲོ་བའི་དོན་དུ་སད་པར་བྱེད་པའི་རྔ་གསང་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "de48cac89534d8fd",
+      "status": "UPLOADED",
+      "text": {
+        "id": "b7sGy7MoC3Xp3Fj5OQNt5",
+        "title": "ཐུབ་པའི་དབང་པོ་སློབ་མར་བཅས་པ་ལ་བསྔགས་པ་བཏང་སྙོམས་ཆེན་པོ་ལས་འགྲོ་བའི་དོན་དུ་སད་པར་བྱེད་པའི་རྔ་གསང་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "sIiwiwXAmZ4wUI4ZgivRW",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "6RleevkEx4DlQHmOQ1kZL",
+            "segments": 27,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "Zp0pmJhenir12hwjR4KWb"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "09. ཇ་མཆོད་འཆི་མེད་བདུད་རྩི.md",
+      "num": "09",
+      "title": "ཇ་མཆོད་འཆི་མེད་བདུད་རྩི",
+      "digest": "4274261e547f399a",
+      "status": "UPLOADED",
+      "text": {
+        "id": "2Hz1mmfJ0ujzU8lBLgGOd",
+        "title": "ཇ་མཆོད་འཆི་མེད་བདུད་རྩི",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "AMC8U39WVwRCJPiuPXSyH",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "S4SP8d0d3497YdS4HhQTj",
+            "segments": 8,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "cgMdZfWpSnBDi2SqV97NX"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "10. བླ་བརྒྱུད་གསོལ་འདེབས.md",
+      "num": "10",
+      "title": "བླ་བརྒྱུད་གསོལ་འདེབས",
+      "digest": "e333428c17c91a56",
+      "status": "UPLOADED",
+      "text": {
+        "id": "tJWpqs7aEFapeYdFaN6XP",
+        "title": "བླ་བརྒྱུད་གསོལ་འདེབས",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "Z9AXd2uvZDeLCWQGX3LQp",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "oj5cz0sMyVPCgWEPFcL7I",
+            "segments": 50,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "PjSXEwLmC5sVKpEdkIcV8"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "11. བཀའ་བརྒྱུད་ལ་གསོལ་བ་འདེབས་པ་མ་ཎི་ཀའི་དོ་ཤལ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "11",
+      "title": "བཀའ་བརྒྱུད་ལ་གསོལ་བ་འདེབས་པ་མ་ཎི་ཀའི་དོ་ཤལ་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "87e933af4af64b31",
+      "status": "UPLOADED",
+      "text": {
+        "id": "85vxyjP08AOeEbmqPqnTl",
+        "title": "བཀའ་བརྒྱུད་ལ་གསོལ་བ་འདེབས་པ་མ་ཎི་ཀའི་དོ་ཤལ་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "JeSYMHLcdQi1O5rohhB3Q",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "V8Vr19WPKgRsgr1eLTWOv",
+            "segments": 14,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "noiSUCykmx00fPyAZnkhQ"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "12. ཤེས་བྱའི་མཁའ་མཁྱེན.md",
+      "num": "12",
+      "title": "ཤེས་བྱའི་མཁའ་མཁྱེན",
+      "digest": "08c84123c46d846c",
+      "status": "UPLOADED",
+      "text": {
+        "id": "s3sOcMVKsgPaDESutjv0y",
+        "title": "ཤེས་བྱའི་མཁའ་མཁྱེན",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "4MjK3FwocD9iSgDhlNY61",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "4zpzla05lHrh14WE7py4F",
+            "segments": 39,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "R12PJWc3bE5ha3DiPmoCn"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "13. འགྲོ་མགོན་ཕག་མོ་གྲུ་པའི་རྣམ་ཐར་གསོལ་འདེབས་བྱིན་རླབས་བདུད་རྩིའི་སྦྲང་ཆར་བཞུགས་སོ.md",
+      "num": "13",
+      "title": "འགྲོ་མགོན་ཕག་མོ་གྲུ་པའི་རྣམ་ཐར་གསོལ་འདེབས་བྱིན་རླབས་བདུད་རྩིའི་སྦྲང་ཆར་བཞུགས་སོ",
+      "digest": "ae369aca9738424c",
+      "status": "UPLOADED",
+      "text": {
+        "id": "ofgaijZXzGsG2extUakpj",
+        "title": "འགྲོ་མགོན་ཕག་མོ་གྲུ་པའི་རྣམ་ཐར་གསོལ་འདེབས་བྱིན་རླབས་བདུད་རྩིའི་སྦྲང་ཆར་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "OL025Rbmy0mKQzwllM2wv",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "EIdI7UcEEeOvlAiOS0KVG",
+            "segments": 23,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "7Og9Yuj0IEm4A4zVDbwSp"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "14. དཔལ་སྟག་ལུང་ཐང་པ་ཆེན་པོའི་རྣམ་ཐར་བསྟོད་པ་ཟོལ་མེད་དད་པའི་རྔ་ཆེན་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "14",
+      "title": "དཔལ་སྟག་ལུང་ཐང་པ་ཆེན་པོའི་རྣམ་ཐར་བསྟོད་པ་ཟོལ་མེད་དད་པའི་རྔ་ཆེན་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "bb3eee6abf691659",
+      "status": "UPLOADED",
+      "text": {
+        "id": "eYde3QOFkkp93JQAQUjqe",
+        "title": "དཔལ་སྟག་ལུང་ཐང་པ་ཆེན་པོའི་རྣམ་ཐར་བསྟོད་པ་ཟོལ་མེད་དད་པའི་རྔ་ཆེན་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "gg12pVD1KSGUKieb6GIpP",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "wguxGPu75EB4fQP0JY0lk",
+            "segments": 64,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "aaTiCZisGPGLeEKDMU90k"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "15. ཐང་པའི་སྐྱེ་རབས་བསྡུས་པ.md",
+      "num": "15",
+      "title": "ཐང་པའི་སྐྱེ་རབས་བསྡུས་པ",
+      "digest": "4691a1f5dcf11372",
+      "status": "UPLOADED",
+      "text": {
+        "id": "r7VUV6SXBmTSsugRCKXei",
+        "title": "ཐང་པའི་སྐྱེ་རབས་བསྡུས་པ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "6KKpEmA1NEJ1Fy7lWbnP6",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "LhtFC8xfgyF6fuBY08dMV",
+            "segments": 4,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "Q013SC04YaE60wb1w1WXT"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "16. སྟག་ལུང་ཐང་པ་རིན་པོ་ཆེའི་སྐྱེས་རབས་བསྟོད་པ.md",
+      "num": "16",
+      "title": "སྟག་ལུང་ཐང་པ་རིན་པོ་ཆེའི་སྐྱེས་རབས་བསྟོད་པ",
+      "digest": "ac8de9c547dbd612",
+      "status": "UPLOADED",
+      "text": {
+        "id": "alBsTikMDxVc3ddJoZ3k2",
+        "title": "སྟག་ལུང་ཐང་པ་རིན་པོ་ཆེའི་སྐྱེས་རབས་བསྟོད་པ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "jTLpqq0YLy0UMok0R7fIe",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "hCFR5OwqNbPqQ2Wrp0BG8",
+            "segments": 12,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "r3p386uFu28sm1silKe22"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "17. རྗེ་བཙུན་མཆོག་གི་སྤྲུལ་པའི་སྐུ་སངས་རྒྱས་དབོན་གྲགས་པ་དཔལ་འོད་ཟེར་བཟང་པོའི་རྣམ་ཐར་གསོལ་འདེབས.md",
+      "num": "17",
+      "title": "རྗེ་བཙུན་མཆོག་གི་སྤྲུལ་པའི་སྐུ་སངས་རྒྱས་དབོན་གྲགས་པ་དཔལ་འོད་ཟེར་བཟང་པོའི་རྣམ་ཐར་གསོལ་འདེབས",
+      "digest": "0dd6e15fed347730",
+      "status": "UPLOADED",
+      "text": {
+        "id": "p7rnKes0T4cVMC3zcxi2p",
+        "title": "རྗེ་བཙུན་མཆོག་གི་སྤྲུལ་པའི་སྐུ་སངས་རྒྱས་དབོན་གྲགས་པ་དཔལ་འོད་ཟེར་བཟང་པོའི་རྣམ་ཐར་གསོལ་འདེབས",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "9xY8aumM1AFyKp8EgljdF",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "pGRT8Afv3UaHrQtiUXGal",
+            "segments": 43,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "J8nEKaCfHtwKyjvJLeeg7"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "18. ཐུབ་དབང་གནས་བརྟན་བཅུ་དྲུག་གི་མཆོད་སྤྲིན་སྲིད་ཞིའི་ཕུན་ཚོགས་རྣམ་པར་འཕེལ་བ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "18",
+      "title": "ཐུབ་དབང་གནས་བརྟན་བཅུ་དྲུག་གི་མཆོད་སྤྲིན་སྲིད་ཞིའི་ཕུན་ཚོགས་རྣམ་པར་འཕེལ་བ་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "9e564d7b965660c9",
+      "status": "UPLOADED",
+      "text": {
+        "id": "gBQSwHKwGbpewvI6IcQDz",
+        "title": "ཐུབ་དབང་གནས་བརྟན་བཅུ་དྲུག་གི་མཆོད་སྤྲིན་སྲིད་ཞིའི་ཕུན་ཚོགས་རྣམ་པར་འཕེལ་བ་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "QaFS3httAZ4GlhelYJcl8",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "0jkEiYvyvtskAEpwQDg3I",
+            "segments": 522,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "xm47O8a2EFeZh0one2mmm"
+            ],
+            "durchens": 0,
+            "yigchungs": 50
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "19. རྗེ་བཙུན་མར་མི་དྭགས་གསུམ་ལ་གསོལ་བ་འདེབས་པ་ཐུགས་དམ་གནད་བསྐུལ་བཞུགས་སོ.md",
+      "num": "19",
+      "title": "རྗེ་བཙུན་མར་མི་དྭགས་གསུམ་ལ་གསོལ་བ་འདེབས་པ་ཐུགས་དམ་གནད་བསྐུལ་བཞུགས་སོ",
+      "digest": "a100ffc5a3bea27c",
+      "status": "UPLOADED",
+      "text": {
+        "id": "u35JrGDUdfgq4BaW7Ph2l",
+        "title": "རྗེ་བཙུན་མར་མི་དྭགས་གསུམ་ལ་གསོལ་བ་འདེབས་པ་ཐུགས་དམ་གནད་བསྐུལ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "VYhGQY44tZQUfa0mfVHr8",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "RA065CkUSSjTZzqsM2BSb",
+            "segments": 43,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "plBWyYENo9tOrC6JaG3mk"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "20. སྒྲུབ་བརྒྱུད་བསྟན་པའི་གཙོ་བོ་མར་མི་དྭགས་གསུམ་གྱི་བླ་མའི་རྣལ་འབྱོར་དངོས་གྲུབ་མྱུར་སྩོལ་བཞུགས་སོ.md",
+      "num": "20",
+      "title": "སྒྲུབ་བརྒྱུད་བསྟན་པའི་གཙོ་བོ་མར་མི་དྭགས་གསུམ་གྱི་བླ་མའི་རྣལ་འབྱོར་དངོས་གྲུབ་མྱུར་སྩོལ་བཞུགས་སོ",
+      "digest": "a3c0348d717b4c21",
+      "status": "UPLOADED",
+      "text": {
+        "id": "LNLoMDoybCCiirm60Ky6f",
+        "title": "སྒྲུབ་བརྒྱུད་བསྟན་པའི་གཙོ་བོ་མར་མི་དྭགས་གསུམ་གྱི་བླ་མའི་རྣལ་འབྱོར་དངོས་གྲུབ་མྱུར་སྩོལ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "gqt5HBWfUDHwRYAi2lUQJ",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "FF7Mn1t2XSih5aJTpySGA",
+            "segments": 34,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "rPuXyrmFrfs2WvEmacO2y"
+            ],
+            "durchens": 0,
+            "yigchungs": 10
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "21. མི་འཁྲུགས་མགོན་པོ་སྟག་ལུང་པ་ལ་བསྟེན་པའི་བླ་མའི་རྣལ་འབྱོར་ཟུང་འཇུག་མྱུར་ལམ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "21",
+      "title": "མི་འཁྲུགས་མགོན་པོ་སྟག་ལུང་པ་ལ་བསྟེན་པའི་བླ་མའི་རྣལ་འབྱོར་ཟུང་འཇུག་མྱུར་ལམ་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "74b2a5f05b0c5329",
+      "status": "UPLOADED",
+      "text": {
+        "id": "hWzy3tu83JvjkdwS4tYrZ",
+        "title": "མི་འཁྲུགས་མགོན་པོ་སྟག་ལུང་པ་ལ་བསྟེན་པའི་བླ་མའི་རྣལ་འབྱོར་ཟུང་འཇུག་མྱུར་ལམ་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "JtYbMCOZJAKJPxK1hufV1",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "tlIPJeui9WLS5yKBPvfsu",
+            "segments": 52,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "hSxkhZ9AJMJyrDHzycU3x"
+            ],
+            "durchens": 0,
+            "yigchungs": 5
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "22. མི་སྐྱོད་མཐིང་ཁ་དོན་དམ་རྟག་པའི་རྡོ་རྗེའི་བླ་སྒྲུབ་རྒྱུན་གྱི་ཉམས་ལེན་སྡུག་བསྔལ་མུན་སེལ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "22",
+      "title": "མི་སྐྱོད་མཐིང་ཁ་དོན་དམ་རྟག་པའི་རྡོ་རྗེའི་བླ་སྒྲུབ་རྒྱུན་གྱི་ཉམས་ལེན་སྡུག་བསྔལ་མུན་སེལ་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "1fbf85765f657abc",
+      "status": "UPLOADED",
+      "text": {
+        "id": "Tl4DQwmKwJhRm6XQ9yGgF",
+        "title": "མི་སྐྱོད་མཐིང་ཁ་དོན་དམ་རྟག་པའི་རྡོ་རྗེའི་བླ་སྒྲུབ་རྒྱུན་གྱི་ཉམས་ལེན་སྡུག་བསྔལ་མུན་སེལ་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "MMxOiINcd8N6SDAXsOev7",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "G7cmRO9bPJO9fw5MjOyKK",
+            "segments": 51,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "WMVzypTIBKkR2UWxD1sZA"
+            ],
+            "durchens": 0,
+            "yigchungs": 16
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "23. གཏོར་བསྔོས་དངོས་གྲུབ་ཀུན་འབྱུང་བཞུགས་སོ.md",
+      "num": "23",
+      "title": "གཏོར་བསྔོས་དངོས་གྲུབ་ཀུན་འབྱུང་བཞུགས་སོ",
+      "digest": "f6e88f1640cfb53c",
+      "status": "UPLOADED",
+      "text": {
+        "id": "D7bkKQVP1g02lYPK0IZy9",
+        "title": "གཏོར་བསྔོས་དངོས་གྲུབ་ཀུན་འབྱུང་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "QKKCzSsBsUoo50KzTl5vt",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "lbpAKJokPQo8cWxgOVLpB",
+            "segments": 78,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "4vak8Lk18Lsa3PKelHHis"
+            ],
+            "durchens": 0,
+            "yigchungs": 11
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "24. བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ་བཞུགས་སོ.md",
+      "num": "24",
+      "title": "བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ་བཞུགས་སོ",
+      "digest": "bdeaa42a215dfe05",
+      "status": "UPLOADED",
+      "text": {
+        "id": "xwxtVIpGmMP8EySCorQLp",
+        "title": "བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "exSrreS5O6MSHU0694Ykv",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "UCFXUZ983SYrTpw4d9P1Y",
+            "segments": 90,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "6BGYF8DuG1IrxRJwSSIGC"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/24/segment_map_24.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: mn 3/9, hi 3/9, zh 3/9, en 3/9, ne 3/9, vi 3/9). Their alignment needs proper fixing: our segments without an old partner (1-2, 1-3, 1-4, 1-5, 1-6, 1-7, 1-8, 1-9, 1-10, 1-11, 1-12, 1-13, 1-14, 1-15, 1-16, 1-17, 1-18, 1-19, 1-20, 1-21, 1-22, 1-23, 1-24, 1-25, 1-26, 1-27, 1-28, 1-29, 1-30, 1-31, 1-32, 1-33, 1-34, 1-35, 1-36, 1-37, 1-38, 1-39, 1-40, 1-41, 1-42, 1-43, 1-44, 1-45, 1-46, 1-47, 1-48, 1-49, 1-50, 1-51, 1-52, 1-53, 1-54, 1-55, 1-56, 1-57, 1-58, 1-59, 1-60, 1-61, 1-62, 1-63, 1-64, 1-65, 1-66, 1-67, 1-68, 1-69, 1-70, 1-71, 1-72, 1-73, 1-74, 1-75, 1-76, 1-78, 1-79, 1-80, 1-81, 1-82, 1-83, 1-84, 1-85, 1-87, 1-88, 1-89, 1-90) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "25. འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ་བཞུགས་སོ.md",
+      "num": "25",
+      "title": "འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ་བཞུགས་སོ",
+      "digest": "85843c15ff3a60de",
+      "status": "UPLOADED",
+      "text": {
+        "id": "HfTEGGmFOf7N5AMd05vq4",
+        "title": "འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "MRWJADM7XHzkWre7muf0q",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "YgwcOd3m59BVukIk1RGlO",
+            "segments": 66,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "V4MUxVTM2mgMXYP2omcl9"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/25/segment_map_25.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: mn 64/66, hi 64/66, vi 64/66, en 64/66, ne 64/66, zh 64/66). Their alignment needs proper fixing: our segments without an old partner (1-1, 1-66) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "26. དཀོན་མཆོག་བརྩེགས་པ་ལེའུ་ཞེ་གཅིག་པ་བྱམས་པས་ཞུས་པ་ལས་བྱུང་བའི་བྱམས་པའི་སྨོན་ལམ་ནི.md",
+      "num": "26",
+      "title": "དཀོན་མཆོག་བརྩེགས་པ་ལེའུ་ཞེ་གཅིག་པ་བྱམས་པས་ཞུས་པ་ལས་བྱུང་བའི་བྱམས་པའི་སྨོན་ལམ་ནི",
+      "digest": "28f9aa050592e611",
+      "status": "UPLOADED",
+      "text": {
+        "id": "SClA1JiIroXSx5MnwSsuz",
+        "title": "བྱམས་པའི་སྨོན་ལམ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "nI0G0IFn7Dtot3x3JQIkT",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "bvmlnNyKDm7iy2wGsWAWs",
+            "segments": 28,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "LxglSF81YgT85LSRAhayk"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/26/segment_map_26.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: ne 24/27, vi 24/27, hi 24/27, zh 24/27, en 24/27, mn 24/27). Their alignment needs proper fixing: our segments without an old partner (1-25, 1-26, 1-27, 1-28) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "27. སློབ་དཔོན་ཀླུ་སྒྲུབ་ཀྱིས་མཛད་པའི་བདེ་སྨོན་བཞུགས་སོ.md",
+      "num": "27",
+      "title": "སློབ་དཔོན་ཀླུ་སྒྲུབ་ཀྱིས་མཛད་པའི་བདེ་སྨོན་བཞུགས་སོ",
+      "digest": "ca57cd08b8a8492a",
+      "status": "UPLOADED",
+      "text": {
+        "id": "h2uHKsJ0ivvTbf6IPDt4I",
+        "title": "སློབ་དཔོན་ཀླུ་སྒྲུབ་ཀྱིས་མཛད་པའི་བདེ་སྨོན་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "VFmEl9NLro0jPTY8Ig2z7",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "loVaSFUJoCzE8vf2T3nCm",
+            "segments": 38,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "DMR4Vhkto3DrKDFvFUm1x"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "28. བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་ལས་བྱུང་བའི་བསྔོ་བའི་ལེའུ་བཞུགས་སོ.md",
+      "num": "28",
+      "title": "བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་ལས་བྱུང་བའི་བསྔོ་བའི་ལེའུ་བཞུགས་སོ",
+      "digest": "591907428e35d188",
+      "status": "UPLOADED",
+      "text": {
+        "id": "17Ui1qnL3NJCnEowPZ2ZQ",
+        "title": "སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "f7qs8kKZMFZ30ynqq7cif",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "kECYruozErEholsVZ7LD0",
+            "segments": 56,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "BNIxErlxaXVmZ3U2CYhZf"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/28/segment_map_28.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: en 54/56, ne 54/56, mn 54/56, hi 54/56, zh 54/56, vi 54/56). Their alignment needs proper fixing: our segments without an old partner (1-42, 1-50) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "29. རྡུལ་བྲལ་ཞིང་སྨོན་སྭ་སྟི་ཕྱི་རོལ་བཞུགས་སོ.md",
+      "num": "29",
+      "title": "རྡུལ་བྲལ་ཞིང་སྨོན་སྭ་སྟི་ཕྱི་རོལ་བཞུགས་སོ",
+      "digest": "e3a7e6e5d20925a2",
+      "status": "UPLOADED",
+      "text": {
+        "id": "xcg6jFKlptRuSVvuWjQPT",
+        "title": "རྡུལ་བྲལ་ཞིང་སྨོན་སྭ་སྟི་ཕྱི་རོལ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "VVIlusRgnXlyfUBmEXQEc",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "r0gU9qmOTKogm2pcMFqDU",
+            "segments": 35,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "2fW3EsXs1eydvj3wxtPj8"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "30. མི་འཁྲུགས་པའི་སྨོན་ལམ.md",
+      "num": "30",
+      "title": "མི་འཁྲུགས་པའི་སྨོན་ལམ",
+      "digest": "f3315edddfe7054e",
+      "status": "UPLOADED",
+      "text": {
+        "id": "ZS4GaHSobDNIsCaRCZkb0",
+        "title": "མི་འཁྲུགས་པའི་སྨོན་ལམ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "JbtM4AMKSHvO3vPw0dMXp",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "9iESDG2q9hwzrn1TA82mP",
+            "segments": 19,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "b2DwWA7OhksaPMmevfkdk"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "31. བདེ་མཆོག་སྨོན་ལམ་བཞུགས་སོ.md",
+      "num": "31",
+      "title": "བདེ་མཆོག་སྨོན་ལམ་བཞུགས་སོ",
+      "digest": "af32683ffe51bf0e",
+      "status": "UPLOADED",
+      "text": {
+        "id": "PrO8otAZBIjOG7tJV8Mlq",
+        "title": "བདེ་མཆོག་སྨོན་ལམ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "oh84MYB0Bel2UYLoXDcEz",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "UHVMxYkOhV30ukjStCgyn",
+            "segments": 52,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "X9kak48mL418XARcInZzX"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "32. ལམ་རིམ་སྨོན་ལམ.md",
+      "num": "32",
+      "title": "སྟག་ལུང་པའི་ལམ་རིམ་སྨོན་ལམ",
+      "digest": "771c07057b747474",
+      "status": "UPLOADED",
+      "text": {
+        "id": "AkTP9bB5wI9MH5MD915m5",
+        "title": "སྟག་ལུང་པའི་ལམ་རིམ་སྨོན་ལམ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "27ZH6MxbOG583ZNarse2O",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "WKHBlTJdnGTcSa2WiBXJN",
+            "segments": 42,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "A4GlEzYr32i15530qTMXb"
+            ],
+            "durchens": 0,
+            "yigchungs": 3
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "33. དཔལ་སྟག་ལུང་ཐང་པའི་མཛད་པའི་གསོན་གཤིན་གྱི་བསྔོ་བ་བཞུགས་སོ.md",
+      "num": "33",
+      "title": "དཔལ་སྟག་ལུང་ཐང་པའི་མཛད་པའི་གསོན་གཤིན་གྱི་བསྔོ་བ་བཞུགས་སོ",
+      "digest": "b82671c6ad82d718",
+      "status": "UPLOADED",
+      "text": {
+        "id": "0ZWQp640HrRnoFH1ZOWzv",
+        "title": "དཔལ་སྟག་ལུང་ཐང་པའི་མཛད་པའི་གསོན་གཤིན་གྱི་བསྔོ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "dvXvcsSWsj9HsU0wLX51V",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "L2gnyRbW1hys0EqaxmD3o",
+            "segments": 34,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "nANaBAtGgCsBxKOQ3ACkd"
+            ],
+            "durchens": 0,
+            "yigchungs": 4
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "34. འཇམ་དཔལ་མཚན་བརྗོད་བཞུགས་སོ.md",
+      "num": "34",
+      "title": "འཇམ་དཔལ་མཚན་བརྗོད་བཞུགས་སོ",
+      "digest": "441a95996f2e4d65",
+      "status": "UPLOADED",
+      "text": {
+        "id": "WpiccRnZhe8PPGby2ktKs",
+        "title": "འཇམ་དཔལ་མཚན་བརྗོད་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "IQd3wQsW063sRFvZfBpCw",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "0svq68OEo8FoUEEptBAXa",
+            "segments": 179,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "KvMhLwPadqLTakBad4IYb"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "35. ཤེས་རབ་སྙིང་པོ.md",
+      "num": "35",
+      "title": "ཤེས་རབ་སྙིང་པོ",
+      "digest": "68d0107b70c73770",
+      "status": "UPLOADED",
+      "text": {
+        "id": "bt0xXVpb3CcXI6cYqTr8n",
+        "title": "བཅོམ་ལྡན་འདས་མ་ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོ།",
+        "language": "bo",
+        "translations": 4,
+        "translation_languages": [
+          "en",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "kCC9HbEhy1RLWYaNNBEr9",
+            "type": "diplomatic",
+            "source": "https://84000.co/translation/toh21",
+            "segmentation_id": "XDCdIseHVKaLYJLYy9wHh",
+            "segments": 20,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "N8p6ZG70dsUspRdFf8xRI"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          },
+          {
+            "id": "V7DB0V8522WjIyoxpkjuP",
+            "type": "critical",
+            "source": "https://library.bdrc.io/show/bdr:WA0RK0529?s=q%3D%2522%25E0%25BD%25A4%25E0%25BD%25BA%25E0%25BD%25A6%25E0%25BC%258B%25E0%25BD%25A2%25E0%25BD%2596%25E0%25BC%258B%25E0%25BD%25A6%25E0%25BE%2599%25E0%25BD%25B2%25E0%25BD%2584%25E0%25BC%258B%25E0%25BD%2594%25E0%25BD%25BC%25E0%25BC%258D%2522~1%26lg%3Dbo%26t%3DWork%26n%3D1",
+            "segmentation_id": "gkXfgM7rDQ66F4AFezarI",
+            "segments": 73,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "s9JdQQOsSt6wVvLEcXZcE"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-31 — same text and edition id; old → new segment ids in `segment-migration/35/segment_map_35.json`. Every edition aligned to it was re-aligned to our blocks by content (`segment-migration/35/realign-report.md`): translations through their old pairs, commentaries by transclusion (each segment to the block it comments on). Pairs before → after: sa aligned text प्रज्ञापारमिताहृदय 28 → 58; zh translation 般若波羅密多心經 30 → 60; en translation The Sūtra of the Heart of Transcendent W 31 → 59; bo aligned text ཤེས་རབ་ཀྱི་ཕ་རོལ་ཏུ་ཕྱིན་པའི་སྙིང་པོའི་ར 61 → 93; bo aligned text Praśāstrasena, Extensive Commentary on t 73 → 95; en translation The Heart of the Blessed Mother, the Per 32 → 60; bo aligned text ཤེར་ཕྱིན་སྙིང་པོའི་མདོའི་ཚིག་འགྲེལ་རྨད་ད 79 → 137. Our blocks with no counterpart in the library's old text (1-1, 1-36, 1-62, 1-63, 1-64, 1-65, 1-66, 1-67, 1-68, 1-69, 1-70, 1-71, 1-72, 1-73) have no translation or commentary aligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "36. དཔལ་སྟག་ལུང་པའི་ཟབ་ཆོས་གདུགས་དཀར་འདོན་ཐབས་འགྲོ་བ་ཀུན་སྐྱོབས་བཞུགས་སོ.md",
+      "num": "36",
+      "title": "དཔལ་སྟག་ལུང་པའི་ཟབ་ཆོས་གདུགས་དཀར་འདོན་ཐབས་འགྲོ་བ་ཀུན་སྐྱོབས་བཞུགས་སོ",
+      "digest": "f0bd44ddd6937a7c",
+      "status": "UPLOADED",
+      "text": {
+        "id": "xFdHjiHygfOPxMUYJyfl8",
+        "title": "དཔལ་སྟག་ལུང་པའི་ཟབ་ཆོས་གདུགས་དཀར་འདོན་ཐབས་འགྲོ་བ་ཀུན་སྐྱོབས་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "Z9I6L5GUTY5v1tnlecdaD",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "1b89xYVK6oCln1SnSe4Qx",
+            "segments": 86,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "HAM2PLQJ7D2fhqFaTuq7h"
+            ],
+            "durchens": 0,
+            "yigchungs": 5
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "37. གཙུག་ཏོར་གདུགས་དཀར་བསྒོམས་བཟླས་བདེ་བ་ཅན་གྱི་ཞིང་དུ་བགྲོད་པའི་གདམས་པ་བྱ་རྒྱལ་ཁྱུང་གི་རྟ་ཕོ་བཞུགས་སོ.md",
+      "num": "37",
+      "title": "གཙུག་ཏོར་གདུགས་དཀར་བསྒོམས་བཟླས་བདེ་བ་ཅན་གྱི་ཞིང་དུ་བགྲོད་པའི་གདམས་པ་བྱ་རྒྱལ་ཁྱུང་གི་རྟ་ཕོ་བཞུགས་སོ",
+      "digest": "0a0ae26960d6bba2",
+      "status": "UPLOADED",
+      "text": {
+        "id": "RJ5KMXNp55unRAVFyw8y2",
+        "title": "གཙུག་ཏོར་གདུགས་དཀར་བསྒོམས་བཟླས་བདེ་བ་ཅན་གྱི་ཞིང་དུ་བགྲོད་པའི་གདམས་པ་བྱ་རྒྱལ་ཁྱུང་གི་རྟ་ཕོ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "s2xFt7kU7VaLoIsRYpx66",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "xju8cmjdszOomdXFLmeQ8",
+            "segments": 115,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "u4O2mkQUJLcLi4Nhihif6"
+            ],
+            "durchens": 0,
+            "yigchungs": 7
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "38. སེང་གདོང་མ.md",
+      "num": "38",
+      "title": "སེང་གདོང་མ",
+      "digest": "26b6cf852bc7935d",
+      "status": "UPLOADED",
+      "text": {
+        "id": "RKfaS7yfe3dFFuFvNP9Bq",
+        "title": "སེང་གདོང་མ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "6cngwMebFOMz0GKltyoQf",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "A4NbxR1vZELTgplYYrPlB",
+            "segments": 18,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "b9y4tdKUpGo3MvnBcOjq9"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "39. རྒྱལ་དབང་བཅུ་བཞི་པའི་ཞབས་བརྟན.md",
+      "num": "39",
+      "title": "རྒྱལ་དབང་བཅུ་བཞི་པའི་ཞབས་བརྟན",
+      "digest": "215dd553e865f94b",
+      "status": "UPLOADED",
+      "text": {
+        "id": "Q2VOXq2BNeLAKRcjOGVMm",
+        "title": "རྒྱལ་དབང་བཅུ་བཞི་པའི་ཞབས་བརྟན",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "jwErm03zdDq8xfHELs9lj",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "KltPwjLCASfEJCpWVtw3z",
+            "segments": 3,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "WVI50dYwA5muqDugErllG"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "40. ཞབས་བརྟན་གསོལ་འདེབས་སྨོན་དོན་ལེགས་འགྲུབ་ཅེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "40",
+      "title": "ཞབས་བརྟན་གསོལ་འདེབས་སྨོན་དོན་ལེགས་འགྲུབ་ཅེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "4d051fa978c66ee0",
+      "status": "UPLOADED",
+      "text": {
+        "id": "qF4DGlVwX3N6fz3fkxvRB",
+        "title": "ཞབས་བརྟན་གསོལ་འདེབས་སྨོན་དོན་ལེགས་འགྲུབ་ཅེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "Z5JHzXz1zlxOl9rdT2Sbs",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "af9KrNqRmYm1QjIAXgN94",
+            "segments": 7,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "EtSFfYulKjvnQRHTmEYUs"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "41. ཞབས་བརྟན་གསོལ་འདེབས་དགེ་ལེགས་ཀུན་འཕེལ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "41",
+      "title": "ཞབས་བརྟན་གསོལ་འདེབས་དགེ་ལེགས་ཀུན་འཕེལ་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "56c5127fb8d05f63",
+      "status": "UPLOADED",
+      "text": {
+        "id": "CbR2VQq5rfLCyke5o8j21",
+        "title": "ཞབས་བརྟན་གསོལ་འདེབས་དགེ་ལེགས་ཀུན་འཕེལ་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "uPOGNLBbLAbIusv59SiU1",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "Nyfjl6PGQwrEFbaU5XcAt",
+            "segments": 7,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "BByjhUwJTNRTiLoUJXV0V"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "42. ཞབས་བརྟན་གསོལ་འདེབས་སྨྲ་བའི་ཉི་མ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "42",
+      "title": "ཞབས་བརྟན་གསོལ་འདེབས་སྨྲ་བའི་ཉི་མ་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "5e84984c727458fa",
+      "status": "UPLOADED",
+      "text": {
+        "id": "f2Ih1GgPz8zABiGFdPFxi",
+        "title": "ཞབས་བརྟན་གསོལ་འདེབས་སྨྲ་བའི་ཉི་མ་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "E3se0i2oatE0F3VujZqrq",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "M3jgcO8VZY65WG0nGgwIK",
+            "segments": 6,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "bRwZa3XJdYOmPcganmtQm"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "43. ཞབས་བརྟན་འཆི་མེད་གྲུབ་པའི་དབྱངས་སྙན་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "43",
+      "title": "ཞབས་བརྟན་འཆི་མེད་གྲུབ་པའི་དབྱངས་སྙན་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "85b5493065aec267",
+      "status": "UPLOADED",
+      "text": {
+        "id": "LnE4hXiuFrOUKXcP9udr3",
+        "title": "ཞབས་བརྟན་འཆི་མེད་གྲུབ་པའི་དབྱངས་སྙན་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "cVK6V7TRYAxPlODfslIlN",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "Ln4NnbW3AjfYBmPPQaBZu",
+            "segments": 9,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "hbOqIMBPDN82j7Sakp7Zo"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "44. ཇོ་བོ་རྗེས་མཛད་པའི་མར་མེ་སྨོན་ལམ.md",
+      "num": "44",
+      "title": "ཇོ་བོ་རྗེས་མཛད་པའི་མར་མེ་སྨོན་ལམ",
+      "digest": "0f1a9fab0eaad0fa",
+      "status": "UPLOADED",
+      "text": {
+        "id": "rY1YSRretLn5UjM7PLQqy",
+        "title": "ཇོ་བོ་རྗེས་མཛད་པའི་མར་མེ་སྨོན་ལམ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "rymAotiy4e2aWljWdYt06",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "3v3Sl85qFnrDiknT9rUVH",
+            "segments": 14,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "SjvDT7RbVjFjvELHUug14"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "45. རྒྱལ་མཚན་རྩེ་མོ་བཞུགས་སོ.md",
+      "num": "45",
+      "title": "རྒྱལ་མཚན་རྩེ་མོ་བཞུགས་སོ",
+      "digest": "6b1933ca508a97ad",
+      "status": "UPLOADED",
+      "text": {
+        "id": "TU0GMxk1nF9cZAYPHROnF",
+        "title": "རྒྱལ་མཚན་རྩེ་མོ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "2DHsNkdQTNzqBUSKtGK5H",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "Zf0Rf31idqlu8EIgLDuqQ",
+            "segments": 12,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "PKNey65Tts2w9Hg5KCAyN"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "46. ཆེ་བའི་ཆེ་མཆོག་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "46",
+      "title": "ཆེ་བའི་ཆེ་མཆོག་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "5c6929cea6204d61",
+      "status": "UPLOADED",
+      "text": {
+        "id": "cr9wwWqjqla2fMV3Cysi2",
+        "title": "ཆེ་བའི་ཆེ་མཆོག་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "3V6QLWa2Ffnzc3koXl8zP",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "vRdfeJYfwL0syDJb5BUGD",
+            "segments": 4,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "0JC532YzRgHgWouhtxEtI"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "47. སྟོན་མཆོག་དམ་པ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "num": "47",
+      "title": "སྟོན་མཆོག་དམ་པ་ཞེས་བྱ་བ་བཞུགས་སོ",
+      "digest": "bcaecdc078f1c22c",
+      "status": "UPLOADED",
+      "text": {
+        "id": "pwW1hAKDcSP3FIcsi40qM",
+        "title": "སྟོན་མཆོག་དམ་པ་ཞེས་བྱ་བ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "72ssQ3BCxGw5BZeMAsu21",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "htitFrREZyiL8zb94GGGN",
+            "segments": 8,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "uVMRSnVVfHuMzxWDDzgsc"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "48. སྒྲུབ་བརྒྱུད་དཔལ་ལྡན་སྟག་ལུང་པ་ཆེན་པོའི་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ་བཞུགས་སོ.md",
+      "num": "48",
+      "title": "སྒྲུབ་བརྒྱུད་དཔལ་ལྡན་སྟག་ལུང་པ་ཆེན་པོའི་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ་བཞུགས་སོ",
+      "digest": "3965f14af0ea947a",
+      "status": "UPLOADED",
+      "text": {
+        "id": "mPif6yKblIgpc9768j7Ui",
+        "title": "སྒྲུབ་བརྒྱུད་དཔལ་ལྡན་སྟག་ལུང་པ་ཆེན་པོའི་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ་བཞུགས་སོ",
+        "language": "bo",
+        "translations": 1,
+        "translation_languages": [
+          "en"
+        ],
+        "editions": [
+          {
+            "id": "E5EOuxoEXJ2nwMXjOTfaR",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "LH0ACRcv3KG67wV4CNlBe",
+            "segments": 12,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "7ZX7c09aVq3pn06wvLhQr"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [],
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "49. བསྟན་འབར་མ་བཞུགས་སོ.md",
+      "num": "49",
+      "title": "བསྟན་འབར་མ་བཞུགས་སོ",
+      "digest": "917414d136afda49",
+      "status": "UPLOADED",
+      "text": {
+        "id": "JzdTksx02HFu7AJcrZoca",
+        "title": "བསྟན་འབར་མ་བཞུགས་སོ།",
+        "language": "bo",
+        "translations": 6,
+        "translation_languages": [
+          "en",
+          "hi",
+          "mn",
+          "ne",
+          "vi",
+          "zh"
+        ],
+        "editions": [
+          {
+            "id": "D1SKehgiivid8Q9LJmqmU",
+            "type": "critical",
+            "source": "https://webuddhist.com",
+            "segmentation_id": "kqVydvygNg94gmWrkX2I3",
+            "segments": 19,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "sNTlNBsIhssSSpVqzg0zO"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "match": null,
+      "notes": [
+        "Re-cut in place with our text on 2026-10-30 — same text and edition id; old → new segment ids in `segment-migration/49/segment_map_49.json`. The library's own translations (en, hi, mn, ne, vi, zh — not only English: hi, mn, ne, vi, zh) were made from its earlier wording and re-aligned through the 1:1 map (pairs kept: vi 17/19, mn 17/19, hi 17/19, en 17/19, ne 17/19, zh 17/19). Their alignment needs proper fixing: our segments without an old partner (1-18, 1-19) have no translation, and dropped pairs are unaligned."
+      ],
+      "upload": "uploaded",
+      "reason": ""
+    }
+  ],
+  "translations": [
+    {
+      "file": "01. Refuge, Bodhicitta, Invocation, Blessing the Foundation, and so on.md",
+      "num": "01",
+      "title": "Refuge, Bodhicitta, Invocation, Blessing the Foundation, and so on",
+      "root_file": "01. སྐྱབས་སེམས་དང་སྤྱན་འདྲེན་ས་གཞི་བྱིན་རླབས་སོགས་བཞུགས་སོ.md",
+      "text": {
+        "id": "ng00Z8zRb8vpJvi6QL4vn",
+        "title": "Refuge, Bodhicitta, Invocation, Blessing the Foundation, and so on",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "hhyeoqZaMPjEKvx7bhZg3",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "ANZK15k1jjRS5vBbXCDiA",
+            "segments": 37,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "I2i7cprEkzSsrSi4MOWOo"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "Ee5OL68wz7BUTuyEL8vtb",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "02. The Seven Branches Prayer.md",
+      "num": "02",
+      "title": "The Seven Branches Prayer",
+      "root_file": "02. ཡན་ལག་བདུན་པ.md",
+      "text": {
+        "id": "5VfPK3FKqBkjNDridZE9x",
+        "title": "The Seven Branches",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "8acLhVb9DNdjdXbOvPqpg",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "DSROhb2nYS1GhL3uwOL1b",
+            "segments": 13,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "aL9WvNix3PFMDpyj6reTT"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "Tqh7WbzjdF9mxrIx9qGGT",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "03. The Fifteen Dharma Practices of the Taklung.md",
+      "num": "03",
+      "title": "The Fifteen Dharma Practices of the Taklung",
+      "root_file": "03. སྟག་ལུང་པའི་ཆོས་སྤྱོད་བཅོ་ལྔ་བཞུགས་སོ.md",
+      "text": {
+        "id": "ZkHxd7PGGnGA3d6DiVS68",
+        "title": "The Fifteen Dharma Practices of the Taklung",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "ZbNYRtVuj4nLXBOejcA0w",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "utQAUelCsl2oqOI40mA85",
+            "segments": 170,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "yrocGTEwRGcQatkjZb23z"
+            ],
+            "durchens": 0,
+            "yigchungs": 14
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "dLGTNcQM0A9kPqOVCxZTD",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "04. The Sutra Remembering the Three Jewels.md",
+      "num": "04",
+      "title": "The Sutra Remembering the Three Jewels",
+      "root_file": "04. དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ.md",
+      "text": {
+        "id": "q0q6diHoLP6Dmr44TS5LA",
+        "title": "The Noble Sūtra of Recalling the Three Jewels",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "n3VouA8kK7dn0jXsLkb1g",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "UikmFhgc8dQYTcXjvfxXd",
+            "segments": 73,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "Xyrzr3DXj7YnJXi7Zxc4D"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "N4loXiCK144VPVHVSJaUG",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "05. The Third Event of the Day (Sojong Vow).md",
+      "num": "05",
+      "title": "The Third Event of the Day (Sojong Vow)",
+      "root_file": "05. རྒྱུན་ཆགས་གསུམ་པ.md",
+      "text": {
+        "id": "JEV1qUb9DmpvnUV4eClWc",
+        "title": "The Third Event of the Day (Sojong Vow)",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "RyKI5Z0AMw2h5zPtC35zg",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "ExPYPpuIZ7PEoSWlaDEnB",
+            "segments": 15,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "l1SUMwHfw36lR7J5TL1oN"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "dByTGcXap28C7iOS7nBxM",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "06. The Praise of the Twelve Deeds of the Bhagavan, the Powerful Sage.md",
+      "num": "06",
+      "title": "The Praise of the Twelve Deeds of the Bhagavan, the Powerful Sage",
+      "root_file": "06. བཅོམ་ལྡན་འདས་ཐུབ་པའི་དབང་པོའི་མཛད་པ་བཅུ་གཉིས་ལ་མངོན་པར་བསྟོད་པ་བཞུགས་སོ.md",
+      "text": {
+        "id": "wh96h7P5f11nMQnj3ziap",
+        "title": "Praise of the Buddha",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "bwMWumskDnUnBN6vYo8sE",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "oQzJvjXyilYlSlMgdwBBv",
+            "segments": 18,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "t3OkLIr93UfXj2ljNz6B6"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "nhXxS7zxf9rzbmIKyK1L2",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "07. Praise of the Sage.md",
+      "num": "07",
+      "title": "Praise of the Sage",
+      "root_file": "07. ཐུབ་བསྟོད.md",
+      "text": {
+        "id": "Ikz3MQfA0fVp4niLVp5yw",
+        "title": "Praise of the Sage",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "ieo2xjfwOuT5eN95IhGfV",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "lKGRsYY5EkpjAZSNIVsdX",
+            "segments": 20,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "elZc5aDcFCAunz5W7NHHg"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "DPqfnJ1KaBxDTSkVoyyVI",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "08. Praise of the King of Sages and Disciples Called The Loud Sound of Drums That Awakens All Beings Through ….md",
+      "num": "08",
+      "title": "Praise of the King of Sages and Disciples Called The Loud Sound of Drums That Awakens All Beings Through Great Equanimity",
+      "root_file": "08. ཐུབ་པའི་དབང་པོ་སློབ་མར་བཅས་པ་ལ་བསྔགས་པ་བཏང་སྙོམས་ཆེན་པོ་ལས་འགྲོ་བའི་དོན་དུ་སད་པར་བྱེད་པའི་རྔ་གསང་ཞེས་བྱ་བ་བཞུག ….md",
+      "text": {
+        "id": "RuidDyq5KArFDQYyPF9Ff",
+        "title": "Praise of the King of Sages and Disciples Called The Loud Sound of Drums That Awakens All Beings Through Great Equanimity",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "vGfG6VcoEwYLHXdVjF3qE",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "sYOvuepUcLr1zw4PLQw30",
+            "segments": 27,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "2pbXR0xEAmulynyziJXT7"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "b7sGy7MoC3Xp3Fj5OQNt5",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "09. The Tea Offering Deathless Amrita.md",
+      "num": "09",
+      "title": "The Tea Offering: Deathless Amrita",
+      "root_file": "09. ཇ་མཆོད་འཆི་མེད་བདུད་རྩི.md",
+      "text": {
+        "id": "MgKuEBORJ75gFTbfMSi1D",
+        "title": "The Tea Offering: Deathless Amrita",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "FftaYzjxjz7xdzzLzkTwR",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "IUk0fISWTZiVzEDMGxBk7",
+            "segments": 8,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "tImxdL9AmIu52x7MUCngr"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "2Hz1mmfJ0ujzU8lBLgGOd",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "10. Prayer to the Guru and Lineage.md",
+      "num": "10",
+      "title": "Prayer to the Guru and Lineage",
+      "root_file": "10. བླ་བརྒྱུད་གསོལ་འདེབས.md",
+      "text": {
+        "id": "gK0JyWcye1FrBpgAHwcgN",
+        "title": "Prayer to the Guru and Lineage",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "dm9gTQYbMvKZQGjpEXFBo",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "wVWzqV5Rqi0A6KglWzIwN",
+            "segments": 50,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "R5plpKZdTXJyyQPPYg9W3"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "tJWpqs7aEFapeYdFaN6XP",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "11. This is the Supplication of the Kagyu called the Manika Crystal.md",
+      "num": "11",
+      "title": "This is the Supplication of the Kagyu called the Manika Crystal",
+      "root_file": "11. བཀའ་བརྒྱུད་ལ་གསོལ་བ་འདེབས་པ་མ་ཎི་ཀའི་དོ་ཤལ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "OkLKU0nESiTnEuIPTE7Vv",
+        "title": "This is the Supplication of the Kagyu called the Manika Crystal",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "qre8uMoJofEMkr8OlxI07",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "gXudo7A1uKD6h37oSvmgY",
+            "segments": 14,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "E7O6tUztHVQHzlskk2uwl"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "85vxyjP08AOeEbmqPqnTl",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "12. Knowing the Space of Objects of Knowledge.md",
+      "num": "12",
+      "title": "Knowing the Space of Objects of Knowledge",
+      "root_file": "12. ཤེས་བྱའི་མཁའ་མཁྱེན.md",
+      "text": {
+        "id": "wtvKMcQFBsdpazBYBoH0a",
+        "title": "Knowing the Space of Objects of Knowledge",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "GYdm3K4Uixg7aAy59HzZo",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "G48fvmvBXDAUzHPl6qfLT",
+            "segments": 39,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "Bv7DHdj2UneWtzZlYScgK"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "s3sOcMVKsgPaDESutjv0y",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "13. This is the Prayer Based on the Biography of the Protector of Beings Phagmo Drupa called the Pleasant Rain of ….md",
+      "num": "13",
+      "title": "This is the Prayer Based on the Biography of the Protector of Beings Phagmo Drupa called the Pleasant Rain of the Amrita of Blessings",
+      "root_file": "13. འགྲོ་མགོན་ཕག་མོ་གྲུ་པའི་རྣམ་ཐར་གསོལ་འདེབས་བྱིན་རླབས་བདུད་རྩིའི་སྦྲང་ཆར་བཞུགས་སོ.md",
+      "text": {
+        "id": "SyJXgMqP4kFZwGbK1TiW9",
+        "title": "This is the Prayer Based on the Biography of the Protector of Beings Phagmo Drupa called the Pleasant Rain of the Amrita of Blessings",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "Vw7WUFMigdiTDoaeBVjXn",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "j09yygJQWbYfx4UmeLBME",
+            "segments": 23,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "08AeZuBaeytW1KmUI6gYb"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "ofgaijZXzGsG2extUakpj",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "14. This is the Praise of the Life Story of Glorious Taklung Tangpa called the Great Drum of Sincere Faith.md",
+      "num": "14",
+      "title": "This is the Praise of the Life Story of Glorious Taklung Tangpa called the Great Drum of Sincere Faith",
+      "root_file": "14. དཔལ་སྟག་ལུང་ཐང་པ་ཆེན་པོའི་རྣམ་ཐར་བསྟོད་པ་ཟོལ་མེད་དད་པའི་རྔ་ཆེན་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "5ySu2Ye99WQkazlGPJHni",
+        "title": "This is the Praise of the Life Story of Glorious Taklung Tangpa called the Great Drum of Sincere Faith",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "sEOOeoVgyvNM6gvj9YH7J",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "zIfZiRXSnMZXxPhB2okVX",
+            "segments": 64,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "1qjtiGl4KRTm7Z6TcZ1hZ"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "eYde3QOFkkp93JQAQUjqe",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "15. Condensed Birth Stories of Thangpa.md",
+      "num": "15",
+      "title": "Condensed Birth Stories of Thangpa",
+      "root_file": "15. ཐང་པའི་སྐྱེ་རབས་བསྡུས་པ.md",
+      "text": {
+        "id": "WDoCP4l9P7jjafWHSs6B5",
+        "title": "Condensed Birth Stories of Thangpa",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "1Ytrw3N9POvwjr3pPOhWl",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "XvXBDDJ25BkG4fHECnVZI",
+            "segments": 4,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "0nyf5mUs5SJu3ZmyPxOom"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "r7VUV6SXBmTSsugRCKXei",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "16. Praise of the Previous Lives of TaklungThangpa Rinpoche.md",
+      "num": "16",
+      "title": "Praise of the Previous Lives of TaklungThangpa Rinpoche",
+      "root_file": "16. སྟག་ལུང་ཐང་པ་རིན་པོ་ཆེའི་སྐྱེས་རབས་བསྟོད་པ.md",
+      "text": {
+        "id": "VcW7yxFEZMgOpIYxvn2tt",
+        "title": "Praise of the Previous Lives of TaklungThangpa Rinpoche",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "5Iw5vCckOeXx2UEpD1tFX",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "aNEEeblWNvhHMCzSqu9W3",
+            "segments": 12,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "jyCkin2YVpputoKx2B5Vu"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "alBsTikMDxVc3ddJoZ3k2",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "17. A Supplication Prayer Recounting the Liberating Life of Sangye WönDrakpa Pal Özer Zangpo, the Emanation of ….md",
+      "num": "17",
+      "title": "A Supplication Prayer Recounting the Liberating Life of Sangye WönDrakpa Pal Özer Zangpo, the Emanation of the Supreme Venerable Master",
+      "root_file": "17. རྗེ་བཙུན་མཆོག་གི་སྤྲུལ་པའི་སྐུ་སངས་རྒྱས་དབོན་གྲགས་པ་དཔལ་འོད་ཟེར་བཟང་པོའི་རྣམ་ཐར་གསོལ་འདེབས.md",
+      "text": {
+        "id": "0F2u1w8ixOmbo2wWeqAgg",
+        "title": "A Supplication Prayer Recounting the Liberating Life of Sangye WönDrakpa Pal Özer Zangpo, the Emanation of the Supreme Venerable Master",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "36gQYshvbdJYnh9nQ36yi",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "T2LgkCWOgujnyW2VIIKaG",
+            "segments": 43,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "5cio4fvKJRE7eiGDo6XBA"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "p7rnKes0T4cVMC3zcxi2p",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "18. Increasing the Excellency of Samsara and Nirvana Offering Clouds of the Sixteen Elders of the Buddha.md",
+      "num": "18",
+      "title": "Increasing the Excellency of Samsara and Nirvana: Offering Clouds of the Sixteen Elders of the Buddha",
+      "root_file": "18. ཐུབ་དབང་གནས་བརྟན་བཅུ་དྲུག་གི་མཆོད་སྤྲིན་སྲིད་ཞིའི་ཕུན་ཚོགས་རྣམ་པར་འཕེལ་བ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "WWzklnvAHGsNIjmvQRRHo",
+        "title": "Increasing the Excellency of Samsara and Nirvana: Offering Clouds of the Sixteen Elders of the Buddha",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "bsaCFVrQfObrQ9sOt1z4a",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "TSsYjaVlbVplIp4qWp0Do",
+            "segments": 522,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "jrptyEb7XN2SkVl8jTVym"
+            ],
+            "durchens": 0,
+            "yigchungs": 50
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "gBQSwHKwGbpewvI6IcQDz",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "19. Supplication to Marpa, Milarepa, and DakpoLhaje Invoking their Wisdom Mind.md",
+      "num": "19",
+      "title": "Supplication to Marpa, Milarepa, and DakpoLhaje Invoking their Wisdom Mind",
+      "root_file": "19. རྗེ་བཙུན་མར་མི་དྭགས་གསུམ་ལ་གསོལ་བ་འདེབས་པ་ཐུགས་དམ་གནད་བསྐུལ་བཞུགས་སོ.md",
+      "text": {
+        "id": "SwNDWFIDYe8X75GBA1syc",
+        "title": "Supplication to Marpa, Milarepa, and DakpoLhaje Invoking their Wisdom Mind",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "2o74ie5bJyqU8WsoXqHQ3",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "hiIVKzK9YxI7VzVOrF6fN",
+            "segments": 43,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "LNWwzvafGgUBftv6fNCd3"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "u35JrGDUdfgq4BaW7Ph2l",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "20. Guruyoga of Marpa, Milarepa, and DhakpoLhaje, the Chiefs of the Teachings of Practice Lineage, Swift Bestowal ….md",
+      "num": "20",
+      "title": "Guruyoga of Marpa, Milarepa, and DhakpoLhaje, the Chiefs of the Teachings of Practice Lineage, Swift Bestowal of Siddhis",
+      "root_file": "20. སྒྲུབ་བརྒྱུད་བསྟན་པའི་གཙོ་བོ་མར་མི་དྭགས་གསུམ་གྱི་བླ་མའི་རྣལ་འབྱོར་དངོས་གྲུབ་མྱུར་སྩོལ་བཞུགས་སོ.md",
+      "text": {
+        "id": "EQGVIK4UeulrZEuDtaAU9",
+        "title": "Guruyoga of Marpa, Milarepa, and DhakpoLhaje, the Chiefs of the Teachings of Practice Lineage, Swift Bestowal of Siddhis",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "QCvLSbHKUI234wK3TCctB",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "3w12oqIxLlORInlQrz78Y",
+            "segments": 34,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "XQwUoqW96eQ1qE7Mv8NnE"
+            ],
+            "durchens": 0,
+            "yigchungs": 10
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "LNLoMDoybCCiirm60Ky6f",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "21. This is the Guru Yoga based on the Taklungpa’s Protector Achala, called the Swift Path to Union (Guruyoga ….md",
+      "num": "21",
+      "title": "This is the Guru Yoga based on the Taklungpa’s Protector Achala, called the Swift Path to Union (Guruyoga Relying on the Protector Akṣobhya of Taklungpa, Swift Path to Union)",
+      "root_file": "21. མི་འཁྲུགས་མགོན་པོ་སྟག་ལུང་པ་ལ་བསྟེན་པའི་བླ་མའི་རྣལ་འབྱོར་ཟུང་འཇུག་མྱུར་ལམ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "fqGhwElLVt2vHv9CwnLZr",
+        "title": "This is the Guru Yoga based on the Taklungpa’s Protector Achala, called the Swift Path to Union (Guruyoga Relying on the Protector Akṣobhya of Taklungpa, Swift Path to Union)",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "1wxCcuY5msHDOf2PjTSCD",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "rZ7PLtsNLNb7rKIW8BGlC",
+            "segments": 52,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "1aB7keyrEJhy0Y5qKa9NJ"
+            ],
+            "durchens": 0,
+            "yigchungs": 5
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "hWzy3tu83JvjkdwS4tYrZ",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "22. This is the Daily Practice of the Guru Yoga of the Ultimate Permanent Vajra, the Blue Akshobhya, called ….md",
+      "num": "22",
+      "title": "This is the Daily Practice of the Guru Yoga of the Ultimate Permanent Vajra, the Blue Akshobhya, called Clearing the Darkness of Suffering",
+      "root_file": "22. མི་སྐྱོད་མཐིང་ཁ་དོན་དམ་རྟག་པའི་རྡོ་རྗེའི་བླ་སྒྲུབ་རྒྱུན་གྱི་ཉམས་ལེན་སྡུག་བསྔལ་མུན་སེལ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "2kV8kAU0v24HGCVLFnEwP",
+        "title": "This is the Daily Practice of the Guru Yoga of the Ultimate Permanent Vajra, the Blue Akshobhya, called Clearing the Darkness of Suffering",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "tETSTikTFHd3g0dv8hjTo",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "tLGXRBPSHC9Jj09EJlQ61",
+            "segments": 51,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "EPcvxNl4JpiC5bkyTydWx"
+            ],
+            "durchens": 0,
+            "yigchungs": 16
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "Tl4DQwmKwJhRm6XQ9yGgF",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "23. Herein is contained The Torma Dedication, Source of All Siddhis.md",
+      "num": "23",
+      "title": "Herein is contained “The Torma Dedication, Source of All Siddhis.”",
+      "root_file": "23. གཏོར་བསྔོས་དངོས་གྲུབ་ཀུན་འབྱུང་བཞུགས་སོ.md",
+      "text": {
+        "id": "vFO1mJHHrbLyX9ECGxQZg",
+        "title": "Herein is contained “The Torma Dedication, Source of All Siddhis.”",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "YS7Fx8fsieZaDxpqvjmhb",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "LiJXF0Xe9ijtenLEMaDXR",
+            "segments": 78,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "ow5Qvyq1UyYV6D9SO43sy"
+            ],
+            "durchens": 0,
+            "yigchungs": 11
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "D7bkKQVP1g02lYPK0IZy9",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "24. Confessing the Downfalls of the Bodhisattava.md",
+      "num": "24",
+      "title": "Confessing the Downfalls of the Bodhisattava",
+      "root_file": "24. བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ་བཞུགས་སོ.md",
+      "text": {
+        "id": "gkuok3APEwp3CQoLamC5S",
+        "title": "The Bodhisattva's Confession of Downfalls",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "ilinuFytqNCN77aok14Iw",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "WKINBzw7NSdRVPeTgijKn",
+            "segments": 90,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "RouJyqibumJHPNDHCAt2Y"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "xwxtVIpGmMP8EySCorQLp",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "25. The King of Aspirations for Noble Virtuous Conduct.md",
+      "num": "25",
+      "title": "The King of Aspirations for Noble Virtuous Conduct",
+      "root_file": "25. འཕགས་པ་བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ་གྱི་རྒྱལ་པོ་བཞུགས་སོ.md",
+      "text": {
+        "id": "UAc5Z4FkE00SETCgY3EXF",
+        "title": "The King of Aspiration Prayers: Samantabhadra's Aspiration to Good Actions",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "rnepFs1T4AvX5PCQ0rcFK",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "uMjuRlfW8O24jvRJLpwG0",
+            "segments": 66,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "QAHCoCuIiNcdSHNUXaPSZ"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "HfTEGGmFOf7N5AMd05vq4",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "26. The Aspiration of Maitreya spoken by Maitreya, from the forty-first chapter of the Ratnakuta Sutra.md",
+      "num": "26",
+      "title": "The Aspiration of Maitreya spoken by Maitreya, from the forty-first chapter of the Ratnakuta Sutra",
+      "root_file": "26. དཀོན་མཆོག་བརྩེགས་པ་ལེའུ་ཞེ་གཅིག་པ་བྱམས་པས་ཞུས་པ་ལས་བྱུང་བའི་བྱམས་པའི་སྨོན་ལམ་ནི.md",
+      "text": {
+        "id": "x6FoB8DWtkReXETX2DNXo",
+        "title": "The Noble Maitreya's King of Aspirations",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "l2PsWWCjYm5BIwiuhCg91",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "yKIS4dIN9j3jQslEsCXxR",
+            "segments": 28,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "zKeFkyquvDKe5GxjGs3qD"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "SClA1JiIroXSx5MnwSsuz",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "27. The Prayer for Rebirth in Sukhāvatī, composed by Ācārya Nāgārjuna.md",
+      "num": "27",
+      "title": "The Prayer for Rebirth in Sukhāvatī, composed by Ācārya Nāgārjuna",
+      "root_file": "27. སློབ་དཔོན་ཀླུ་སྒྲུབ་ཀྱིས་མཛད་པའི་བདེ་སྨོན་བཞུགས་སོ.md",
+      "text": {
+        "id": "s5VRyBIeuKBj6v4lgHDsT",
+        "title": "The Prayer for Rebirth in Sukhāvatī, composed by Ācārya Nāgārjuna",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "zGu6QvFwlfKTB9RHiMOWa",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "Ebd126G7dk7UJG8C31eYZ",
+            "segments": 38,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "mZc0zgzyhMATokHlU6Nwj"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "h2uHKsJ0ivvTbf6IPDt4I",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "28. Jangchubsempéchöpa la jukpéngöwéle’u The chapter on dedication from the Bodhisattva’s Way of Life.md",
+      "num": "28",
+      "title": "Jangchubsempéchöpa la jukpéngöwéle’u The chapter on dedication from the Bodhisattva’s Way of Life",
+      "root_file": "28. བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་ལས་བྱུང་བའི་བསྔོ་བའི་ལེའུ་བཞུགས་སོ.md",
+      "text": {
+        "id": "1JV8GzsC9Q938KzIMd5ul",
+        "title": "Aspiration Prayer from the Bodhicharyāvatāra",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "9AcmJNU0rKeRKbBjSmDhf",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "2lO6KbSQ18s1XFYLhLQHf",
+            "segments": 56,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "wmbt3sEFA2Q4fJRqcJMAF"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "17Ui1qnL3NJCnEowPZ2ZQ",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "29. Aspiration of Pure Realm Free from Dust (Abhirati).md",
+      "num": "29",
+      "title": "Aspiration of Pure Realm Free from Dust (Abhirati)",
+      "root_file": "29. རྡུལ་བྲལ་ཞིང་སྨོན་སྭ་སྟི་ཕྱི་རོལ་བཞུགས་སོ.md",
+      "text": {
+        "id": "OlzNW1q789bwTOAH75ZIM",
+        "title": "Aspiration of Pure Realm Free from Dust (Abhirati)",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "54b6MCxjMy77YSKGTJD26",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "HMysBnIJwKV6UG20n1n9D",
+            "segments": 35,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "bq1qvwQTjrKYok198gVvM"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "xcg6jFKlptRuSVvuWjQPT",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "30. Aspirations of Akshobhya.md",
+      "num": "30",
+      "title": "Aspirations of Akshobhya",
+      "root_file": "30. མི་འཁྲུགས་པའི་སྨོན་ལམ.md",
+      "text": {
+        "id": "pS9fi79DDESZMBDuWzNjy",
+        "title": "Aspirations of Akshobhya",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "4rUaFJ1PBf084tG3BeUnp",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "Y2pnrSRl6TrssfiEEleGk",
+            "segments": 19,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "svktfQMrkdzCUDf8epUv9"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "ZS4GaHSobDNIsCaRCZkb0",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "31. The Aspiration Prayer of Cakrasaṃvara.md",
+      "num": "31",
+      "title": "The Aspiration Prayer of Cakrasaṃvara",
+      "root_file": "31. བདེ་མཆོག་སྨོན་ལམ་བཞུགས་སོ.md",
+      "text": {
+        "id": "FnKqiWwsR0z10FiQMnIoh",
+        "title": "The Aspiration Prayer of Cakrasaṃvara",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "C3gTMzgFOw7JWkf0XXffK",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "0FdkPgBEutXuhvo45wtsy",
+            "segments": 52,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "455LNQGKsBHdq3Op8vkRt"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "PrO8otAZBIjOG7tJV8Mlq",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "32. The Lamrim Aspiration Prayer.md",
+      "num": "32",
+      "title": "The Taklung Lamrim Aspiration Prayer",
+      "root_file": "32. ལམ་རིམ་སྨོན་ལམ.md",
+      "text": {
+        "id": "7THgD5wmzP6OqCP8fv0MO",
+        "title": "The Taklung Lamrim Aspiration Prayer",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "jPoqe08BKj2IJ04SHPPy3",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "3JBfuGrEXKbRcnKldOnfa",
+            "segments": 42,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "ykV5kKXF4G6kfl5L7GEdO"
+            ],
+            "durchens": 0,
+            "yigchungs": 3
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "AkTP9bB5wI9MH5MD915m5",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "33. Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa.md",
+      "num": "33",
+      "title": "Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa",
+      "root_file": "33. དཔལ་སྟག་ལུང་ཐང་པའི་མཛད་པའི་གསོན་གཤིན་གྱི་བསྔོ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "1L42vXKejbr58gtoAlzRw",
+        "title": "Dedications for the Living and the Deceased, Composed by the Glorious TaklungThangpa",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "NlSKOQYMp0cN2cUNcYaQa",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "jdvvEY6IqTpL6ufgMhjKj",
+            "segments": 34,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "zrMUy97ECEmM6rN4Oa8jN"
+            ],
+            "durchens": 0,
+            "yigchungs": 4
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "0ZWQp640HrRnoFH1ZOWzv",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "34. Chanting the Names of Manjusri.md",
+      "num": "34",
+      "title": "Chanting the Names of Manjusri",
+      "root_file": "34. འཇམ་དཔལ་མཚན་བརྗོད་བཞུགས་སོ.md",
+      "text": {
+        "id": "vLWkmWLmbbOjpJpPil6zv",
+        "title": "Chanting the Names of Manjusri",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "N2bd76oBVoXxal4ixYECF",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "EBbbAiUUOhP31VBxpo4bs",
+            "segments": 179,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "ARhj42hHYMLzIIFuwbk83"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "WpiccRnZhe8PPGby2ktKs",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "35. The Heart of Wisdom.md",
+      "num": "35",
+      "title": "The Heart of Wisdom",
+      "root_file": "35. ཤེས་རབ་སྙིང་པོ.md",
+      "text": {
+        "id": "wSCqcyS8XKBHdFb6JYVR7",
+        "title": "The Heart of Wisdom",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "iuVuGwiELwu8QynZnVZvg",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "ZxrncwOL6JL7wqMOSh0gm",
+            "segments": 73,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "vsZRWP1c1FDywcjd6R21k"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "bt0xXVpb3CcXI6cYqTr8n",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "36. The Profound Dharma of the Glorious Taklung Tradition The White Umbrella Practice Method That Protects All ….md",
+      "num": "36",
+      "title": "The Profound Dharma of the Glorious Taklung Tradition: The White Umbrella Practice Method That Protects All Beings",
+      "root_file": "36. དཔལ་སྟག་ལུང་པའི་ཟབ་ཆོས་གདུགས་དཀར་འདོན་ཐབས་འགྲོ་བ་ཀུན་སྐྱོབས་བཞུགས་སོ.md",
+      "text": {
+        "id": "6LVJaOGS2clnhqDVjeYVY",
+        "title": "The Profound Dharma of the Glorious Taklung Tradition: The White Umbrella Practice Method That Protects All Beings",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "VY1EaGnsIr3cdbeGKbrSl",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "IvYwcWNDzqSfmMj71ehY1",
+            "segments": 86,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "N9r8zfwlCPfep7GEObBFG"
+            ],
+            "durchens": 0,
+            "yigchungs": 5
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "xFdHjiHygfOPxMUYJyfl8",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "37. The Practice and Recitation of Usnisa-Sitatapatra The King of Birds, Garuda, as a Steed for Traveling to the ….md",
+      "num": "37",
+      "title": "The Practice and Recitation of Usnisa-Sitatapatra: The King of Birds, Garuda, as a Steed for Traveling to the Realm of Sukhavati",
+      "root_file": "37. གཙུག་ཏོར་གདུགས་དཀར་བསྒོམས་བཟླས་བདེ་བ་ཅན་གྱི་ཞིང་དུ་བགྲོད་པའི་གདམས་པ་བྱ་རྒྱལ་ཁྱུང་གི་རྟ་ཕོ་བཞུགས་སོ.md",
+      "text": {
+        "id": "uTSaMTOAEFDnOWp0pZfZ5",
+        "title": "The Practice and Recitation of Usnisa-Sitatapatra: The King of Birds, Garuda, as a Steed for Traveling to the Realm of Sukhavati",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "G3ztGPKDM2XDJAcNZglT7",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "qePkArC8vm6Cvy3RdKC8q",
+            "segments": 115,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "ulyJX7PPeSWp3sHTsjl2J"
+            ],
+            "durchens": 0,
+            "yigchungs": 7
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "RJ5KMXNp55unRAVFyw8y2",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "38. Sengdongma — the Lion-Faced Dakini.md",
+      "num": "38",
+      "title": "Sengdongma — the Lion-Faced Dakini",
+      "root_file": "38. སེང་གདོང་མ.md",
+      "text": {
+        "id": "HQyPG7yqWV4LTzgp8tQDp",
+        "title": "Sengdongma — the Lion-Faced Dakini",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "RAHLNspNCBxqtYQs516BJ",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "qOggYtPCjMWl00iJrzs0P",
+            "segments": 18,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "XYYxx38z8ZZnQB5Gbujmb"
+            ],
+            "durchens": 0,
+            "yigchungs": 2
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "RKfaS7yfe3dFFuFvNP9Bq",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "39. Long Life Prayer of the 14th Gyalwang.md",
+      "num": "39",
+      "title": "Long Life Prayer of the 14th Gyalwang",
+      "root_file": "39. རྒྱལ་དབང་བཅུ་བཞི་པའི་ཞབས་བརྟན.md",
+      "text": {
+        "id": "1DQQ65ozpAOZoP79WUsMV",
+        "title": "Long Life Prayer of the 14th Gyalwang",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "u02Y73QZ2Q3P6Y0YuAViS",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "mxbJ9AcdimZnwNbqRQduW",
+            "segments": 3,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "Nfa2fhoFP0lPemn0V34ZJ"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "Q2VOXq2BNeLAKRcjOGVMm",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "40. A Long-Life Prayer Entitled May the Aims of This Prayer Be Fulfilled.md",
+      "num": "40",
+      "title": "A Long-Life Prayer Entitled “May the Aims of This Prayer Be Fulfilled”",
+      "root_file": "40. ཞབས་བརྟན་གསོལ་འདེབས་སྨོན་དོན་ལེགས་འགྲུབ་ཅེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "HroJai0IxRTuTpRESE6Ze",
+        "title": "A Long-Life Prayer Entitled “May the Aims of This Prayer Be Fulfilled”",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "uyCtA04daFhzhfEAIFHUM",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "ljVrkizUUvp1fVe1e1OK4",
+            "segments": 7,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "MoLECPBIo3fTKCWoN5efI"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "qF4DGlVwX3N6fz3fkxvRB",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "41. Long-Life Prayer Called May All Virtue and Goodness Increase.md",
+      "num": "41",
+      "title": "Long-Life Prayer Called “May All Virtue and Goodness Increase”",
+      "root_file": "41. ཞབས་བརྟན་གསོལ་འདེབས་དགེ་ལེགས་ཀུན་འཕེལ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "eAsZWzIaLms4OjAxwahbx",
+        "title": "Long-Life Prayer Called “May All Virtue and Goodness Increase”",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "gscgWSZ1oBIYRGlse9flN",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "zFexWeTddEYnHOADkRo61",
+            "segments": 7,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "CBA81irSzvDeGCs9PcCec"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "CbR2VQq5rfLCyke5o8j21",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "42. Long-Life Prayer Called The Sun of Speech.md",
+      "num": "42",
+      "title": "Long-Life Prayer Called “The Sun of Speech”",
+      "root_file": "42. ཞབས་བརྟན་གསོལ་འདེབས་སྨྲ་བའི་ཉི་མ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "TzRolFRnfl0UPvSZFskRS",
+        "title": "Long-Life Prayer Called “The Sun of Speech”",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "cLLQN2TeT6Om0EpuaTy0g",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "UmKKA5edS2Co3IptnU8mR",
+            "segments": 6,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "FHgXd20orLw9maFZ0Gk91"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "f2Ih1GgPz8zABiGFdPFxi",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "43. Long-Life Prayer Called A Melodious Song for the Attainment of Deathlessness.md",
+      "num": "43",
+      "title": "Long-Life Prayer Called “A Melodious Song for the Attainment of Deathlessness”",
+      "root_file": "43. ཞབས་བརྟན་འཆི་མེད་གྲུབ་པའི་དབྱངས་སྙན་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "8JP8sjzIS0QDxywxN4vrI",
+        "title": "Long-Life Prayer Called “A Melodious Song for the Attainment of Deathlessness”",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "NLvJS8mAnT8byoorqNC7l",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "hqK7fKE1NnPDgKLdiOyeM",
+            "segments": 9,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "4shEYEtQ9sFLnFW0jCkXn"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "LnE4hXiuFrOUKXcP9udr3",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "44. Butter Lamp Prayer by the Venerable Lord (Atisha).md",
+      "num": "44",
+      "title": "Butter Lamp Prayer by the Venerable Lord (Atisha)",
+      "root_file": "44. ཇོ་བོ་རྗེས་མཛད་པའི་མར་མེ་སྨོན་ལམ.md",
+      "text": {
+        "id": "xEUQUrv2CbmCOsvUnWAW1",
+        "title": "Butter Lamp Prayer by the Venerable Lord (Atisha)",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "ebyJzBeRJ6GG35Uh5Ju2n",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "4PGf2TyzQlaaaLTUSNyY7",
+            "segments": 14,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "gXTIyspTvpBiwvTGsge3D"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "rY1YSRretLn5UjM7PLQqy",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "45. The Pinnacle of the Victory Banner.md",
+      "num": "45",
+      "title": "The Pinnacle of the Victory Banner",
+      "root_file": "45. རྒྱལ་མཚན་རྩེ་མོ་བཞུགས་སོ.md",
+      "text": {
+        "id": "Z0fFAg8Ra8cKopEypyMZI",
+        "title": "The Pinnacle of the Victory Banner",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "WE67D0iHC3jLKaXMmH0QD",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "fB6kog6a5q2Cu68RKIbHq",
+            "segments": 12,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "vedGZxB7TDtn1aVJ1JoXJ"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "TU0GMxk1nF9cZAYPHROnF",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "46. The Supreme Among the Great.md",
+      "num": "46",
+      "title": "The Supreme Among the Great",
+      "root_file": "46. ཆེ་བའི་ཆེ་མཆོག་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "6dEz0a5C0si7Ans0dXiRu",
+        "title": "The Supreme Among the Great",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "Y2ClB7NSJy8zB1BPz2qyG",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "jIdRP3jjBMTxnNL0Fwo40",
+            "segments": 4,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "bUPPGrFckLMJ3TdKNVIgv"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "cr9wwWqjqla2fMV3Cysi2",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "47. The Supreme and Sacred Teacher.md",
+      "num": "47",
+      "title": "The Supreme and Sacred Teacher",
+      "root_file": "47. སྟོན་མཆོག་དམ་པ་ཞེས་བྱ་བ་བཞུགས་སོ.md",
+      "text": {
+        "id": "31EwZGqXIQodmp8RJwGNx",
+        "title": "The Supreme and Sacred Teacher",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "V3DxFsW7OVXFkfDHOJ9fK",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "QPKMYS7UvUyR4XNrxj1IS",
+            "segments": 8,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "74OZ1QNgqzBxuhIhAwOdi"
+            ],
+            "durchens": 0,
+            "yigchungs": 0
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "pwW1hAKDcSP3FIcsi40qM",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "48. Prayer for the Flourishing of the Teachings of the Glorious Great Taklungpa Practice Lineage.md",
+      "num": "48",
+      "title": "Prayer for the Flourishing of the Teachings of the Glorious Great Taklungpa Practice Lineage",
+      "root_file": "48. སྒྲུབ་བརྒྱུད་དཔལ་ལྡན་སྟག་ལུང་པ་ཆེན་པོའི་བསྟན་པ་རྒྱས་པའི་སྨོན་ལམ་བཞུགས་སོ.md",
+      "text": {
+        "id": "0rfp2Wf5PkjBXVd1ImhaX",
+        "title": "Prayer for the Flourishing of the Teachings of the Glorious Great Taklungpa Practice Lineage",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "gDzbXplH6QUMafdfxxZKN",
+            "type": "critical",
+            "source": "https://webuddhist.com/",
+            "segmentation_id": "QEuNm72fSEqjN6qyPHoqA",
+            "segments": 12,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "ES4s7lLHuHiwNVbgrRuwz"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "mPif6yKblIgpc9768j7Ui",
+      "upload": "uploaded",
+      "reason": ""
+    },
+    {
+      "file": "49. The Prayer for the Teachings to Blaze.md",
+      "num": "49",
+      "title": "The Prayer for the Teachings to Blaze",
+      "root_file": "49. བསྟན་འབར་མ་བཞུགས་སོ.md",
+      "text": {
+        "id": "afgXrSYjYkDRdi0yyC7Am",
+        "title": "Prayer for the Future of the Dharma",
+        "language": "en",
+        "translations": 0,
+        "translation_languages": [],
+        "editions": [
+          {
+            "id": "ZgcOwjZIwWNcISe28NJkp",
+            "type": "critical",
+            "source": "https://dharmamitra.org",
+            "segmentation_id": "LZahwjnyJwzKMceeh4w8P",
+            "segments": 19,
+            "segment_types": [
+              "verse"
+            ],
+            "toc_ids": [
+              "GEKmQrtJwahYVWxEQetef"
+            ],
+            "durchens": 0,
+            "yigchungs": 1
+          }
+        ]
+      },
+      "notes": [],
+      "root_text_id": "JzdTksx02HFu7AJcrZoca",
+      "upload": "uploaded",
+      "reason": ""
+    }
+  ]
+}

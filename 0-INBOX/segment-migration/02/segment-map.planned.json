@@ -1,0 +1,100 @@
+{
+ "file_number": "02",
+ "text_id": "Tqh7WbzjdF9mxrIx9qGGT",
+ "edition_id": "BEviNp2GVbhwTAYVDoB1z",
+ "old_segmentation_id": "6pJqm9Q0ty3OVNhqvuxBF",
+ "old_segments": 12,
+ "new_segments": 13,
+ "syllable_similarity": 0.956,
+ "min_similarity": 0.5,
+ "source_payload": "4-SYSTEM/scripts/parser-root-text/output/02. ཡན་ལག་བདུན་པ/02. ཡན་ལག་བདུན་པ.edition.json",
+ "segment": [
+  {
+   "old_segment_id": "pecGT450xEaV78QPoHS6k",
+   "old_reference": "1",
+   "new_reference": "1-2",
+   "similarity": 0.94,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "BAnq89JAzJzXcWCd06GjI",
+   "old_reference": "2",
+   "new_reference": "1-3",
+   "similarity": 1.0,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "FE2WIFZhEg18Enw2kgObA",
+   "old_reference": "3",
+   "new_reference": "1-4",
+   "similarity": 0.99,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "rPo4wrVWLkphV9n3auDtX",
+   "old_reference": "4",
+   "new_reference": "1-5",
+   "similarity": 1.0,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "5EjFoYwKO9NxPoICCP1iq",
+   "old_reference": "5",
+   "new_reference": "1-6",
+   "similarity": 1.0,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "3NQnELoURwdIenbymPMIB",
+   "old_reference": "6",
+   "new_reference": "1-7",
+   "similarity": 0.99,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "vlOteFG7RkTOXF0bQxnx8",
+   "old_reference": "7",
+   "new_reference": "1-8",
+   "similarity": 1.0,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "fILx37K26k3FxSdJ5pFpf",
+   "old_reference": "8",
+   "new_reference": "1-9",
+   "similarity": 1.0,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "eam1Fyn641VVSPrg5AEbt",
+   "old_reference": "9",
+   "new_reference": "1-10",
+   "similarity": 1.0,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "wmtw3eCGO195zfynj1xs0",
+   "old_reference": "10",
+   "new_reference": "1-11",
+   "similarity": 0.97,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "88ewMe6bFZdMpCrN32bgw",
+   "old_reference": "11",
+   "new_reference": "1-12",
+   "similarity": 0.99,
+   "best_other": null
+  },
+  {
+   "old_segment_id": "SluE1AYGj1Ia1AdL78u4o",
+   "old_reference": "12",
+   "new_reference": "1-13",
+   "similarity": 0.93,
+   "best_other": null
+  }
+ ],
+ "new_without_old": [
+  "1-1"
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "edition_id": "76bDGiJK4N1awzfSX4sbS",
+ "text_id": "jAbkANAPGQNpXFgGJodLW",
+ "language": "zh",
+ "type": null,
+ "role": "translation",
+ "root_is_source": true,
+ "title": {
+  "zh": "般若波羅密多心經"
+ },
+ "edition": {
+  "bdrc": null,
+  "wiki": null,
+  "type": "critical",
+  "source": "https://docs.google.com/document/d/1U1FAXWHGWtqTdTClz25n_vSvV_KHNSYiQzQKC_fEp7I/edit",
+  "colophon": null,
+  "incipit_title": null,
+  "alt_incipit_titles": null,
+  "id": "76bDGiJK4N1awzfSX4sbS",
+  "text_id": "jAbkANAPGQNpXFgGJodLW"
+ },
+ "content": "般若波羅密多心經印度語（梵語）裡 般若波羅蜜多心經藏語裡 般若波羅蜜多心經第一卷敬禮薄伽梵母般若波羅蜜多如是我聞，一時薄伽梵 住王舍城 鷲峰山中，與大苾蒭眾 及諸菩薩摩訶薩俱爾時世尊等入甚深明瞭三摩地法之異門複于爾時，觀自在菩薩摩訶薩 行深般若波羅蜜多時觀察照見五蘊體性悉皆是空時具壽舍利子承佛威力 舍利子 觀自在菩薩摩訶薩曰善男子 欲修行甚深般若波羅蜜多者 複當云何修學 作是語已 觀自在菩薩摩訶薩答 具壽舍利子言 舍利子 善男子 善女人等 欲修行甚深般若波羅蜜多者 彼應如是觀察 五蘊本性皆空色即是空 空即是色空不異色 色不異空如是 受 想 行 識亦複皆空舍利子 是故 諸法皆空 空相 不生 不滅 不垢 不離垢 不減 不增舍利子 是故 空性之中無色 無受 無想 無行 無識 無眼 無耳 無鼻 無舌 無身 無意 無色 無聲 無香 無味 無觸 無法無眼界 無意界 無意識界無無明 亦無無明盡 無老死 亦無老死盡。 是故 無苦 集 滅 及 無道 無智 無得 亦無不得舍利子 是故 諸菩薩眾 以無所得故 依止般若波羅蜜多心無障礙 無有恐怖 超過顛倒 究竟涅槃三世諸佛 依般若波羅蜜多故 證得無上正等菩提是故當知般若波羅蜜多大密咒者 是大明咒 是無上咒 是無等等咒 能除一切諸苦之咒 真實不虛 故說般若波羅蜜多咒唵 揭諦揭諦 波羅揭諦 波羅僧揭諦 菩提薩婆訶舍利子 菩薩摩訶薩 應如是修學甚深般若波羅蜜多爾時世尊從彼定起 告聖者觀自在菩薩摩訶薩曰 善哉 善哉 善哉 善男子 如是善男子 如是 如汝所說 彼當如是修學般若波羅蜜多一切如來亦當隨喜薄伽梵說是語已具壽舍利子 聖者觀自在菩薩摩訶薩 一切世間 神 人及 阿修羅及 乾闥婆等 聞佛所說 皆大歡喜 薄伽梵傳授 讚頌",
+ "segments": [
+  {
+   "id": "mm5BwbK83JWd9Wy3wDcVu",
+   "reference": "0-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 0,
+     "end": 8
+    }
+   ],
+   "text": "般若波羅密多心經"
+  },
+  {
+   "id": "aQpe98SrIYrH9kq6nMDBQ",
+   "reference": "1-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 8,
+     "end": 25
+    }
+   ],
+   "text": "印度語（梵語）裡 般若波羅蜜多心經"
+  },
+  {
+   "id": "oBlN2PyWM3pohkT9NuKBE",
+   "reference": "1-2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 25,
+     "end": 37
+    }
+   ],
+   "text": "藏語裡 般若波羅蜜多心經"
+  },
+  {
+   "id": "lEKSxoEJBYIfGRAAm8p0c",
+   "reference": "1-3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 37,
+     "end": 40
+    }
+   ],
+   "text": "第一卷"
+  },
+  {
+   "id": "9UupdhFlQqK93F86XdRDq",
+   "reference": "1-4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 40,
+     "end": 52
+    }
+   ],
+   "text": "敬禮薄伽梵母般若波羅蜜多"
+  },
+  {
+   "id": "8bWvyPjato9jIFI5gJHD7",
+   "reference": "1-5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 52,
+     "end": 59
+    }
+   ],
+   "text": "如是我聞，一時"
+  },
+  {
+   "id": "e8C72q3MmTSH3JBLkQwEi",
+   "reference": "1-6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 59,
+     "end": 87
+    }
+   ],
+   "text": "薄伽梵 住王舍城 鷲峰山中，與大苾蒭眾 及諸菩薩摩訶薩俱"
+  },
+  {
+   "id": "yPCp0J8JUCsTAZ5V9c3x3",
+   "reference": "1-7",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 87,
+     "end": 104
+    }
+   ],
+   "text": "爾時世尊等入甚深明瞭三摩地法之異門"
+  },
+  {
+   "id": "myHEL3vyrPluyS1CxNQDb",
+   "reference": "1-8",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 104,
+     "end": 127
+    }
+   ],
+   "text": "複于爾時，觀自在菩薩摩訶薩 行深般若波羅蜜多時"
+  },
+  {
+   "id": "QaUGpwrhf3PHY7Zw5AkuR",
+   "reference": "1-9",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 127,
+     "end": 139
+    }
+   ],
+   "text": "觀察照見五蘊體性悉皆是空"
+  },
+  {
+   "id": "iqrZNnMLd2iBAz3aEpBng",
+   "reference": "2-1",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 139,
+     "end": 163
+    }
+   ],
+   "text": "時具壽舍利子承佛威力 舍利子 觀自在菩薩摩訶薩曰"
+  },
+  {
+   "id": "oHRCQ4ijepMu3VutmKMbI",
+   "reference": "2-2",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 163,
+     "end": 248
+    }
+   ],
+   "text": "善男子 欲修行甚深般若波羅蜜多者 複當云何修學 作是語已 觀自在菩薩摩訶薩答 具壽舍利子言 舍利子 善男子 善女人等 欲修行甚深般若波羅蜜多者 彼應如是觀察 五蘊本性皆空"
+  },
+  {
+   "id": "JqRzGRS3QLqcj16gUm4ya",
+   "reference": "2-3",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 248,
+     "end": 257
+    }
+   ],
+   "text": "色即是空 空即是色"
+  },
+  {
+   "id": "yYKRgdPWPmlXMnjkKm5ZQ",
+   "reference": "2-4",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 257,
+     "end": 266
+    }
+   ],
+   "text": "空不異色 色不異空"
+  },
+  {
+   "id": "HydRr0MT8FDlxbaxiSFMR",
+   "reference": "2-5",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 266,
+     "end": 280
+    }
+   ],
+   "text": "如是 受 想 行 識亦複皆空"
+  },
+  {
+   "id": "YgH62mwqDtFX2baAJ5l6Z",
+   "reference": "2-6",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 280,
+     "end": 313
+    }
+   ],
+   "text": "舍利子 是故 諸法皆空 空相 不生 不滅 不垢 不離垢 不減 不增"
+  },
+  {
+   "id": "UvfOmYZI4HZGqkaHb2uJ4",
+   "reference": "2-7",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 313,
+     "end": 374
+    }
+   ],
+   "text": "舍利子 是故 空性之中無色 無受 無想 無行 無識 無眼 無耳 無鼻 無舌 無身 無意 無色 無聲 無香 無味 無觸 無法"
+  },
+  {
+   "id": "Hya8bn3s2Trh3rWdVkJaQ",
+   "reference": "2-8",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 374,
+     "end": 386
+    }
+   ],
+   "text": "無眼界 無意界 無意識界"
+  },
+  {
+   "id": "MXIAedW16juWB58h30yuD",
+   "reference": "2-9",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 386,
+     "end": 432
+    }
+   ],
+   "text": "無無明 亦無無明盡 無老死 亦無老死盡。 是故 無苦 集 滅 及 無道 無智 無得 亦無不得"
+  },
+  {
+   "id": "ymm63ykeaY4Dkp32zMhtY",
+   "reference": "2-10",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 432,
+     "end": 458
+    }
+   ],
+   "text": "舍利子 是故 諸菩薩眾 以無所得故 依止般若波羅蜜多"
+  },
+  {
+   "id": "pgijTzze57BPSUYVjlT6U",
+   "reference": "2-11",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 458,
+     "end": 477
+    }
+   ],
+   "text": "心無障礙 無有恐怖 超過顛倒 究竟涅槃"
+  },
+  {
+   "id": "KFJf0wK2ybxDyr4GgS8Bh",
+   "reference": "2-12",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 477,
+     "end": 499
+    }
+   ],
+   "text": "三世諸佛 依般若波羅蜜多故 證得無上正等菩提"
+  },
+  {
+   "id": "fUioIZlXBiRjLwR54ZozM",
+   "reference": "2-13",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 499,
+     "end": 553
+    }
+   ],
+   "text": "是故當知般若波羅蜜多大密咒者 是大明咒 是無上咒 是無等等咒 能除一切諸苦之咒 真實不虛 故說般若波羅蜜多咒"
+  },
+  {
+   "id": "H5S7v7Ocefx3GtEZyklvv",
+   "reference": "2-14",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 553,
+     "end": 576
+    }
+   ],
+   "text": "唵 揭諦揭諦 波羅揭諦 波羅僧揭諦 菩提薩婆訶"
+  },
+  {
+   "id": "WdynfwDTa6UBTRhkSNoZo",
+   "reference": "2-15",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 576,
+     "end": 599
+    }
+   ],
+   "text": "舍利子 菩薩摩訶薩 應如是修學甚深般若波羅蜜多"
+  },
+  {
+   "id": "RTRw0km7tolx9D93fQx1b",
+   "reference": "2-16",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 599,
+     "end": 636
+    }
+   ],
+   "text": "爾時世尊從彼定起 告聖者觀自在菩薩摩訶薩曰 善哉 善哉 善哉 善男子 如是"
+  },
+  {
+   "id": "FxDtpqXdOwTjRspmacqZc",
+   "reference": "2-17",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 636,
+     "end": 660
+    }
+   ],
+   "text": "善男子 如是 如汝所說 彼當如是修學般若波羅蜜多"
+  },
+  {
+   "id": "5RmLhPujAdCNjxQvobPIG",
+   "reference": "2-18",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 660,
+     "end": 668
+    }
+   ],
+   "text": "一切如來亦當隨喜"
+  },
+  {
+   "id": "8GG820Tb6wvibdNFcmwAH",
+   "reference": "2-19",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 668,
+     "end": 675
+    }
+   ],
+   "text": "薄伽梵說是語已"
+  },
+  {
+   "id": "zATzi3cx7JwrdQV0zbmyw",
+   "reference": "2-20",
+   "type": "verse",
+   "lines": [
+    {
+     "start": 675,
+     "end": 730
+    }
+   ],
+   "text": "具壽舍利子 聖者觀自在菩薩摩訶薩 一切世間 神 人及 阿修羅及 乾闥婆等 聞佛所說 皆大歡喜 薄伽梵傳授 讚頌"
+  }
+ ],
+ "pairs": [
+  {
+   "segment_id": "mm5BwbK83JWd9Wy3wDcVu",
+   "reference": "0-1",
+   "root_segment_id": "GkCYPBrVy5AQTjpiQjbwT",
+   "root_reference": "0-1"
+  },
+  {
+   "segment_id": "aQpe98SrIYrH9kq6nMDBQ",
+   "reference": "1-1",
+   "root_segment_id": "z5wgc865x2izZiJNbV392",
+   "root_reference": "1-1"
+  },
+  {
+   "segment_id": "oBlN2PyWM3pohkT9NuKBE",
+   "reference": "1-2",
+   "root_segment_id": "xyJyKXgYRhNTiH3DMcOym",
+   "root_reference": "1-2"
+  },
+  {
+   "segment_id": "lEKSxoEJBYIfGRAAm8p0c",
+   "reference": "1-3",
+   "root_segment_id": "4RvEtgpwyKOwbQLnlGMNc",
+   "root_reference": "1-3"
+  },
+  {
+   "segment_id": "9UupdhFlQqK93F86XdRDq",
+   "reference": "1-4",
+   "root_segment_id": "JK6KOO5lOreSlVZfITz79",
+   "root_reference": "1-4"
+  },
+  {
+   "segment_id": "8bWvyPjato9jIFI5gJHD7",
+   "reference": "1-5",
+   "root_segment_id": "R5H9oPpZSxuOWZorpn2vk",
+   "root_reference": "1-5"
+  },
+  {
+   "segment_id": "e8C72q3MmTSH3JBLkQwEi",
+   "reference": "1-6",
+   "root_segment_id": "iDB2mGxzzdd2UDluJJr0P",
+   "root_reference": "1-6"
+  },
+  {
+   "segment_id": "yPCp0J8JUCsTAZ5V9c3x3",
+   "reference": "1-7",
+   "root_segment_id": "mJqs4kLNBakJT1eVhCGmL",
+   "root_reference": "1-7"
+  },
+  {
+   "segment_id": "myHEL3vyrPluyS1CxNQDb",
+   "reference": "1-8",
+   "root_segment_id": "bU90tbxcadIyu77vBpZC3",
+   "root_reference": "1-8"
+  },
+  {
+   "segment_id": "QaUGpwrhf3PHY7Zw5AkuR",
+   "reference": "1-9",
+   "root_segment_id": "qbyFeHMorcZzyQta4uCvN",
+   "root_reference": "1-9"
+  },
+  {
+   "segment_id": "iqrZNnMLd2iBAz3aEpBng",
+   "reference": "2-1",
+   "root_segment_id": "DjabebXtQ9FThgCNaMEn5",
+   "root_reference": "2-1"
+  },
+  {
+   "segment_id": "oHRCQ4ijepMu3VutmKMbI",
+   "reference": "2-2",
+   "root_segment_id": "ApzQgkb57NujYEauW2KjA",
+   "root_reference": "2-2"
+  },
+  {
+   "segment_id": "JqRzGRS3QLqcj16gUm4ya",
+   "reference": "2-3",
+   "root_segment_id": "MK8gBaT2PiZ4ykkC9tye2",
+   "root_reference": "2-3"
+  },
+  {
+   "segment_id": "yYKRgdPWPmlXMnjkKm5ZQ",
+   "reference": "2-4",
+   "root_segment_id": "Iz3NV3LKfH8sEofrZjcxi",
+   "root_reference": "2-4"
+  },
+  {
+   "segment_id": "HydRr0MT8FDlxbaxiSFMR",
+   "reference": "2-5",
+   "root_segment_id": "4yIS5umRI8JfDMjLD90NJ",
+   "root_reference": "2-5"
+  },
+  {
+   "segment_id": "YgH62mwqDtFX2baAJ5l6Z",
+   "reference": "2-6",
+   "root_segment_id": "OYLLZbyPMciQapPmtUEvs",
+   "root_reference": "2-6"
+  },
+  {
+   "segment_id": "UvfOmYZI4HZGqkaHb2uJ4",
+   "reference": "2-7",
+   "root_segment_id": "mLAGsfldSmCuHH4JVCFlM",
+   "root_reference": "2-7"
+  },
+  {
+   "segment_id": "Hya8bn3s2Trh3rWdVkJaQ",
+   "reference": "2-8",
+   "root_segment_id": "AgsOQo09JBBbvDhu2QEUH",
+   "root_reference": "2-8"
+  },
+  {
+   "segment_id": "MXIAedW16juWB58h30yuD",
+   "reference": "2-9",
+   "root_segment_id": "3ERqedQrgtY2fB4UjNSoj",
+   "root_reference": "2-9"
+  },
+  {
+   "segment_id": "ymm63ykeaY4Dkp32zMhtY",
+   "reference": "2-10",
+   "root_segment_id": "vZxIg4ieMFkrpzd8yyWqa",
+   "root_reference": "2-10"
+  },
+  {
+   "segment_id": "pgijTzze57BPSUYVjlT6U",
+   "reference": "2-11",
+   "root_segment_id": "zVP7rut8e0x6MZpBEBdHp",
+   "root_reference": "2-11"
+  },
+  {
+   "segment_id": "KFJf0wK2ybxDyr4GgS8Bh",
+   "reference": "2-12",
+   "root_segment_id": "rcp7qJS3beRwBrQ5HcR5S",
+   "root_reference": "2-12"
+  },
+  {
+   "segment_id": "fUioIZlXBiRjLwR54ZozM",
+   "reference": "2-13",
+   "root_segment_id": "VlZBbVVLESKvCb2g8nXPJ",
+   "root_reference": "2-13"
+  },
+  {
+   "segment_id": "H5S7v7Ocefx3GtEZyklvv",
+   "reference": "2-14",
+   "root_segment_id": "gdlApbCzvJW4BhxFdOdHf",
+   "root_reference": "2-14"
+  },
+  {
+   "segment_id": "WdynfwDTa6UBTRhkSNoZo",
+   "reference": "2-15",
+   "root_segment_id": "YsyIVdfNE5JIvbO7SzHdd",
+   "root_reference": "2-15"
+  },
+  {
+   "segment_id": "RTRw0km7tolx9D93fQx1b",
+   "reference": "2-16",
+   "root_segment_id": "mUZsll5baiBbrE5qGCQQ7",
+   "root_reference": "2-16"
+  },
+  {
+   "segment_id": "FxDtpqXdOwTjRspmacqZc",
+   "reference": "2-17",
+   "root_segment_id": "msZFKgZ9KBPayTLvOLiQu",
+   "root_reference": "2-17"
+  },
+  {
+   "segment_id": "5RmLhPujAdCNjxQvobPIG",
+   "reference": "2-18",
+   "root_segment_id": "4yY9Zu4jxGLZ97Fdj0IrW",
+   "root_reference": "2-18"
+  },
+  {
+   "segment_id": "8GG820Tb6wvibdNFcmwAH",
+   "reference": "2-19",
+   "root_segment_id": "nTWWSok92CRs3Xkh1AzQk",
+   "root_reference": "2-19"
+  },
+  {
+   "segment_id": "zATzi3cx7JwrdQV0zbmyw",
+   "reference": "2-20",
+   "root_segment_id": "cW6HLTthz5cYyhiEq28qZ",
+   "root_reference": "2-20"
+  }
+ ],
+ "snapshot_pairs": 30
+}
